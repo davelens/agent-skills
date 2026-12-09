@@ -1,0 +1,29 @@
+---
+title: "Integrate Adyen Giving with online payments"
+description: "Choose your online payments integration type to accept donations."
+url: "https://docs.adyen.com/online-payments/donations/integration-options"
+source_url: "https://docs.adyen.com/online-payments/donations/integration-options.md"
+canonical: "https://docs.adyen.com/online-payments/donations/integration-options"
+last_modified: "2026-08-07T16:55:25+02:00"
+language: "en"
+---
+
+# Integrate Adyen Giving with online payments
+
+Choose your online payments integration type to accept donations.
+
+[View source](/online-payments/donations/integration-options.md)
+
+Choose the [server-side flow](/online-payments/build-your-integration#choose-your-server-side-implementation) that your online payments integration uses:
+
+[![Web Components icon](/user/pages/docs/02.online-payments/24.donations/01.integration-options/web.svg?decoding=auto\&fetchpriority=auto)](/online-payments/donations/integration-options/sessions-flow)
+
+###### [Sessions flow](/online-payments/donations/integration-options/sessions-flow)
+
+[Accept donations on your website, using Drop-in/Components with the Sessions flow.](/online-payments/donations/integration-options/sessions-flow)
+
+[![Web Components icon](/user/pages/docs/02.online-payments/24.donations/01.integration-options/web.svg?decoding=auto\&fetchpriority=auto)](/online-payments/donations/integration-options/advanced-flow)
+
+###### [Advanced flow](/online-payments/donations/integration-options/advanced-flow)
+
+[Accept donations online using Drop-in/Components or API-only with the Advanced flow.](/online-payments/donations/integration-options/advanced-flow)

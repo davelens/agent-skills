@@ -1,0 +1,27 @@
+---
+title: "PromptPay for iOS"
+description: "Add PromptPay to your iOS app."
+url: "https://docs.adyen.com/payment-methods/promptpay/ios"
+source_url: "https://docs.adyen.com/payment-methods/promptpay/ios.md"
+canonical: "https://docs.adyen.com/payment-methods/promptpay/ios"
+last_modified: "2019-09-30T14:08:00+02:00"
+language: "en"
+---
+
+# PromptPay for iOS
+
+Add PromptPay to your iOS app.
+
+[View source](/payment-methods/promptpay/ios.md)
+
+## How do you want to integrate?
+
+###### [Drop-in](/payment-methods/promptpay/ios-drop-in)
+
+[Use our all-in-one UI solution to add PromptPay to your iOS app.](/payment-methods/promptpay/ios-drop-in)
+
+###### [Components](/payment-methods/promptpay/ios-component)
+
+[Use our pre-built Component to render PromptPay on your iOS app.](/payment-methods/promptpay/ios-component)
+
+For more information, refer to [iOS Drop-in](/online-payments/build-your-integration/sessions-flow?platform=iOS\&integration=Drop-in) or [Components](/online-payments/build-your-integration/sessions-flow?platform=iOS\&integration=Components).

@@ -1,0 +1,41 @@
+---
+title: "Build a standalone solution"
+description: "Get ready to use a standalone terminal."
+url: "https://docs.adyen.com/point-of-sale/standalone/standalone-build"
+source_url: "https://docs.adyen.com/point-of-sale/standalone/standalone-build.md"
+canonical: "https://docs.adyen.com/point-of-sale/standalone/standalone-build"
+last_modified: "2026-08-07T16:55:25+02:00"
+language: "en"
+---
+
+# Build a standalone solution
+
+Get ready to use a standalone terminal.
+
+[View source](/point-of-sale/standalone/standalone-build.md)
+
+To help you build a standalone solution, we provide:
+
+* An [integration checklist](/point-of-sale/standalone/standalone-build/standalone-checklist) to build a test integration.
+* A [go-live checklist](/point-of-sale/standalone/standalone-build/go-live-standalone).
+* Instructions to [set up your terminals for standalone use](/point-of-sale/standalone/standalone-build/set-up-standalone). You need to follow these instructions both for your test integration and for your live integration.
+
+## Next steps
+
+[![](/user/themes/adyen/images/illustrations/testing.svg)](/point-of-sale/standalone/standalone-build/standalone-checklist)
+
+###### [Integration checklist](/point-of-sale/standalone/standalone-build/standalone-checklist)
+
+[Set up in-person payments with standalone payment terminals.](/point-of-sale/standalone/standalone-build/standalone-checklist)
+
+[![](/user/themes/adyen/images/illustrations/rocket-launch.svg)](/point-of-sale/standalone/standalone-build/go-live-standalone)
+
+###### [Go-live checklist](/point-of-sale/standalone/standalone-build/go-live-standalone)
+
+[Get ready to accept live payments using standalone terminals.](/point-of-sale/standalone/standalone-build/go-live-standalone)
+
+[![](/user/themes/adyen/images/illustrations/settings.svg)](/point-of-sale/standalone/standalone-build/set-up-standalone)
+
+###### [Standalone setup](/point-of-sale/standalone/standalone-build/set-up-standalone)
+
+[Make your terminals ready for use as standalone devices.](/point-of-sale/standalone/standalone-build/set-up-standalone)

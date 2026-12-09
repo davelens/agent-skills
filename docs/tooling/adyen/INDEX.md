@@ -1,0 +1,2604 @@
+# Adyen Docs
+
+> Developer and merchant documentation for Adyen payments, Adyen for Platforms, Issuing, point-of-sale, and risk-management products. Every page is also available as Markdown by appending `.md` to the URL.
+
+
+## Home
+
+- [Home](home.md)
+
+## Transitioning to our unified Customer Area
+Learn what changes to expect as the Customer Area replaces the Balance Platform Customer Area.
+
+- [Transitioning to our unified Customer Area](about-our-customer-area.md): Learn what changes to expect as the Customer Area replaces the Balance Platform Customer Area.
+
+## Account
+Learn how to manage your Adyen account through the Customer Area.
+
+- [Account](account.md): Learn how to manage your Adyen account through the Customer Area.
+- [Account structure](account/account-structure.md): Understand Adyen's account structure and how to set it up for your business.
+- [Balances](account/balances.md): Learn about the balances held in your company and merchant accounts and how to manage them.
+- [Deposit](account/balances/deposit.md): Learn about the deposit on your merchant account and how to manage it.
+- [Next payout](account/balances/next-payout.md): Learn about the next payout and why it might be negative.
+- [Reserve](account/balances/reserve.md): Make sure that you always have enough funds for refunds, chargebacks, and other operational expenses.
+- [Defining your account structure](account/define-account-structure.md): Choose an account structure that works best for your business.
+- [Example account structures](account/define-account-structure/example.md): Walk through an example of how a growing business makes adjustments to account structure.
+- [Framework entity onboarding](account/define-account-structure/framework-onboarding.md): Learn how to onboard holding companies and their affiliates.
+- [Email login](account/email-log-in.md): Set up email login for your Adyen Customer Area.
+- [Getting paid](account/getting-paid.md): Find out how you get the money from the payments processed with Adyen.
+- [Configure your invoice settings](account/invoice-settings.md): Manage the settings of your invoices from Adyen.
+- [Manage your account structure](account/manage-account-structure.md): Request new merchant accounts, and create or edit account groups.
+- [Create an organization](account/manage-account-structure/create-an-organization.md): Give users access to multiple company accounts with one user login.
+- [Manage payments](account/manage-payments.md): Learn how to look up and manage payments in your Customer Area.
+- [Manage your bank account details](account/manage-payout-account-details.md): Manage the bank accounts where you want to receive the funds from Adyen.
+- [Manage your balances](account/manage-your-balances.md): Manage the balances in your merchant accounts.
+- [Multifactor authentication](account/multifactor-authentication.md): Learn how to keep your account safe by setting up multifactor authentication.
+- [Notification center](account/notification-center.md): Stay informed of important events related to your Adyen account.
+- [Pass-through payout](account/pass-through-payout.md): Find out how Pass-through payout works.
+- [Payments lifecycle](account/payments-lifecycle.md): Learn about payment statuses and how you can track them.
+- [Sales day payout](account/sales-day-payout.md): Find out how Sales day payout works.
+- [Upgrade to Sales day payout](account/sales-day-payout/upgrade-to-sdp.md): Learn how moving from Pass-through payout to Sales day payout affects how funds are booked to your payable batches.
+- [Single sign-on](account/single-sign-on.md): Find out about single sign-on and how to set it up for your Adyen Customer Area.
+- [Log in with single sign-on](account/single-sign-on/log-in-with-sso.md): Learn how to verify your email address to log in to Customer Area using single sign-on (SSO).
+- [Migrating users to single sign-on](account/single-sign-on/migrate-users-to-sso.md): Allow your existing users access to the Customer Area using single sign-on (SSO).
+- [Set up single sign-on](account/single-sign-on/set-up-sso.md): Learn how to set up single sign-on (SSO) to log in to the Customer Area.
+- [Supported payout currencies](account/supported-currencies.md): Learn what payout currencies Adyen supports in different countries/regions.
+- [Transaction description](account/transaction-description.md): Find out what shoppers see on their bank statement and how you can change it.
+- [User roles](account/user-roles.md): Learn about the different roles and the corresponding permissions.
+- [Manage users](account/users.md): Allow members of your organization to manage different parts of your Adyen account.
+- [Manage partner users](account/users/partner-users.md): Allow partners to manage parts of your Adyen account.
+- [View your balances](account/view-your-balances.md): Stay updated about the balances in your company and merchant accounts.
+
+## Adyen for Platforms
+Onboard users of your platform or marketplace, process payments for them, and pay out their funds.
+
+- [Adyen for Platforms](adyen-for-platforms-model.md): Onboard users of your platform or marketplace, process payments for them, and pay out their funds.
+
+## Business accounts
+Enable your users to use Adyen business accounts.
+
+- [Business accounts](business-accounts.md): Enable your users to use Adyen business accounts.
+- [Accept direct debits in the UK](business-accounts/accept-direct-debits-uk.md): Learn how to allow your users in the UK to accept direct debits.
+- [Account structure](business-accounts/account-structure-resources.md): Understand account structures to design an integration that suits your business needs.
+- [Legal entity management](business-accounts/account-structure-resources/legal-entity-management.md): Understand legal entities, their importance in the verification process and place in your account structure.
+- [Account structure with business accounts](business-accounts/account-structure-resources/platform-account-structure.md): Understand how business accounts can be connected to your platform account.
+- [Get account holder information](business-accounts/aisp.md): Learn how to consume our dedicated AISP endpoints for getting account information.
+- [Account statements for business accounts](business-accounts/business-account-statement.md): Automate reconciliation and provide your users with transaction reports.
+- [Compliance guidelines for business accounts](business-accounts/compliance-guidelines.md): Learn how to remain compliant with financial regulations when offering business accounts in your marketplace or platform.
+- [Account statements for business accounts](business-accounts/compliance-guidelines/account-statements.md): Learn about the requirements for account statements that you present to your users for business accounts.
+- [Customer complaints and escalation](business-accounts/compliance-guidelines/customer-complaints.md): Learn about types of customer complaints and proper complaint handling.
+- [Customer service and support](business-accounts/compliance-guidelines/customer-service-support.md): Learn about the compliance guidelines you need to follow when offering support to your users.
+- [EU depositor information sheet](business-accounts/compliance-guidelines/eu-depositor-info-sheet.md): Information about deposit protection in the EU.
+- [Foreign exchange fees](business-accounts/compliance-guidelines/foreign-exchange-fees.md): Learn about foreign exchange fees.
+- [Registration as an intermediary in France](business-accounts/compliance-guidelines/french-intermediary.md): To be allowed to offer Capital in France, register as an intermediary with ORIAS.
+- [Keeping records](business-accounts/compliance-guidelines/keeping-records.md): Learn about the guidelines for keeping records regarding financial products.
+- [Material for marketing and communication with users](business-accounts/compliance-guidelines/marketing-user-communication.md): Learn about the requirements and review process for your collateral material about your Capital offering.
+- [Pricing and eligibility](business-accounts/compliance-guidelines/pricing-and-eligibility.md): Learn how to disclose prices, fees, and requirements for Capital.
+- [Notification and reporting to Adyen](business-accounts/compliance-guidelines/reporting-to-adyen.md): Learn what situations to notify Adyen of and what reports to submit periodically.
+- [User application and interface](business-accounts/compliance-guidelines/user-interface.md): Learn about the compliance requirements for your user interface and application.
+- [Vulnerable users (UK and Ireland only)](business-accounts/compliance-guidelines/vulnerable-users.md): Learn how to support potential users in vulnerable circumstances.
+- [Manage consent](business-accounts/consent.md): Learn how to manege user consent with our dedicated API endpoints.
+- [Create business accounts](business-accounts/create-business-accounts.md): Create and manage business accounts for your users.
+- [Get started](business-accounts/get-started.md): An overview of the steps from signing up to going live with business accounts.
+- [How Strong Customer Authentication (SCA) works with Adyen's APIs](business-accounts/how-sca-works.md): Learn how to to perform SCA when making requests to Adyen's APIs.
+- [Implement Strong Customer Authentication (SCA)](business-accounts/implement-sca.md): Learn how to manage Strong Customer Authentication (SCA) for business account users.
+- [Install the Authentication SDK](business-accounts/install-auth-sdk.md): Learn how to install Adyen's Authentication SDK for iOS and Android devices.
+- [Integration and go-live checklist](business-accounts/integration-checklist.md): Checklist for building and taking your Adyen for Platforms integration live with business accounts.
+- [Verification codes](business-accounts/kyc-verification-codes.md): Verification errors and remediation codes in webhooks or API responses
+- [General error codes](business-accounts/kyc-verification-codes/general-verification-errors.md)
+- [Remediating action codes](business-accounts/kyc-verification-codes/remediating-actions.md)
+- [Suberror codes](business-accounts/kyc-verification-codes/sub-errors.md)
+- [Manage access for your team](business-accounts/manage-access.md): Learn how to manage your integration in your Customer Area.
+- [Manage account holders](business-accounts/manage-account-holders.md): Learn how to manage account holders on your platform.
+- [Manage balance accounts](business-accounts/manage-balance-accounts.md): View and manage the balance accounts in your balance platform.
+- [Manage legal entities](business-accounts/manage-legal-entities.md): Create, view, and manage your users' legal entity resources.
+- [Manage devices registered for SCA](business-accounts/manage-sca-devices.md): View or deregister mobile devices used for Strong Customer Authentication (SCA).
+- [Get account holder consent](business-accounts/oauth-flow.md): Learn how to get an access and refresh token.
+- [Onboard and verify users](business-accounts/onboard-users.md): Learn to move your users through the onboarding and verification process.
+- [Terms of Service](business-accounts/onboard-users/terms-of-service.md): Get your users to accept Adyen's Terms of Service
+- [Open banking](business-accounts/open-banking.md): Learn how to integrate with the Adyen Open Banking platform.
+- [Confirm funds availability](business-accounts/piisp.md): Learn how to consume our dedicated PIISP endpoints.
+- [Initiate payments on behalf of account holders](business-accounts/pisp.md): Learn how to consume our dedicated PISP endpoints.
+- [Receive funds from third parties](business-accounts/receive-funds.md): Learn how to receive funds from third parties using an Adyen business account.
+- [Register a device for SCA](business-accounts/register-sca-devices.md): Learn how to use our Authentication SDK to register an iOS or Android device for SCA purposes.
+- [SCA for funds transfers](business-accounts/sca-for-funds-transfers.md): Learn how to use our Authentication SDK to authenticate your users when they make transfers.
+- [SCA for transaction history](business-accounts/sca-for-transaction-history.md): Learn how to use our Authentication SDK to authenticate your users when they request their transaction history.
+- [Send funds to third parties](business-accounts/send-funds.md): Learn how to send funds to third parties using an Adyen business account.
+- [Account-to-account (A2A) payments with iDEAL](business-accounts/send-funds-ideal-integration.md): Learn how to integrate A2A payment flow through Adyen.
+- [Approve or cancel transfers](business-accounts/send-funds/approve-cancel-transfers.md): Allow members of your team to approve or cancel transfers before Adyen processes them.
+- [Make a transfer request](business-accounts/send-funds/make-transfer-request.md): Learn how to send funds to third parties using an Adyen business account.
+- [Transfer routes](business-accounts/send-funds/transfer-routes.md): Learn how to get the optimal routes for your payouts.
+- [Verify counterparty name](business-accounts/send-funds/verify-counterparty.md): Learn how to verify the counterparty name registered to a third-party bank account for outgoing transfers.
+- [Third-party transfer webhooks](business-accounts/third-party-transfer-webhooks.md): Find out which webhooks Adyen sends for transfers involving third-party bank accounts.
+- [Use transaction rules](business-accounts/transaction-rules.md): Evaluate outgoing transfer requests from business accounts with predefined conditions and outcomes.
+- [Create and manage rules](business-accounts/transaction-rules/create-and-manage.md): Use transaction rules to automatically approve or decline an outgoing transfer from business accounts.
+- [Track transactions related to third-party transfers](business-accounts/transactions.md): Use our API to get updates about transactions with third-party bank accounts.
+- [Transaction webhooks](business-accounts/transactions/transaction-webhooks.md): Find out which webhooks Adyen sends for transfers involving third-party bank accounts.
+- [Transfer funds internally](business-accounts/transfer-funds-internally.md): Initiate internal direct debits between your users' balance accounts.
+- [Use transfer limits](business-accounts/use-transfer-limits.md): Evaluate outgoing transfer requests from business accounts with predefined conditions and outcomes.
+- [Create and manage transfer limits for balance accounts](business-accounts/use-transfer-limits/balance-accounts.md): Set a limit on outgoing transfers from your users' balance accounts.
+- [Create and manage transfer limits for your balance platform](business-accounts/use-transfer-limits/balance-platform.md): Set a limit on outgoing transfers from your balance platform.
+- [Verification process](business-accounts/verification-overview.md): Learn how Adyen verifies the users in your platform.
+- [User capabilities](business-accounts/verification-overview/capabilities.md): Learn what capabilities your users can have in your platform
+- [Periodic data reviews](business-accounts/verification-overview/data-review-process.md): Learn how Adyen may request your user to verify that their data is up-to-date.
+- [Determine the verification requirements](business-accounts/verification-requirements.md): Learn what verification information you must collect from your users
+- [Data formats per country/region](business-accounts/verification-requirements/data-formats-per-country.md): Find out the accepted identification, registration, and tax ID numbers for each supported country/region.
+- [Requirements for document uploads](business-accounts/verification-requirements/document-requirements.md): Check the size, file format, and information required when uploading documents.
+- [Reference for additional capabilities](business-accounts/verification-requirements/reference-additional-products.md): Learn what additional information is required to offer business accounts to your users.
+- [Brand-specific industry codes list](business-accounts/verification-requirements/reference-additional-products/brand-specific-industry-codes.md): Select the industry code that most accurately represents the brand and the business activity of your user.
+- [Industry codes list](business-accounts/verification-requirements/reference-additional-products/industry-codes.md): Select the industry code that most accurately represents the business activity of your user.
+- [Bank account verification with open banking](business-accounts/verify-account-holder.md): Quickly verify unregistered third-party individuals using the Adyen open banking gateway.
+- [View available limits](business-accounts/view-available-limits.md): View details about the limits set by your transaction rules or transfer limits.
+- [View transfer details for your business account](business-accounts/view-transfers-details.md): View information about your transfers involving third parties.
+
+## Capital
+Offer business financing to users within your platform or marketplace.
+
+- [Capital](capital.md): Offer business financing to users within your platform or marketplace.
+- [Account structure and resources](capital/account-structure-resources.md): Understand the account structure you need for offering Capital to your users.
+- [Additional financing](capital/additional-financing.md): Learn about additional financing options for existing Capital grants, including grant renewal terms and conditions.
+- [Integrate capital components](capital/capital-components.md): Enable users to access business financing from Adyen using Platform Experience components.
+- [Collect user data for higher financing amounts](capital/collect-user-data.md): Learn how to collect additional KYC data from your user when they request more than EUR&nbsp;25,000 in combined business financing.
+- [Compliance guidelines for Capital](capital/compliance-guidelines.md): Learn how to remain compliant with financial regulations when offering Capital in your marketplace or platform.
+- [Customer complaints and escalation](capital/customer-complaints.md): Learn about types of customer complaints and proper complaint handling.
+- [Customer service and support](capital/customer-service-support.md): Learn about the compliance guidelines you need to follow when offering support to your users.
+- [Download financing offers for eligible users](capital/download-offers.md): Learn how to download a list of offers for all eligible users in your balance platform.
+- [Registration as an intermediary in France](capital/french-intermediary.md): To be allowed to offer Capital in France, register as an intermediary with ORIAS.
+- [Get grant details](capital/get-grant-balances.md): Learn how to get information about all grants in your balance platform.
+- [Get financing offers](capital/get-grant-offers.md): Get personalized financing offers that you can present to your users.
+- [Dynamic financing offers](capital/get-grant-offers/dynamic-offers.md): Learn how to get dynamic offers with flexible financing amounts and repayment terms.
+- [Static financing offers](capital/get-grant-offers/static-offers.md): Learn how to get static offers with fixed financing amounts and repayment terms.
+- [Get started](capital/get-started.md): An overview of the steps for signing up for Capital.
+- [Grant lifecycle and status](capital/grant-lifecycle-and-status.md): Learn how the grant status evolves throughout the grant lifecycle.
+- [How Capital works](capital/how-capital-works.md): Learn the basics about Adyen Capital.
+- [Integration checklist](capital/integration-checklist.md): An overview of the steps from signing up for Capital to going live.
+- [Integration steps for capital components](capital/integration-steps-components.md): A step-by-step guide for integrating Adyen's capital components.
+- [Keeping records](capital/keeping-records.md): Learn about the guidelines for keeping records regarding financial products.
+- [Disburse a grant](capital/make-grant-request.md): Learn how to make a request for a grant and disburse the funds to your user's account.
+- [Manage access for your team](capital/manage-access.md): Learn how to manage your integration in your Customer Area.
+- [Manage disbursements](capital/manage-disbursements.md): Learn how to get and update configurations of a disbursement.
+- [Manage user capabilities](capital/manage-user-capabilities.md): Learn about the capabilities your user must have to get business financing and how to manage them.
+- [Material for marketing and communication with users](capital/marketing-user-communication.md): Learn about the requirements and review process for your collateral material about your Capital offering.
+- [Pricing and eligibility](capital/pricing-and-eligibility.md): Learn how to disclose prices, fees, and requirements for Capital.
+- [Renew a grant](capital/renew-grant.md): Learn how to configure a subsequent grant that renews a partially repaid grant for your user.
+- [Repayment](capital/repayment.md): Learn how to make payments toward your user's business financing balance.
+- [Reporting and reconciliation](capital/reporting-and-reconciliation.md): Learn how to reconcile Capital repayments using webhooks or your Balance Platform reports.
+- [Notification and reporting to Adyen](capital/reporting-to-adyen.md): Learn what situations to notify Adyen of and what reports to submit periodically.
+- [Show the Terms of Service document](capital/terms-of-service.md): Get your users to accept Adyen's Terms of Service
+- [User application and interface](capital/user-interface.md): Learn about the compliance requirements for your user interface and application.
+- [Vulnerable users (UK and Ireland only)](capital/vulnerable-users.md): Learn how to support potential users in vulnerable circumstances.
+- [Webhook structures and types for Capital](capital/webhook-types.md): Learn which webhooks Adyen sends for business financing-related events.
+- [Grant lifecycle-related events](capital/webhook-types/capital-webhooks.md): Learn which webhooks are sent for each event related to a grant lifecycle.
+- [Fund transfer-related events](capital/webhook-types/fund-transfers-webhooks.md): Learn which webhooks are sent when the grant funds are disbursed or when the user repays the grant.
+
+## Classic Platforms integration
+Power your platform with onboarding, payment processing, and payouts.
+
+- [Classic integration](classic-platforms.md): Power your platform with onboarding, payment processing, and payouts.
+- [Account holders and accounts](classic-platforms/account-holders-and-accounts.md): Create account holders and accounts for sub-merchants that sign up on your platform.
+- [Changing the legal entity type](classic-platforms/account-holders-and-accounts/change-legal-entity.md): Modify the account holder's legal entity type to onboard them with the correct verification process.
+- [Platforms account structure](classic-platforms/account-structure.md): Understand account structures to design a platform that suits your business needs.
+- [Example structures](classic-platforms/account-structure/example-structures.md): See applications of common platform account structures.
+- [Platforms API Reference](classic-platforms/api.md): Learn about Platforms APIs.
+- [Configure notifications](classic-platforms/configure-notifications.md): Learn how to set up and test notifications.
+- [Signing notifications with HMAC](classic-platforms/configure-notifications/signing-notifications-with-hmac.md): Add an extra layer of security to the notifications sent by Adyen for Platforms.
+- [Error codes](classic-platforms/error-codes.md): Learn about error codes and what they mean.
+- [Fund transfer](classic-platforms/fund-transfer.md): Transfer funds between accounts using Customer Area or the API.
+- [Identify and mitigate account holder risk](classic-platforms/identify-account-holder-risk.md): Spot potential malicious activities from account holders in your platform.
+- [Configure notifications for risk signals](classic-platforms/identify-account-holder-risk/configure-notifications-for-risk-signals.md): Learn how to set up and test notifications for risk signals in your platform.
+- [Manage account holder risk](classic-platforms/identify-account-holder-risk/review-and-manage.md): Review identities and risk scores of account holders in your platform.
+- [KYC action required snapshot report](classic-platforms/kyc-action-required-snapshot-report.md)
+- [Notification types](classic-platforms/notification-types.md): Learn about the notification types sent by Adyen for Platforms.
+- [Onboard and verify users](classic-platforms/onboard-users.md): Move your account holders through the verification process.
+- [Custom onboarding](classic-platforms/onboard-users/custom-onboarding.md): Onboard your account holders and move them through the verification process.
+- [Hosted Onboarding Page](classic-platforms/onboard-users/hosted-onboarding-page.md): Simplify your implementation with an Adyen-hosted onboarding page.
+- [Customize the hosted onboarding experience](classic-platforms/onboard-users/hosted-onboarding-page/customize-experience.md): Customize the users' experience on the Hosted Onboarding Page.
+- [Customize HOP appearance](classic-platforms/onboard-users/hosted-onboarding-page/hop-appearance.md): Customize your Hosted Onboarding Page to fit the look and feel of your own website.
+- [Payouts](classic-platforms/payouts.md): Learn how to make scheduled or manual payouts to account holders.
+- [Manual payouts](classic-platforms/payouts/manual-payout.md): Learn how to initiate one-off payouts to cards or bank accounts.
+- [Payouts to cards](classic-platforms/payouts/manual-payout/payout-to-cards.md): Learn how to save your account holder's card details and make a payout.
+- [Payout notifications](classic-platforms/payouts/payout-notifications.md)
+- [Scheduled payouts to bank accounts](classic-platforms/payouts/scheduled-payout.md): Learn how to schedule payouts to account holders.
+- [Tracking payouts](classic-platforms/payouts/track-payouts.md): Find out what you can do to check payouts.
+- [Partner platform requirements](classic-platforms/platforms-for-partners.md): Onboard sub-merchants and add online stores so that they can process ecommerce transactions.
+- [Point of sale for platforms](classic-platforms/platforms-for-pos.md): Process point-of-sale payments on behalf of your account holders.
+- [Platforms integration and go live checklist](classic-platforms/platforms-integration-checklist.md): Understand the core integration checks you can perform before you go live.
+- [Prepare the reports](classic-platforms/prepare-reports.md): Configure, download, and combine reports.
+- [Processing online payments](classic-platforms/processing-payments.md): Learn how to split transactions with your account holders.
+- [Platforms quick start](classic-platforms/quick-start.md): Start accepting payments and making payouts to your sub-merchants.
+- [Common reconciliation processes](classic-platforms/reconciliation-use-cases.md): Use reports to track and reconcile transactions for the accounts in your platform.
+- [Build a transactional ledger](classic-platforms/reconciliation-use-cases/build-transactional-ledger.md): Track transactions for each account holder and account in your platform.
+- [Reconcile accounts receivable](classic-platforms/reconciliation-use-cases/reconcile-accounts-receivable.md): Reconcile the net amount settled to the accounts in your platform.
+- [Track transactions in scheduled payouts](classic-platforms/reconciliation-use-cases/transactions-scheduled-payouts.md): Track transactions that are part of scheduled payouts.
+- [Reconcile fees](classic-platforms/reconciliation-use-cases/understand-fees.md): Reconcile fees debited from your platform's liable account.
+- [Release notes](classic-platforms/release-notes.md): Learn about the latest updates for Adyen for Platforms.
+- [Reports and fee types](classic-platforms/reports-and-fees.md): Learn about relevant report data and how you can use it to reconcile your platform accounts.
+- [Marketpay Balance Report](classic-platforms/reports-and-fees/marketpay-balance-report.md): This report shows balances in your Adyen for Platforms accounts.
+- [Marketpay Payout Report](classic-platforms/reports-and-fees/marketpay-payout-report.md): Use this report to reconcile each account holder's payout against debit and credit transactions.
+- [Marketplace Payments accounting report](classic-platforms/reports-and-fees/marketplace-payments-accounting-report.md): Use this report to view financial status changes, events, and modifications for payments settled in Adyen for Platforms.
+- [Automatically split payments in stores](classic-platforms/split-configuration-for-stores.md): Split payments automatically when processing through stores.
+- [Providing tax forms](classic-platforms/tax-forms.md): Learn how to provide a 1099-K tax form.
+- [Test scenarios](classic-platforms/test-scenarios.md): Test your integration.
+- [Top up funds in accounts](classic-platforms/top-up-accounts.md): Let account holders add funds to their account by debiting directly from their bank account.
+- [Verification process](classic-platforms/verification-process.md): Learn about the verification process and what you need to do to enable payouts.
+- [Accepted data formats](classic-platforms/verification-process/accepted-data-format.md): Identify the IDs, bank codes, registration and tax ID numbers accepted in different countries.
+- [Verification results](classic-platforms/verification-process/check-verification-results.md): Keep track of the results of the verification and know when to retry.
+- [Requirements for document uploads](classic-platforms/verification-process/document-requirements.md): Check the size, file format, and other required information when uploading documents.
+- [Legal arrangements check](classic-platforms/verification-process/legal-arrangements.md): Include information about an account holder's legal arrangements.
+- [Changes to verification requirements](classic-platforms/verification-process/requirements-update.md): Learn about the updates in the verification requirements starting from August 1, 2022.
+- [Verification codes](classic-platforms/verification-process/verification-codes.md): Review the codes that Adyen sends to inform you of verification errors.
+
+## Development resources
+Learn what you need to build a successful integration with Adyen.
+
+- [Development resources](development-resources.md): Learn what you need to build a successful integration with Adyen.
+- [API authentication types](development-resources/api-authentication.md): Learn how you can authenticate API requests that you make to Adyen.
+- [API credentials](development-resources/api-credentials.md): Generate and configure credentials for the API requests that you make to Adyen.
+- [Roles](development-resources/api-credentials/roles.md): Find out what roles your API credential needs to do an action.
+- [API idempotency](development-resources/api-idempotency.md): Learn how to safely resend API requests without performing the same operation multiple times.
+- [Batch processing](development-resources/batch-processing.md): Create and upload an input file to process transactions in bulk.
+- [Submit transaction batch files through SFTP](development-resources/batch-processing/advanced-sftp-batch-files.md): Create input files for batch processing of transactions and upload the input file through SFTP.
+- [Batch acknowledgement file](development-resources/batch-processing/advanced-sftp-batch-files/batch-acknowledgement-file.md)
+- [Batch file naming and structure](development-resources/batch-processing/advanced-sftp-batch-files/batch-file-naming-and-structure.md)
+- [Batch request file](development-resources/batch-processing/advanced-sftp-batch-files/batch-request-file.md)
+- [AccountUpdater request file](development-resources/batch-processing/advanced-sftp-batch-files/batch-request-file/accountupdater-request-file.md)
+- [Authorisation request file](development-resources/batch-processing/advanced-sftp-batch-files/batch-request-file/authorisation-request-file.md)
+- [Authorisation for a card payment](development-resources/batch-processing/advanced-sftp-batch-files/batch-request-file/authorisation-request-file/authorisation-for-a-card-payment.md)
+- [Authorisation for a recurring payment](development-resources/batch-processing/advanced-sftp-batch-files/batch-request-file/authorisation-request-file/authorisation-for-a-recurring-payment.md)
+- [Authorisation for ACH Direct Debit](development-resources/batch-processing/advanced-sftp-batch-files/batch-request-file/authorisation-request-file/authorisation-for-ach-direct-debit.md)
+- [Authorisation for an IBAN payment](development-resources/batch-processing/advanced-sftp-batch-files/batch-request-file/authorisation-request-file/authorisation-for-an-iban-payment.md)
+- [Authorisation with airline data](development-resources/batch-processing/advanced-sftp-batch-files/batch-request-file/authorisation-request-file/authorisation-with-airline-data.md)
+- [Modification request file](development-resources/batch-processing/advanced-sftp-batch-files/batch-request-file/modification-request-file.md)
+- [AuthorisationReferral request](development-resources/batch-processing/advanced-sftp-batch-files/batch-request-file/modification-request-file/authorisationreferral-request.md)
+- [Cancel request](development-resources/batch-processing/advanced-sftp-batch-files/batch-request-file/modification-request-file/cancel-request.md)
+- [CancelOrRefund request](development-resources/batch-processing/advanced-sftp-batch-files/batch-request-file/modification-request-file/cancelorrefund-request.md)
+- [Capture request](development-resources/batch-processing/advanced-sftp-batch-files/batch-request-file/modification-request-file/capture-request.md)
+- [Capture with airline data](development-resources/batch-processing/advanced-sftp-batch-files/batch-request-file/modification-request-file/capture-request/capture-with-airline-data.md)
+- [Refund request](development-resources/batch-processing/advanced-sftp-batch-files/batch-request-file/modification-request-file/refund-request.md)
+- [Payout request file](development-resources/batch-processing/advanced-sftp-batch-files/batch-request-file/payout-request-file.md)
+- [Payout request](development-resources/batch-processing/advanced-sftp-batch-files/batch-request-file/payout-request-file/payout-request.md)
+- [PayoutModification request file](development-resources/batch-processing/advanced-sftp-batch-files/batch-request-file/payoutmodification-request-file.md)
+- [PayoutConfirm request](development-resources/batch-processing/advanced-sftp-batch-files/batch-request-file/payoutmodification-request-file/payoutconfirm-request.md)
+- [PayoutDecline request](development-resources/batch-processing/advanced-sftp-batch-files/batch-request-file/payoutmodification-request-file/payoutdecline-request.md)
+- [RefundWithData request file](development-resources/batch-processing/advanced-sftp-batch-files/batch-request-file/refundwithdata-request-file.md)
+- [RefundWithData request](development-resources/batch-processing/advanced-sftp-batch-files/batch-request-file/refundwithdata-request-file/refundwithdata-request.md)
+- [StoreToken request file](development-resources/batch-processing/advanced-sftp-batch-files/batch-request-file/storetoken-request-file.md)
+- [StoreToken request for payout](development-resources/batch-processing/advanced-sftp-batch-files/batch-request-file/storetoken-request-file/storetoken-request-for-payout.md)
+- [Batch result file](development-resources/batch-processing/advanced-sftp-batch-files/batch-result-file.md)
+- [Account Updater result file](development-resources/batch-processing/advanced-sftp-batch-files/batch-result-file/accountupdater-result-file.md)
+- [Authorisation result file](development-resources/batch-processing/advanced-sftp-batch-files/batch-result-file/authorisation-result-file.md)
+- [Modification result file](development-resources/batch-processing/advanced-sftp-batch-files/batch-result-file/modification-result-file.md)
+- [Batch result file with validation errors](development-resources/batch-processing/advanced-sftp-batch-files/batch-result-file/modification-result-file-validationerror.md)
+- [Payout result file](development-resources/batch-processing/advanced-sftp-batch-files/batch-result-file/payout-result-file.md)
+- [PayoutModification result file](development-resources/batch-processing/advanced-sftp-batch-files/batch-result-file/payoutmodification-result-file.md)
+- [RefundWithData result file](development-resources/batch-processing/advanced-sftp-batch-files/batch-result-file/refundwithdata-result-file.md)
+- [Submit modifications in your Customer Area](development-resources/batch-processing/submit-modifications.md): Create and upload input files for batch processing of payment modifications.
+- [Client-side authentication](development-resources/client-side-authentication.md): Learn about the client key and how to generate it.
+- [Migrate to client key](development-resources/client-side-authentication/migrate-from-origin-key-to-client-key.md): Learn about how and why to switch to using the client key.
+- [Currency codes and minor units](development-resources/currency-codes.md): Look up currency codes, and learn about minor units and currency exchange fees.
+- [Data Protection API](development-resources/data-protection-api.md): Use our API to comply with GDPR's right to erasure mandate.
+- [Developer dashboard](development-resources/developer-dashboard.md): Keep an eye on the technical performance of your integration.
+- [Documentation and knowledge tools](development-resources/documentation-tools.md): Discover, access, and get updates to Adyen documentation using AI and programmatic tools.
+- [Adyen's E2EE and P2PE PCI security](development-resources/e2ee-p2pe-comparison.md): Make an informed choice between Adyen's E2EE and P2PE solutions for payment terminals.
+- [Error codes and messages](development-resources/error-codes.md): Learn about the meaning of API error codes.
+- [Libraries](development-resources/libraries.md)
+- [Live endpoints](development-resources/live-endpoints.md): Learn about the structure of live endpoints and additional recommendations for using live endpoints.
+- [Logs](development-resources/logs-resources.md)
+- [API logs](development-resources/logs-resources/api-logs.md): Learn how to use API logs to analyze or debug API requests.
+- [Webhook event logs](development-resources/logs-resources/webhook-event-logs.md): Learn how to use webhook event logs in the test environment
+- [Adyen Model Context Protocol (MCP) server](development-resources/mcp-server.md): Integrate with our APIs using LLMs with our MCP server.
+- [Import data from another payment provider](development-resources/migrating-payment-data.md): Migrate your payments existing data to the Adyen payments platform.
+- [Import data into referral lists](development-resources/migrating-payment-data/import-data-into-referral-lists.md)
+- [Import payment details for recurring payments](development-resources/migrating-payment-data/import-payment-details-for-recurring-payments.md): Learn how to migrate your payment data.
+- [Response handling](development-resources/overview-response-handling.md): Learn about how Adyen handles responses.
+- [PaymentMethodVariant](development-resources/paymentmethodvariant.md)
+- [PCI DSS compliance guide](development-resources/pci-dss-compliance-guide.md): Learn what you need to do to comply with PCI DSS v4.0.1.
+- [PCI compliance levels](development-resources/pci-dss-compliance-guide/merchant-levels.md): Know your current PCI level to determine the validation requirements for PCI DSS compliance.
+- [Engaging a Qualified Security Assessor](development-resources/pci-dss-compliance-guide/pci-with-qsa.md): Learn more about complying with PCI DSS with the help of a QSA.
+- [Self-Assessment Questionnaire A eligibility](development-resources/pci-dss-compliance-guide/saq-a-eligibility.md): Determine if you are eligible for SAQ A, and learn about changed PCI DSS script security requirements for SAQ A.
+- [Script security for ecommerce](development-resources/pci-dss-compliance-guide/script-security.md): Implement script security on your ecommerce payment page to comply with PCI DSS v4.0.1 requirements.
+- [Vulnerability scanning for ecommerce](development-resources/pci-dss-compliance-guide/vulnerability-scanning-regulation.md): Engage a scanning vendor as required under SAQ-A to identify potential vulnerabilities.
+- [Raw responses](development-resources/raw-acquirer-responses.md): Learn the meaning of raw acquirer responses.
+- [Mapping to Visa system integrity fee categories](development-resources/raw-acquirer-responses/visa-integrity-fees.md): For your retry logic, map raw responses to Visa fee categories related to excessive retries and data quality.
+- [Refusal reasons](development-resources/refusal-reasons.md): Learn about the reasons why a payment authorisation can be refused.
+- [HTTP status codes](development-resources/response-handling.md): Learn how to handle HTTP responses.
+- [Security resources](development-resources/security.md): Keep your payment environment secure with our security resources.
+- [API security](development-resources/security/api-security.md): Best practices for a secure use of APIs.
+- [Identity and access management](development-resources/security/iam.md): Authentication best practices for a secure implementation.
+- [Handling incidents](development-resources/security/incidents.md): Best practices for incident detection and response.
+- [Protecting your Adyen integration](development-resources/security/integration-security.md): Best practices to mitigate security risks in your integration with Adyen.
+- [Allowlisting IP addresses](development-resources/security/integration-security/allowlisting.md): Best practices to manage IP addresses.
+- [Secure coding](development-resources/security/secure-coding.md): Enhance the security of your applications through secure development practices.
+- [Protecting sensitive data](development-resources/security/sensitive-data.md): Protect sensitive information by implementing encryption good practices.
+- [PGP encryption](development-resources/security/sensitive-data/pgp-encryption.md): Register your PGP key with Adyen.
+- [Transport Layer Security (TLS)](development-resources/security/sensitive-data/tls.md): Use the correct TLS configuration to protect data during transmission.
+- [Surcharge compliance guide](development-resources/surcharge-compliance.md): Comply with general and regional requirements for applying surcharges.
+- [Test cards and credentials](development-resources/test-cards-and-credentials.md): Use test credentials to test your integration.
+- [Alternative payment methods test credentials](development-resources/test-cards-and-credentials/alternative-payment-method-credentials.md): Test your integration with test credentials for other payment methods.
+- [Create test cards](development-resources/test-cards-and-credentials/create-test-cards.md): Create custom card numbers to test your integration with Adyen.
+- [Test cards API reference](development-resources/test-cards-and-credentials/create-test-cards/test-cards-api.md)
+- [Test card numbers](development-resources/test-cards-and-credentials/test-card-numbers.md): Use our test card numbers to test your integration.
+- [Testing your online payments integration](development-resources/testing.md): Troubleshoot issues with your online payment integration before it goes live.
+- [Testing 3D Secure 2 authentication](development-resources/testing/3d-secure-2-authentication.md): Test 3D Secure 2 authentication with your integration and troubleshoot issues before it goes live.
+- [Testing payments and modifications](development-resources/testing/payments-and-modifications.md): Test payments and modifications with your integration and troubleshoot issues before it goes live.
+- [Testing result codes and refusal reasons](development-resources/testing/result-codes.md): Test getting result codes and refusal reasons with your integration and troubleshoot issues before going live.
+- [Testing card CVC/CVV/CID result codes](development-resources/testing/result-codes/cvc-cvv-cid-result-codes.md): Test getting card CVC/CVV/CID result codes with your integration and troubleshoot issues before it goes live.
+- [Testing risk features](development-resources/testing/risk-features.md): Test risk features with your integration and troubleshoot issues before it goes live.
+- [Testing tokenization](development-resources/testing/tokenization.md): Test the tokenization with your integration and troubleshoot issues before it goes live.
+- [Versioning](development-resources/versioning.md): Find out how Adyen applies versioning to APIs and server-side libraries.
+- [Webhooks](development-resources/webhooks.md): Receive important updates related to events.
+- [Configure and manage webhooks](development-resources/webhooks/configure-and-manage.md): Learn how to configure and manage subscriptions to Adyen webhooks.
+- [Handle webhook events](development-resources/webhooks/handle-webhook-events.md): Learn how to handle Adyen webhook events.
+- [Secure webhooks](development-resources/webhooks/secure-webhooks.md): Learn about best practices for securing your webhooks.
+- [Verify HMAC signatures](development-resources/webhooks/secure-webhooks/verify-hmac-signatures.md): Verify the integrity of webhook events using HMAC signatures.
+- [Troubleshoot webhooks](development-resources/webhooks/troubleshoot.md): Find, diagnose, and resolve webhook delivery failures using the tools in your Customer Area.
+- [Webhook structure and types](development-resources/webhooks/webhook-types.md): Learn which webhook types are sent for each event.
+- [Account settings webhooks](development-resources/webhooks/webhook-types/account-settings-webhooks.md): Receive status updates for your company and merchant accounts and stores.
+- [Additional settings](development-resources/webhooks/webhook-types/additional-settings.md): Receive additional shopper and transaction information in standard webhooks.
+
+## Overview
+Expand your offering by providing financial products to your users
+
+- [Financial products](financial-products.md): Expand your offering by providing financial products to your users
+
+## Get started with Adyen
+An overview of the steps to start accepting payments using Adyen.
+
+- [Get started with Adyen](get-started-with-adyen.md): An overview of the steps to start accepting payments using Adyen.
+- [Adyen glossary](get-started-with-adyen/adyen-glossary.md): This glossary contains general terms used in the payments industry, and should help to demystify the world of payments.
+- [Requirements for your live account application](get-started-with-adyen/application-requirements.md): Find out what you need for your live account application.
+
+## Industries and markets
+See what features and recommendations Adyen has to offer for your industry or market.
+
+- [Industries and markets](industries.md): See what features and recommendations Adyen has to offer for your industry or market.
+- [Features per industry](industries/feature-packs.md): See what features your Adyen integration needs for your industry.
+- [Major sports event readiness](industries/major-sports-event.md): Prepare your in-person payments for the influx of international visitors during major international soccer tournaments.
+- [Markets](industries/markets.md): Dive into overviews and discussions about specific markets.
+- [Compliant payments in India](industries/markets/india.md): Information you need to be aware of when operating in India.
+- [Compliant payments in Japan](industries/markets/japan.md): Information you need to be aware of when operating in Japan.
+- [Credit Card Security Guidelines](industries/markets/japan/credit-card-security-guidelines-compliance-guide.md): Learn about the Credit Card Security Guidelines 5.0 in Japan.
+- [Compliance with the SCTA and PSA](industries/markets/japan/scta-and-psa.md): Learn about how to comply with the SCTA and PSA when processing domestic payments in Japan.
+- [特商法と資金決済法の遵守](industries/markets/japan/scta-and-psa/japanese.md): 日本国内で取引を行う場合の特商法と資金決済法の遵守について.
+- [Peak season readiness](industries/peak-season.md): Learn what Adyen does and what you can do to be ready for the busiest period in the year.
+- [Adyen for Platforms](industries/peak-season/afp.md): Be aware of topics to address specifically on your platform or marketplace.
+- [Adyen Giving](industries/peak-season/giving.md): Let your customers donate to a nonprofit when they make a purchase.
+- [In-person payments](industries/peak-season/in-person-payments.md): Order hardware in time, and use the right software version and features.
+- [Online payments](industries/peak-season/online-payments.md): Use the right payment methods and check the health of your integration.
+- [Refunds and payouts](industries/peak-season/refunds.md): Be ready for an increase in (omnichannel) refunds and desired changes in payout schedules.
+- [Risk and disputes](industries/peak-season/risk-and-disputes.md): Find out how to optimize your risk and dispute management setup for peak season.
+- [Status updates and help](industries/peak-season/status-and-help.md): Stay informed about the status of the Adyen payments platform, and know how to contact Support.
+
+## Intelligent Money Movement
+Combine payment processing with fund management and financial capabilities
+
+- [Intelligent Money Movement](intelligent-money-movement.md): Combine payment processing with fund management and financial capabilities
+
+## Issuing
+Create virtual and physical cards for your users.
+
+- [Adyen Issuing](issuing.md): Create virtual and physical cards for your users.
+- [Enroll cards in 3D Secure](issuing/3d-secure.md): Learn how to enroll cards in 3D Secure to authenticate the cardholder during online transactions.
+- [Using the out-of-band authentication SDK](issuing/3d-secure/oob-auth-sdk.md): Learn how to implement our SDK for out-of-band (OOB) authentication.
+- [Authenticate cardholders using the Authentication SDK](issuing/3d-secure/oob-auth-sdk/authenticate-cardholders.md): Use our Authentication SDK for out-of-band authentication of payments made with Adyen-issued cards.
+- [Install the Authentication SDK for mobile devices](issuing/3d-secure/oob-auth-sdk/install-sdk-mobile.md): Learn how to install Adyen's Authentication SDK for implementing out-of-band authentication.
+- [Manage mobile devices registered for SCA](issuing/3d-secure/oob-auth-sdk/manage-devices.md): Learn how to manage devices registered for Strong Customer Authentication (SCA).
+- [Register a mobile SCA device](issuing/3d-secure/oob-auth-sdk/register-devices.md): Use our Authentication SDK to register an iOS or Android device for out-of-band authentication of payments.
+- [One-time password (OTP) authentication](issuing/3d-secure/password-otp.md): Learn how to add the cardholder's mobile phone number, email address, and a password to support 3D Secure.
+- [Troubleshooting failed payments](issuing/3d-secure/troubleshooting.md): Learn about the common reasons why payments that go through 3D Secure authentication might fail.
+- [Account holder status](issuing/account-holder-status.md): Learn about how different status values affect your users.
+- [Account structure](issuing/account-structure-resources.md): Understand account structures to design an Issuing integration that suits your business needs.
+- [Account structure with Embedded issuing](issuing/account-structure-resources/issuing-embedded.md): Understand how Issuing can be connected to your Adyen for Platforms integration.
+- [Account structure for Enterprise issuing](issuing/account-structure-resources/issuing-enterprise.md): Understand the account structure that you need if you want to offer Adyen-issued cards.
+- [Legal entity management](issuing/account-structure-resources/legal-entity-management.md): Understand legal entities, their importance in the verification process and place in your account structure.
+- [Add and manage funds](issuing/add-manage-funds.md): Add and manage funds on balance accounts.
+- [External bank transfer](issuing/add-manage-funds/external-bank-transfer.md): Fund balance accounts by sending a bank transfer from an external bank account.
+- [Funds transfers](issuing/add-manage-funds/funds-transfers.md): Transfer funds internally to balance accounts.
+- [Process payments](issuing/add-manage-funds/process-payments.md): Learn how to acquire payments and use these payments to fund your Adyen-issued cards.
+- [Make a payment](issuing/add-manage-funds/process-payments/make-a-payment.md): Learn how to process online and in-person payments in combination with your Issuing integration.
+- [Top up accounts](issuing/add-manage-funds/top-ups.md): Pull funds into balance accounts using top-ups.
+- [Create recurring top-ups](issuing/add-manage-funds/top-ups/create-recurring-top-ups.md): Learn how to configure recurring top-ups for your balance accounts.
+- [Manage recurring top-ups](issuing/add-manage-funds/top-ups/manage-recurring-top-ups.md): Learn how to view, change, and delete recurring top-ups.
+- [Show Terms of Service document](issuing/add-manage-funds/top-ups/sign-terms-of-service.md): Get your cardholders to accept Adyen's Terms of Service
+- [Top-up webhooks](issuing/add-manage-funds/top-ups/top-up-webhooks.md): Stay updated about changes to the recurring top-ups on your platform.
+- [process payments label](issuing/authentication-label.md)
+- [Payment authorisation](issuing/authorisation.md): Learn about the payment authorisation flow and how you can control payment approvals
+- [Use relayed authorisation](issuing/authorisation/relayed-authorisation.md): Approve or decline payments by responding to relayed authorisation webhooks.
+- [Use transaction rules](issuing/authorisation/transaction-rules.md): Evaluate transactions with predefined conditions and outcomes.
+- [Create and manage rules](issuing/authorisation/transaction-rules/create-and-manage.md): Use transaction rules to automatically approve or decline a transaction.
+- [Examples of transaction rules](issuing/authorisation/transaction-rules/examples.md): See examples of use cases and how they are defined as transaction rules.
+- [View available limits](issuing/authorisation/transaction-rules/view-available-limits.md): View details about the limits set by your transaction rules or capability levels.
+- [Balance types](issuing/balance-types.md): Learn about the different balance types in your balance accounts.
+- [Track balance updates](issuing/balance-updates.md): Learn about balance changes and how you can get notified about them.
+- [Configure balance webhooks](issuing/balance-updates/configure-balance-webhook.md): Learn how you can configure and receive automatic notifications about the balance changes in your balance platform.
+- [Manage your balance webhook settings](issuing/balance-updates/manage-balance-webhook.md): Learn how you can update or delete your balance webhook settings.
+- [Example use cases](issuing/balance-updates/use-cases.md): See examples of how you can configure the balance webhook for specific use cases.
+- [Build user dashboards with UI components](issuing/build-user-dashboards.md): Use Platform Experience components to build interactive dashboards for your users.
+- [Card-on-file network tokens](issuing/card-on-file-tokens.md): Learn the process of creating a network token through card-on-file tokenization.
+- [Build your interface with UI component libraries](issuing/components-overview.md): Discover prebuilt UI component libraries that simplify your integration with Adyen and reduce your time to launch.
+- [Create cards](issuing/create-cards.md): Learn how to create and activate cards.
+- [Generate and download Balance Platform Reports](issuing/generate-download-reports.md): Learn how to generate and get Balance Platform reports.
+- [Get started](issuing/get-started.md): An overview of the steps from signing up for an Issuing account to going live.
+- [Integration and go-live checklist](issuing/integration-checklist.md): Checklist for building and taking your Issuing integration live.
+- [KYC verification insights](issuing/kyc-insights.md): Evaluate the performance of verification and onboarding processes on your platform.
+- [Verification codes](issuing/kyc-verification-codes.md): Verification errors and remediation codes in webhooks or API responses
+- [General error codes](issuing/kyc-verification-codes/general-verification-errors.md)
+- [Remediating action codes](issuing/kyc-verification-codes/remediating-actions.md)
+- [Suberror codes](issuing/kyc-verification-codes/sub-errors.md)
+- [Manage access for your team](issuing/manage-access.md): Learn how to manage your integration in the Customer Area.
+- [API credentials for your balance platform](issuing/manage-access/api-credentials-web-service.md): Generate and configure credentials for API requests related to the Balance Platform.
+- [Roles for API credentials](issuing/manage-access/webservice-roles.md): Learn what roles your API credential needs to perform an action
+- [Manage account holders](issuing/manage-account-holders.md): Learn how to manage account holders on your platform.
+- [Manage balance accounts](issuing/manage-balance-accounts.md): View and manage the balance accounts in your platform.
+- [Manage card data](issuing/manage-card-data.md): Learn how to allow your cardholders to manage their primary account number (PAN) and personal identification number (PIN).
+- [Change PIN using standard encryption methods](issuing/manage-card-data/change-pin.md): Learn how to allow your cardholders change their personal identification number (PIN).
+- [Change PIN using Adyen's iOS SDK](issuing/manage-card-data/change-pin-ios-sdk.md): Allow your cardholders change their personal identification number (PIN).
+- [Reveal card details using standard encryption methods](issuing/manage-card-data/reveal-card-details.md): Allow your cardholders to see their card verification code (CVC), primary account number (PAN) and expiration date.
+- [Reveal card details using Adyen's iOS SDK](issuing/manage-card-data/reveal-card-details-ios-sdk.md): Allow your cardholders to see their card verification code (CVC), primary account number (PAN), and expiration date.
+- [Reveal PIN using standard encryption methods](issuing/manage-card-data/reveal-pin.md): Allow your cardholders see their personal identification number (PIN).
+- [Reveal PIN using Adyen's iOS SDK](issuing/manage-card-data/reveal-pin-ios-sdk.md): Allow your cardholders see their personal identification number (PIN).
+- [Manage cards](issuing/manage-cards.md): Learn how to change the status of a card.
+- [Manage legal entities](issuing/manage-legal-entities.md): View and manage your users' legal entity resources.
+- [Manage liable balance accounts](issuing/manage-liable-accounts.md): Understand and manage the different liable accounts in your balance platform.
+- [Manage network tokens](issuing/manage-network-tokens.md): Learn how to manage network tokens for cards added to digital wallets.
+- [Overview of network tokens](issuing/network-tokens.md): Learn how to use network tokens with your Adyen-issued card.
+- [Onboard and verify users](issuing/onboard-users.md): Learn to move your users through the verification process.
+- [Onboarding components](issuing/onboard-users/components.md): Use Adyen's prebuilt UI components to collect information from your users as part of your onboarding flow.
+- [Customize and test hosted onboarding](issuing/onboard-users/customize-hosted-onboarding.md): Learn how to customize, test, and troubleshoot your hosted onboarding page.
+- [Onboarding steps for issuing](issuing/onboard-users/onboarding-steps.md): See how to onboard your card users.
+- [Terms of Service](issuing/onboard-users/terms-of-service.md): Get your users to accept Adyen's Terms of Service
+- [Payment stages](issuing/payment-stages.md): Learn about the payment stages and when funds are added to or deducted from the balance account.
+- [View payment details](issuing/payment-stages/check-details-payment.md): View information about payment activity across your platform
+- [Raise disputes for transactions made with an Adyen-issued card](issuing/raise-disputes.md): Learn about the types of disputes you can raise and how to track a dispute's status throughout its lifecycle.
+- [Provide supporting information as attachments](issuing/raise-disputes/attach-supporting-information.md): Add supporting documentation for a raised dispute, and manage attachments.
+- [Raise a dispute for a duplicate charge](issuing/raise-disputes/duplicate.md): Learn how to raise a dispute for a duplicate charge made either on a single card, or on two Adyen-issued cards.
+- [Raise a dispute for fraudulent activities](issuing/raise-disputes/fraud.md): Learn how to raise a dispute for fraudulent activity, or when a card has been lost or stolen.
+- [Manage disputes](issuing/raise-disputes/manage-disputes.md): Edit information about a dispute, and submit or close a raised dispute.
+- [Raise a dispute for non-delivery of goods or services](issuing/raise-disputes/not-delivered.md): Learn how to raise disputes for goods or services that were not delivered.
+- [Reconcile balances](issuing/reconcile-balances.md): Learn how to reconcile fund movements between your merchant account and the balance platform using settlement and balance platform reports.
+- [Report types](issuing/report-types.md): Track funds, book costs against balance accounts, and reconcile balances using reports.
+- [Balance Platform Accounting Report](issuing/report-types/balance-platform-accounting-report.md): Get an overview of the financial activities on your platform.
+- [Authorization rates and troubleshooting](issuing/report-types/balance-platform-accounting-report/authorization-rate.md): Get insights into your authorization rate using the Balance Platform Accounting Report.
+- [Cash management](issuing/report-types/balance-platform-accounting-report/cash-management.md): Support cash management using the Balance Platform Accounting report.
+- [Payment lifecycle](issuing/report-types/balance-platform-accounting-report/payment-lifecycle.md): Track payment lifecycles using the Balance Platform accounting report.
+- [Balance Report](issuing/report-types/balance-report.md): Get an overview of the balances across your platform.
+- [Payment Instrument Report](issuing/report-types/payment-instrument-report.md): Get an overview of all payment instruments in your platform.
+- [Received Payments Report](issuing/report-types/received-payments-report.md): Get the details of the payments and transactions made by card users.
+- [Settle funds](issuing/settle-funds.md): Learn how and when funds are made available in the balance platform.
+- [Test verification/KYC scenarios](issuing/test-verification-errors.md): Learn how you can test your error handling flows.
+- [Network tokens for digital wallets](issuing/tokens-digital-wallet.md): Learn the process of creating a network token for a digital wallet.
+- [Apple Pay in-app provisioning](issuing/tokens-digital-wallet/apple-pay-provisioning.md): Learn how to integrate Apple Pay in-app provisioning.
+- [Allow a card to use network tokens for digital wallets](issuing/tokens-digital-wallet/authentication-data.md): Learn how to enable an Adyen-issued card
+- [Track transactions](issuing/transactions.md): Use our API to get updates about transactions in your balance platform.
+- [Validation types and refusal reasons](issuing/validation-checks.md): Learn about what kind of validations Adyen performs before authorising a transaction.
+- [Verification process](issuing/verification-overview.md): Learn how Adyen verifies the users in your platform.
+- [User capabilities](issuing/verification-overview/capabilities.md): Learn what capabilities your users can have in your platform
+- [Determine verification requirements](issuing/verification-requirements.md): Learn what verification information you must collect from your users
+- [Data formats per country/region](issuing/verification-requirements/data-formats-per-country.md): Find out the accepted formats for identification and registration numbers in different countries and regions.
+- [Requirements for document uploads](issuing/verification-requirements/document-requirements.md): Check the size, file format, and information required when uploading documents.
+- [Reference for additional capabilities](issuing/verification-requirements/reference-additional-products.md): Learn what additional information is required to issue cards to your users
+- [Brand-specific industry codes list](issuing/verification-requirements/reference-additional-products/brand-specific-industry-codes.md): Select the industry code that most accurately represents the brand and the business activity of your user.
+- [Industry codes list](issuing/verification-requirements/reference-additional-products/industry-codes.md): Select the industry code that most accurately represents the business activity of your user.
+- [Required information](issuing/verification-requirements/required-kyc-information.md)
+- [Issuing webhook types](issuing/webhook-types.md): Learn which webhook types are sent for each event.
+- [Webhooks for fund transfer events](issuing/webhook-types/fund-transfers-webhooks.md): Learn which webhooks are sent when you move funds to or from balance accounts.
+- [Webhooks for network tokens](issuing/webhook-types/network-tokens-events.md): Learn which webhooks Adyen sends when your cardholders add Adyen-issued cards to digital wallets.
+- [Webhooks for payment events](issuing/webhook-types/payment-events.md): Use webhooks to keep track of payment stages.
+
+## Marketplaces
+Onboard users of your marketplace, process payments for them, and pay out their funds.
+
+- [Marketplaces](marketplaces.md): Onboard users of your marketplace, process payments for them, and pay out their funds.
+- [Account holder status](marketplaces/account-holder-status.md): Learn about how different status values affect your users.
+- [Account structure and resources](marketplaces/account-structure-resources.md): Understand account structures to design a marketplace that suits your business needs.
+- [Account structure with financial products](marketplaces/account-structure-resources/financial-products.md): Understand how additional financial products can be connected to your platform account.
+- [Legal entity management](marketplaces/account-structure-resources/legal-entity-management.md): Understand legal entities, their importance in the verification process and place in your account structure.
+- [Marketplace account structure](marketplaces/account-structure-resources/marketplace-structure.md): Understand your account structures to design a marketplace that suits your business needs.
+- [Balance types](marketplaces/balance-types.md): Learn about the different balance types in your balance accounts.
+- [Track balance updates](marketplaces/balance-updates.md): Learn about balance changes and how you can get notified about them.
+- [Configure balance webhooks](marketplaces/balance-updates/configure-balance-webhook.md): Learn how you can configure and receive automatic notifications about the balance changes in your balance platform.
+- [Manage your balance webhook settings](marketplaces/balance-updates/manage-balance-webhook.md): Learn how you can update or delete your balance webhook settings.
+- [Example use cases](marketplaces/balance-updates/use-cases.md): See examples of how you can configure the balance webhook for specific use cases.
+- [Build user dashboards with UI components](marketplaces/build-user-dashboards.md): Use Platform Experience components to build interactive dashboards for your users.
+- [Cash out pending funds instantly](marketplaces/cash-out-instantly.md): Instantly make available your user's pending balance.
+- [Make a cashout request](marketplaces/cash-out-instantly/cashout-request.md): Learn how to make a cashout request using Adyen's API.
+- [Webhooks for cashouts](marketplaces/cash-out-instantly/cashout-webhooks.md): Learn about the webhooks that Adyen sends for events related to cashouts.
+- [Checkout components](marketplaces/checkout-components.md): Use Adyen's prebuilt components to show a checkout page with various payment methods to your users.
+- [Compliance guidelines for financial products](marketplaces/compliance-financial-products.md): Learn how to remain compliant with financial regulations when offering financial products in your platform.
+- [Account statements for business accounts and Issuing](marketplaces/compliance-financial-products/account-statements.md): Learn about the requirements for account statements that you present to your users for business accounts and issued cards.
+- [Customer complaints and escalation](marketplaces/compliance-financial-products/customer-complaints.md): Learn about types of customer complaints and proper complaint handling.
+- [Customer service and support](marketplaces/compliance-financial-products/customer-service-support.md): Learn about the compliance guidelines you need to follow when offering support to your users.
+- [EU depositor information sheet](marketplaces/compliance-financial-products/eu-depositor-info-sheet.md): Information about deposit protection in the EU.
+- [Foreign exchange fees](marketplaces/compliance-financial-products/foreign-exchange-fees.md): Learn about foreign exchange fees.
+- [Registration as an intermediary in France](marketplaces/compliance-financial-products/french-intermediary.md): To be allowed to offer financial products to French users, register as an intermediary with ORIAS.
+- [Keeping records](marketplaces/compliance-financial-products/keeping-records.md): Learn about the guidelines for keeping records regarding financial products.
+- [Material for marketing and communication with users](marketplaces/compliance-financial-products/marketing-user-communication.md): Learn about the requirements and review process for your collateral material about financial product offerings.
+- [Pricing and eligibility](marketplaces/compliance-financial-products/pricing-and-eligibility.md): Learn how to disclose prices, fees, and requirements for financial products.
+- [Notification and reporting to Adyen](marketplaces/compliance-financial-products/reporting-to-adyen.md): Learn what situations to notify Adyen of and what reports to submit periodically.
+- [User application and interface](marketplaces/compliance-financial-products/user-interface.md): Learn about the compliance requirements for your user interface and application.
+- [Additional user interface requirements for Capital](marketplaces/compliance-financial-products/user-interface/capital-requirements.md): Learn about the additional compliance requirements for your user interface related to offering Capital.
+- [Vulnerable users (UK and Ireland only)](marketplaces/compliance-financial-products/vulnerable-users.md): Learn how to support potential users in vulnerable circumstances.
+- [Build your interface with UI component libraries](marketplaces/components-overview.md): Discover prebuilt UI component libraries that simplify your integration with Adyen and reduce your time to launch.
+- [Currency conversion](marketplaces/currency-conversion.md): Learn how to convert the currency of a transaction.
+- [Convert the currency of a payment](marketplaces/currency-conversion/payments.md): Learn how to convert the currency of a payment.
+- [Fix the cost of goods in the processing currency](marketplaces/currency-conversion/payments/fix-processing-currency.md): Learn how to convert the currency of a payment when the cost of the goods is fixed in the processing currency
+- [Fix the cost of goods in the settlement currency](marketplaces/currency-conversion/payments/fix-settlement-currency.md): Learn how to convert the currency of a payment when the cost of the goods is fixed in the settlement currency
+- [Convert the currency of a refund](marketplaces/currency-conversion/refunds.md): Learn how to convert the currency of a refund.
+- [Book the remainder to your platform](marketplaces/currency-conversion/refunds/your-platform.md): Learn how to convert the currency of a refund and book the remainder to your platform.
+- [Book the remainder to your user](marketplaces/currency-conversion/refunds/your-user.md): Learn how to convert the currency of a refund and book the remainder to your user.
+- [Custom payouts](marketplaces/custom-payouts.md): Pay out your user's funds to their verified bank account using customized schedules and settlement logic.
+- [Configure settlement delay](marketplaces/custom-payouts/configure-settlement-delay.md): Learn how you can change the default settlement delay for your users' balance accounts.
+- [Pay out on demand](marketplaces/custom-payouts/on-demand-payouts.md): Initiate an on-demand payout to your user's verified bank account.
+- [Approve or cancel payouts](marketplaces/custom-payouts/on-demand-payouts/approve-cancel-payouts.md): Allow members of your team to approve or cancel payouts before Adyen processes them.
+- [Configure custom payout schedules](marketplaces/custom-payouts/scheduled-payouts.md): Set up scheduled automatic payouts to your user's verified bank account.
+- [View the custom payout schedule executions](marketplaces/custom-payouts/scheduled-payouts/view-custom-payout-executions.md): You can view all payout executions of a custom payout schedule on your balance account.
+- [Transfer routes](marketplaces/custom-payouts/transfer-routes.md): Learn how to get the optimal routes for your payouts.
+- [Financial products](marketplaces/financial-products.md): Expand your offering by providing financial products to your users
+- [Get started](marketplaces/get-started.md): An overview of the steps from signing up for Adyen for Platforms to going live.
+- [Identify and mitigate user risk](marketplaces/identify-account-holder-risk.md): Use Score to spot potential malicious activities from users in your marketplace.
+- [Integration and go-live checklist](marketplaces/integration-checklist.md): Checklist for building and taking your Adyen for Platforms integration live.
+- [Transfer funds internally](marketplaces/internal-fund-transfers.md): Manage funds within your marketplace.
+- [Approve or cancel transfers](marketplaces/internal-fund-transfers/approve-cancel-transfers.md): Allow members of your team to approve or cancel transfers before Adyen processes them.
+- [Webhooks](marketplaces/internal-fund-transfers/internal-transfer-webhooks.md): Find out which webhooks Adyen sends for internal funds transfers.
+- [Initiate on-demand internal funds transfers](marketplaces/internal-fund-transfers/on-demand-fund-transfers.md): Send funds or initiate an internal direct debit between balance accounts within your marketplace.
+- [Return transferred funds](marketplaces/internal-fund-transfers/return-transfers.md): Return funds to the sender of the original internal transfer, without creating a new transfer.
+- [Schedule internal funds transfers](marketplaces/internal-fund-transfers/scheduled-fund-transfers.md): Create a schedule to automatically transfer funds between balance accounts within your marketplace.
+- [KYC verification insights](marketplaces/kyc-insights.md): Evaluate the performance of verification and onboarding processes on your platform.
+- [Verification codes](marketplaces/kyc-verification-codes.md): Verification errors and remediation codes in webhooks or API responses
+- [General error codes](marketplaces/kyc-verification-codes/general-verification-errors.md)
+- [Remediating action codes](marketplaces/kyc-verification-codes/remediating-actions.md)
+- [Suberror codes](marketplaces/kyc-verification-codes/sub-errors.md)
+- [Manage access for your team](marketplaces/manage-access.md): Learn how to manage your integration in your Customer Area.
+- [API credentials for your balance platform](marketplaces/manage-access/api-credentials-web-service.md): Generate and configure credentials for API requests related to the balance platform
+- [Roles for API credentials](marketplaces/manage-access/webservice-roles.md): Learn what roles your API credential needs to perform an action
+- [Manage account holder risk](marketplaces/manage-account-holder-risk.md): Review and manage the risk settings of your users.
+- [Manage account holders](marketplaces/manage-account-holders.md): Learn how to manage account holders on your marketplace.
+- [Manage balance accounts](marketplaces/manage-balance-accounts.md): View and manage the balance accounts in your marketplace.
+- [Manage legal entities](marketplaces/manage-legal-entities.md): View and manage your users' legal entity resources.
+- [Manage liable balance accounts](marketplaces/manage-liable-accounts.md): Understand and manage the different liable accounts in your marketplace.
+- [Manage your reserve account](marketplaces/manage-reserve-account.md): Understand and manage the reserve account in your platform.
+- [Manage transfer instruments](marketplaces/manage-transfer-instruments.md): Learn how to manage transfer instruments on your platform.
+- [Managed payouts](marketplaces/managed-payouts.md): Set up automatic and optimized payouts using preconfigured managed payout schedules on your balance platform.
+- [Use managed payouts](marketplaces/managed-payouts/use-managed-payouts.md): Set up automatic and optimized payouts using preconfigured managed payout schedules on your balance platform.
+- [View payout executions](marketplaces/managed-payouts/view-payout-executions.md): You can view all payout executions of a managed payout schedule on your balance account.
+- [Multi pay-in](marketplaces/multi-pay-in.md): Learn how you can consolidate payments processed by Adyen and a third-party payment provider in your balance platform.
+- [Allocate third-party payments](marketplaces/multi-pay-in/payments.md): Learn how you can transfer payments processed by a third-party payment provider to your balance platform.
+- [Receive funds](marketplaces/multi-pay-in/receive-funds.md): Receive funds from your pay-in partner in your multi pay-in account.
+- [Refund third-party payments](marketplaces/multi-pay-in/refunds.md): Learn how to refund payments processed by third-party providers, but settled in your user's balance accounts.
+- [Top up multi pay-in account](marketplaces/multi-pay-in/top-up-multi-pay-in.md): Top up the balance of your multi pay-in account with funds from your liable balance account.
+- [Onboard and verify users](marketplaces/onboard-users.md): Learn to move your users through the onboarding and verification process.
+- [Onboarding components](marketplaces/onboard-users/components.md): Use Adyen's prebuilt UI components to collect information from your users as part of your onboarding flow.
+- [Customize and test hosted onboarding](marketplaces/onboard-users/customize-hosted-onboarding.md): Learn how to customize, test, and troubleshoot your hosted onboarding page.
+- [Onboarding steps for marketplaces](marketplaces/onboard-users/onboarding-steps.md): See how to onboard users in your marketplace.
+- [Onboarding versions](marketplaces/onboard-users/onboarding-versions.md): Learn how you can keep your integration up-to-date with the latest onboarding version.
+- [Onboarding v4](marketplaces/onboard-users/onboarding-versions/onboarding-v4.md): Learn about the changes in onboarding v4.
+- [Terms of Service](marketplaces/onboard-users/terms-of-service.md): Get your users to accept Adyen's Terms of Service
+- [Payment methods](marketplaces/payment-methods.md): Learn how which payment methods we support for your integration.
+- [Add payment methods](marketplaces/payment-methods/add-payment-methods.md): Learn how to add payment methods to your merchant account.
+- [Manage payment methods](marketplaces/payment-methods/manage-payment-methods.md): Learn how to manage the payment methods your users can accept.
+- [Manage payment methods through API](marketplaces/payment-methods/manage-payment-methods/api.md): Learn how to manage your payment methods for your marketplace using the Management API.
+- [Manage payment methods in your Customer Area](marketplaces/payment-methods/manage-payment-methods/customer-area.md): Learn how to manage your payment methods in your marketplace using the Customer Area.
+- [Calculating the payout amount](marketplaces/payout-amount.md): Learn how Adyen calculates the amount that you can be paid out using using managed or custom payout schedules.
+- [Payout descriptions](marketplaces/payout-descriptions.md): Learn how you can customize payout descriptions that appear on your users' bank statements.
+- [Payout reconciliation](marketplaces/payout-reconciliation.md): Learn how to reconcile payouts and choose the right report or webhook for your business needs.
+- [Payout transfer webhooks](marketplaces/payout-webhooks.md): Find out which webhooks Adyen sends for payout-related events.
+- [Prepare the reports](marketplaces/prepare-reports.md): Configure, download, and combine reports.
+- [Get platform reports](marketplaces/prepare-reports/generate-download-reports.md): Learn how to generate and download reports for your balance platform automatically or manually.
+- [Process payments](marketplaces/process-payments.md): Learn how to enable your users to accept payments, and how split them between balance account in your platform.
+- [Common reconciliation processes](marketplaces/reconciliation-use-cases.md): Use reports to track and reconcile transactions for the accounts in your balance platform.
+- [First year operational tasks](marketplaces/reconciliation-use-cases/first-year-focus.md): An overview of the key reporting use cases for reconciliation to prioritize in your first year of operation.
+- [Marketplace-level reporting](marketplaces/reconciliation-use-cases/first-year-focus/platform-level-reporting.md): An overview of the key reporting use cases to prioritize for your business.
+- [User-level reporting](marketplaces/reconciliation-use-cases/first-year-focus/platform-user-level-reporting.md): An overview of the key reporting use cases to prioritize for your marketplace's users.
+- [Liable account summary](marketplaces/reconciliation-use-cases/liable-account-summary.md): View the starting and ending balances of your liable account for a chosen time frame.
+- [Reconcile fees](marketplaces/reconciliation-use-cases/reconcile-fees.md): Track and reconcile fees in your balance platform.
+- [Reconcile payments](marketplaces/reconciliation-use-cases/reconcile-payments.md): Reconcile the funds from payment processing to the accounts in your balance platform.
+- [Reconcile fund transfers](marketplaces/reconciliation-use-cases/reconcile-transfers.md): Track payouts (bank transfers) and internal transfers in your balance platform.
+- [Verify balances](marketplaces/reconciliation-use-cases/verify-balances.md): Spot-check account balance positions across your balance platform.
+- [Reports and fee types](marketplaces/reports-and-fees.md): Learn about relevant report data and how you can use it to reconcile your balance platform accounts.
+- [Balance Platform Accounting Report](marketplaces/reports-and-fees/balance-platform-accounting-report.md): Get an overview of all financial activities on your balance platform.
+- [Balance Platform Balance Report](marketplaces/reports-and-fees/balance-report.md): Get an overview of the balances across your balance platform.
+- [Balance Platform Fee report](marketplaces/reports-and-fees/fee-report.md): Get an overview of monthly fees charged to your balance platform users.
+- [Balance Platform Payout report](marketplaces/reports-and-fees/payout-report.md): Get an overview of daily, weekly, or monthly payouts to your balance platform users.
+- [Balance Platform Statement report](marketplaces/reports-and-fees/statement-report.md): Get the starting and ending balance, and the balance changes throughout the day.
+- [Settle funds](marketplaces/settle-funds.md): Learn how and when funds are made available for you and your users.
+- [Configure sales day closing time](marketplaces/settle-funds/configure-closing-time.md): Learn how you can configure the closing time for a sales day.
+- [Pass-through settlement](marketplaces/settle-funds/pass-through-settlement.md): Learn how the pass-through settlement works.
+- [Split transactions between balance accounts](marketplaces/split-transactions.md): Learn how to split transactions between balance accounts in your marketplace.
+- [Split chargebacks](marketplaces/split-transactions/split-chargebacks.md): Learn how to handle the disputed amount during a chargeback.
+- [Split payments at authorization](marketplaces/split-transactions/split-payments-at-authorization.md): Learn how to split a transaction at the time of payment.
+- [Split payments at capture](marketplaces/split-transactions/split-payments-at-capture.md): Learn how to split a transaction at the time of capture.
+- [Split refunds](marketplaces/split-transactions/split-refunds.md): Learn how to split the funds in a refund.
+- [Surcharge](marketplaces/surcharge.md): Enable your users to pass on payment acceptance fees to their customers as a surcharge to their payments.
+- [Test verification/KYC scenarios](marketplaces/test-verification-errors.md): Learn how you can test your error handling flows.
+- [Top up balance accounts](marketplaces/top-up-balance-account.md): Set up a pull sweep to trigger a direct debit from a verified transfer instrument.
+- [Top up on demand](marketplaces/top-up-balance-account/on-demand-top-ups.md): Make payment requests to top up balance accounts on demand.
+- [Top up on a schedule](marketplaces/top-up-balance-account/scheduled-top-ups.md): Set up a pull sweep to trigger a direct debit from a verified transfer instrument.
+- [Webhooks](marketplaces/top-up-balance-account/top-up-webhooks.md): Find out which webhooks Adyen sends for events related to top-ups.
+- [Transaction fees](marketplaces/transaction-fees.md): Learn how to handle the fees incurred on a payment.
+- [Track transactions](marketplaces/transfer-transactions.md): Use our API and webhooks to get updates about transactions in your balance platform.
+- [Track transactions with API requests](marketplaces/transfer-transactions/track-api.md): Use the Transfers API to query transactions in your marketplace.
+- [Track transactions with webhooks](marketplaces/transfer-transactions/track-webhooks.md): Use transaction webhooks to get real-time updates about fund movements in your marketplace.
+- [Provide tax forms (US only)](marketplaces/us-tax-forms.md): Provide a 1099-K or 1099-NEC tax form to your users.
+- [Register consent for paperless delivery of tax forms (US only)](marketplaces/us-tax-forms-edelivery-consent.md): Check and register user-consent preferences for electronic delivery of US tax forms.
+- [Verification process](marketplaces/verification-overview.md): Learn how Adyen verifies the users in your platform.
+- [User capabilities](marketplaces/verification-overview/capabilities.md): Learn what capabilities your users can have in your marketplace
+- [Periodic data reviews](marketplaces/verification-overview/data-review-process.md): Learn how Adyen may request your user to verify that their data is up-to-date.
+- [Verification types](marketplaces/verification-overview/verification-types.md): Collect verification information from your users upfront or in a staggered process.
+- [Determine the verification requirements](marketplaces/verification-requirements.md): Learn what verification information you must collect from your users
+- [Data formats per country/region](marketplaces/verification-requirements/data-formats-per-country.md): Find out the accepted identification, registration, and tax ID numbers for each supported country/region.
+- [Requirements for document uploads](marketplaces/verification-requirements/document-requirements.md): Check the size, file format, and information required when uploading documents.
+- [Reference for additional capabilities](marketplaces/verification-requirements/reference-additional-products.md): Learn what additional information is required to offer financial products to your users, such as business accounts.
+- [Brand-specific industry codes list](marketplaces/verification-requirements/reference-additional-products/brand-specific-industry-codes.md): Select the industry code that most accurately represents the brand and the business activity of your user.
+- [Industry codes list](marketplaces/verification-requirements/reference-additional-products/industry-codes.md): Select the industry code that most accurately represents the business activity of your user.
+- [View payout transfer details](marketplaces/view-payout-transfers-details.md): View information about the payout-related transfers occurring in your marketplace.
+- [View transfer details](marketplaces/view-transfers-details.md): View information about the transfers occurring in your marketplace.
+- [Webhook structures and types for marketplaces](marketplaces/webhook-types.md): Learn which webhook types are sent for each event.
+
+## Transition to the new Customer Area menu
+Learn what changes to expect and how to navigate the updated Customer Area menu.
+
+- [Transition to the new Customer Area menu](new-customer-area-menu.md): Learn what changes to expect and how to navigate the updated Customer Area menu.
+
+## Online payments
+Accept payments with cards, wallets, and local payment methods on your website and mobile app.
+
+- [Online payments](online-payments.md): Accept payments with cards, wallets, and local payment methods on your website and mobile app.
+- [3D Secure 2 authentication](online-payments/3d-secure.md): Integrate 3D Secure 2 authentication.
+- [3D Secure for regulation compliance](online-payments/3d-secure-for-regulation-compliance.md): Learn what you need to do to stay compliant with authentication regulations and to retain maximum conversion for your online card payment transactions.
+- [3D Secure 2 API reference](online-payments/3d-secure/api-reference.md): Learn about parameters that you can use in your 3D Secure 2 request.
+- [Third-party authentication](online-payments/3d-secure/authorize-mpidata.md): Use authentication data from third-party to authorize payments.
+- [Data-only flow](online-payments/3d-secure/data-only.md): Implement 3D Secure 2 to only share data with Visa or Mastercard instead of sending an authentication request.
+- [Native 3D Secure 2 authentication](online-payments/3d-secure/native-3ds2.md): Support 3D Secure 2 natively on your website or mobile app.
+- [3D Secure 2 redirect authentication](online-payments/3d-secure/redirect-3ds2.md): Learn how to support 3D Secure with a redirect page.
+- [Redirect 3D Secure for Android](online-payments/3d-secure/redirect-3ds2/android.md): Support 3D Secure authentication through a redirect in your Android app.
+- [Redirect 3DS Components integration](online-payments/3d-secure/redirect-3ds2/android-component.md): Support cards with 3D Secure authentication through a redirect in your Android app.
+- [Redirect 3DS Components integration](online-payments/3d-secure/redirect-3ds2/android-component/earlier-versions.md): Support cards with 3D Secure authentication through a redirect in your Android app.
+- [Redirect 3DS Drop-in integration](online-payments/3d-secure/redirect-3ds2/android-drop-in.md): Support cards with 3D Secure authentication through a redirect in your Android app.
+- [Redirect 3D Secure for iOS](online-payments/3d-secure/redirect-3ds2/ios.md): Support 3D Secure authentication through a redirect in your iOS app.
+- [Redirect 3DS Components integration](online-payments/3d-secure/redirect-3ds2/ios-component.md): Support cards with 3D Secure authentication through a redirect in your iOS app
+- [Redirect 3DS2 Drop-in integration](online-payments/3d-secure/redirect-3ds2/ios-drop-in.md): Support cards with 3D Secure authentication through a redirect in your iOS app.
+- [Redirect 3D Secure for Web](online-payments/3d-secure/redirect-3ds2/web.md): Support cards with 3D Secure authentication through a redirect on your website.
+- [Redirect 3D Secure Component integration](online-payments/3d-secure/redirect-3ds2/web-component.md): Add 3D Secure authentication with a redirect to your integration.
+- [Redirect 3DS Drop-in integration](online-payments/3d-secure/redirect-3ds2/web-drop-in.md): Support cards with 3D Secure authentication through a redirect on your website.
+- [Standalone authentication](online-payments/3d-secure/standalone-authentication.md): Perform the 3D Secure 2 authentication with Adyen and submit the payment authorization later.
+- [Accessibility](online-payments/accessibility.md): Find out how Drop-in and Components optimize accessibility for your shoppers.
+- [Account Updater](online-payments/account-updater.md): Get updated card information with our Account Updater services.
+- [Batch Account Updater](online-payments/account-updater/batch-account-updater.md): Learn how you can update card information through the Batch Account Updater.
+- [Real Time Account Updater](online-payments/account-updater/real-time-account-updater.md)
+- [Authorization adjustment](online-payments/adjust-authorisation.md): Learn the differences between pre-authorization and final authorization, asynchronous and synchronous adjustment, and when authorization adjustment is available.
+- [Adjust an authorization](online-payments/adjust-authorisation/adjust-with-preauth.md): Pre-authorize a payment, adjust the authorized amount, and capture the payment.
+- [Analytics and data tracking](online-payments/analytics-and-data-tracking.md): Find out what usage data Adyen collects for Drop-in and Components.
+- [AusPayNet compliance guide](online-payments/auspaynet-compliance-guide.md)
+- [Auto Rescue](online-payments/auto-rescue.md): Automatically retry shopper-not-present transactions when they are refused.
+- [Auto Rescue for card payments](online-payments/auto-rescue/cards.md): Automatically retry shopper-not-present card transactions when they are refused.
+- [Auto Rescue for SEPA payments](online-payments/auto-rescue/sepa.md): Automatically retry shopper-not-present direct debit transactions when they are refused.
+- [Build your integration](online-payments/build-your-integration.md): Start building your server-side integration
+- [Advanced flow integration guide](online-payments/build-your-integration/advanced-flow.md): Accept payments using the Advanced flow.
+- [Result codes](online-payments/build-your-integration/payment-result-codes.md): Use result codes to understand the current state of a payment.
+- [Sessions flow integration guide](online-payments/build-your-integration/sessions-flow.md): Start accepting payments on your website or app.
+- [Cancel](online-payments/cancel.md): Learn to cancel a payment that has not been captured.
+- [Capture](online-payments/capture.md): Capture an authorized payment.
+- [CAPTURE_FAILED and REFUND_FAILED reasons](online-payments/capture/failure-reasons.md): Learn why captures and refunds can fail, and what you need to do to fix them.
+- [Card encryption with JWE](online-payments/card-encryption-with-jwe.md): Use JWE to encrypt card details for your custom card integration.
+- [Configure the checkout experience](online-payments/checkout-settings.md): Learn how to optimize the checkout experience for shoppers using checkout settings such as dynamic payment method ordering.
+- [Classic integrations for Ecommerce](online-payments/classic-integrations.md)
+- [Classic API integration](online-payments/classic-integrations/classic-api-integration.md)
+- [3D Secure authentication](online-payments/classic-integrations/classic-api-integration/3d-secure-authentication.md): Explore your 3D Secure authentication options.
+- [3D Secure 1 and 2 redirect authentication](online-payments/classic-integrations/classic-api-integration/3d-secure-authentication/3d-secure-1.md): Learn how you can support both versions of 3D Secure through a redirect page with your classic API integration.
+- [Authentication-only integration](online-payments/classic-integrations/classic-api-integration/3d-secure-authentication/3d-secure-1/3d-secure-1-authentication-only.md): Learn how you can integrate with Adyen as a standalone 3D Secure provider.
+- [Custom 3D Secure implementation](online-payments/classic-integrations/classic-api-integration/3d-secure-authentication/3d-secure-1/custom-3d-secure-implementation.md)
+- [Custom 3D Secure using a hosted MPI](online-payments/classic-integrations/classic-api-integration/3d-secure-authentication/3d-secure-1/custom-3d-secure-implementation/custom-3d-secure-using-a-hosted-mpi.md)
+- [Custom 3D Secure using an external MPI](online-payments/classic-integrations/classic-api-integration/3d-secure-authentication/3d-secure-1/custom-3d-secure-implementation/custom-3d-secure-using-an-external-mpi.md)
+- [Native 3D Secure 2 authentication](online-payments/classic-integrations/classic-api-integration/3d-secure-authentication/native-3ds2.md): Learn how you can natively support 3D Secure 2 in your site or app with your classic API integration.
+- [Android 3D Secure 2 SDK](online-payments/classic-integrations/classic-api-integration/3d-secure-authentication/native-3ds2/android-sdk-integration.md): Support 3D Secure 2 authentication on your Android app.
+- [API reference](online-payments/classic-integrations/classic-api-integration/3d-secure-authentication/native-3ds2/api-reference-3d-secure-2.md): Learn about parameters that you can use in your 3D Secure request.
+- [Authentication-only integration](online-payments/classic-integrations/classic-api-integration/3d-secure-authentication/native-3ds2/authentication-only-integration.md): Use Adyen as a standalone 3D Secure 2 provider. Perform only the 3D Secure 2 authentication with us and submit the payment authorisation later.
+- [Browser-based integration](online-payments/classic-integrations/classic-api-integration/3d-secure-authentication/native-3ds2/browser-based-integration.md): Support 3D Secure 2 authentication on your website using your existing classic API integration.
+- [Helper functions](online-payments/classic-integrations/classic-api-integration/3d-secure-authentication/native-3ds2/browser-based-integration/3d-secure-2-helper-functions.md): Simplify your 3D Secure 2 implementation web implementation with our helper functions.
+- [iOS 3D Secure 2 SDK](online-payments/classic-integrations/classic-api-integration/3d-secure-authentication/native-3ds2/ios-sdk-integration.md): Support 3D Secure 2 authentication on your iOS app.
+- [Other 3D Secure flows](online-payments/classic-integrations/classic-api-integration/3d-secure-authentication/other-3ds-flows.md): Learn how you can implement alternative 3D Secure flows.
+- [Authorise a payment with 3D Secure 2 authenticated data](online-payments/classic-integrations/classic-api-integration/3d-secure-authentication/other-3ds-flows/authorize-mpidata.md): Submit a payment authorisation with Adyen, using authentication data from a third-party 3D Secure 2 provider.
+- [Data-only flow](online-payments/classic-integrations/classic-api-integration/3d-secure-authentication/other-3ds-flows/data-only.md): Implement 3D Secure 2 without sending an authentication request to the issuer.
+- [Raw 3D Secure responses](online-payments/classic-integrations/classic-api-integration/3d-secure-authentication/raw-3d-secure-responses.md): Learn about the 3D Secure responses shown in your Customer Area.
+- [Gift cards (classic)](online-payments/classic-integrations/classic-api-integration/classic-gift-cards.md): Add gift card payments to an existing API-only integration.
+- [Google Pay (classic)](online-payments/classic-integrations/classic-api-integration/classic-google-pay.md)
+- [Pix (classic)](online-payments/classic-integrations/classic-api-integration/classic-pix.md): Add Pix to an existing older Classic API-only integration.
+- [Client-Side Encryption (CSE)](online-payments/classic-integrations/classic-api-integration/client-side-encryption.md)
+- [CSE library public key, location, and token](online-payments/classic-integrations/classic-api-integration/client-side-encryption/cse-library-public-key-location-and-token.md)
+- [Hosting the CSE library](online-payments/classic-integrations/classic-api-integration/client-side-encryption/hosting-the-cse-library.md): Host the Client-Side Encryption library on your server.
+- [Tokenization](online-payments/classic-integrations/classic-api-integration/tokenization.md)
+- [Authorise a recurring payment](online-payments/classic-integrations/classic-api-integration/tokenization/authorise-a-recurring-payment.md)
+- [Authorise using details stored with a third party](online-payments/classic-integrations/classic-api-integration/tokenization/authorise-using-details-stored-with-a-third-party.md)
+- [Capture a recurring payment](online-payments/classic-integrations/classic-api-integration/tokenization/capture-a-recurring-payment.md)
+- [Disable stored details](online-payments/classic-integrations/classic-api-integration/tokenization/disable-stored-details.md)
+- [Retrieve stored details](online-payments/classic-integrations/classic-api-integration/tokenization/retrieve-stored-details.md)
+- [Store payment details](online-payments/classic-integrations/classic-api-integration/tokenization/store-payment-details.md)
+- [Update stored details](online-payments/classic-integrations/classic-api-integration/tokenization/update-stored-details.md)
+- [Modify payments](online-payments/classic-integrations/modify-payments.md): Learn how to capture, cancel, or refund a payment.
+- [Pre-authorisation and authorisation adjustment](online-payments/classic-integrations/modify-payments/adjust-authorisation.md): Pre-authorise a payment, adjust the authorised amount, and capture the payment.
+- [Cancel](online-payments/classic-integrations/modify-payments/cancel.md): Cancel the authorisation on an uncaptured payment.
+- [Cancel or refund](online-payments/classic-integrations/modify-payments/cancel-or-refund.md): Return the funds to the shopper when you are not sure whether the payment has been captured.
+- [Capture](online-payments/classic-integrations/modify-payments/capture.md): Complete an authorised payment.
+- [Failed captures and refunds](online-payments/classic-integrations/modify-payments/capture/failure-reasons.md): Learn why captures and refunds can fail, and what you need to do to fix them.
+- [Refund](online-payments/classic-integrations/modify-payments/refund.md): Refund a payment back to the shopper.
+- [Co-badged cards compliance](online-payments/co-badged-cards-compliance.md): Find out the requirements for your integration to be compliant with co-badged card regulations.
+- [Donations using Giving](online-payments/donations.md): Let your online shoppers donate to a nonprofit.
+- [Integrate Adyen Giving with online payments](online-payments/donations/integration-options.md): Choose your online payments integration type to accept donations.
+- [Donations with Advanced flow](online-payments/donations/integration-options/advanced-flow.md): Accept donations using the Advanced flow with Web Components or API only.
+- [Donations with Sessions flow](online-payments/donations/integration-options/sessions-flow.md): Accept donations using the Sessions flow with Web Drop-in or Components.
+- [Terms and Conditions](online-payments/donations/terms-and-conditions.md): Show the Terms and Conditions to shoppers.
+- [Test your Giving integration](online-payments/donations/testing.md): Learn how to test your Giving integration before going live.
+- [Go-live checklist](online-payments/go-live-checklist.md): Follow this checklist before you start accepting live payments.
+- [Instant card funding](online-payments/instant-card-funding.md)
+- [Integration checklist](online-payments/integration-checklist.md): Checklist for building an online payments integration with Adyen.
+- [Network tokenization](online-payments/network-tokenization.md): Use network tokens to process payments with Adyen for better authorization rates.
+- [Online payouts](online-payments/online-payouts.md): Send funds to your suppliers, partners, or customers.
+- [Instant card payouts](online-payments/online-payouts/instant-payouts.md): Learn how to make payouts to cards.
+- [Payout webhook](online-payments/online-payouts/payout-webhook.md): Learn about the outcomes of your payout requests.
+- [Payout to a bank account](online-payments/online-payouts/payouts-to-a-bank-account.md)
+- [Payouts in stages](online-payments/online-payouts/payouts-to-bank-accounts-and-wallets.md): Learn how to make payouts in stages to bank accounts or wallets.
+- [Out-of-app payments on iOS](online-payments/out-of-app-payments-on-ios.md): Redirect your users to a website to complete payments for their in-app purchases.
+- [Partial authorizations](online-payments/partial-authorizations.md): Allow partial authorizations to reduce declined transactions due to insufficient funds.
+- [Partial payments](online-payments/partial-payments.md): Let your shoppers make a purchase with multiple payment methods.
+- [Payments India compliance guide](online-payments/payments-india-compliance-guide.md): When processing payments in India, you must make sure your workflows comply with RBI regulations.
+- [India go-live checklist](online-payments/payments-india-compliance-guide/go-live-india.md): Follow this checklist before you start accepting live payments in India.
+- [PCI DSS compliance](online-payments/pci-dss-compliance.md): Learn what you need to do to comply with PCI DSS v4.0.1.
+- [PSD2 SCA compliance guide](online-payments/psd2-sca-compliance-and-implementation-guide.md): Learn about the Revised Payment Services Directive for strong customer authentication.
+- [Implement SCA compliance](online-payments/psd2-sca-compliance-and-implementation-guide/sca-options.md): Learn how to implement required PSD2 SCA compliance for your transactions.
+- [Refund](online-payments/refund.md): Refund a payment back to the shopper.
+- [Release notes](online-payments/release-notes.md): Learn about the latest updates to our API, and Drop-in/Components for web, iOS, and Android.
+- [Reversal](online-payments/reversal.md): Return the funds to the shopper when you are not sure whether the payment has been captured.
+- [Surcharge](online-payments/surcharge.md): Pass on payment acceptance fees to your customers as a surcharge to their payments.
+- [Tokenization](online-payments/tokenization.md): Store payment details for recurring payments with our Tokenization feature.
+- [Create tokens](online-payments/tokenization/create-tokens.md): Learn how to create tokens with your online payments integration.
+- [Forward payment details](online-payments/tokenization/forward-payment-details.md): Forward stored payment details to use them with different payment service providers.
+- [Make token payments](online-payments/tokenization/make-token-payments.md): Learn how to make a payment with a token you created with your online payments integration.
+- [Manage tokens](online-payments/tokenization/managing-tokens.md): Learn how to manage tokens you stored with Adyen.
+- [Two-step checkout](online-payments/two-step-checkout.md): Add a payment review page in your checkout flow.
+- [Upgrade your integration](online-payments/upgrade-your-integration.md): Keep your integration up-to-date with the latest versions.
+- [Migrate to Checkout API](online-payments/upgrade-your-integration/migrate-to-checkout-api.md): Migrate your Classic API integration to Checkout API.
+- [Upgrade your Java API library](online-payments/upgrade-your-integration/migrate-to-checkout-api/upgrade-api-library.md): Upgrade your Java API library to support Checkout API v72.
+- [Upgrade to Adyen Android v5](online-payments/upgrade-your-integration/upgrade-to-android-5-0-0.md): Find out more about the breaking changes in this release.
+- [Upgrade to Checkout API v72](online-payments/upgrade-your-integration/upgrade-to-checkout-api-v72.md): Find what you must do to upgrade to Checkout API v72.
+- [Upgrade to Adyen iOS v5](online-payments/upgrade-your-integration/upgrade-to-ios-5-0-0.md): Find out more about the major changes in this release.
+- [Upgrade to Adyen Web v6](online-payments/upgrade-your-integration/upgrade-to-web-v6.md): Make the changes required to upgrade from Web Drop-in/Components v5.x.x to v6.x.x.
+- [Upgrade to Adyen Web v6](online-payments/upgrade-your-integration/upgrade-to-web-v6/from-v3.md): Make the changes required to upgrade from Web Drop-in/Components v3.x.x to v6.x.x.
+- [Upgrade to Adyen Web v6](online-payments/upgrade-your-integration/upgrade-to-web-v6/from-v4.md): Make the changes required to upgrade from Web Drop-in/Components v4.x.x to v6.x.x.
+- [Best practices for web integrations](online-payments/web-best-practices.md): Follow these best practices to get the most out of your integration
+
+## Partners
+Become an Adyen partner.
+
+- [Partners](partners.md): Become an Adyen partner.
+- [Application information](partners/application-information.md): Technology partners working with Adyen are required to add application info fields to API requests.
+- [Integration checklist](partners/integration-checklist.md): Learn about the steps required to build a partner integration with Adyen.
+- [OAuth](partners/oauth.md): Securely authorize API requests on behalf of your customers
+- [Installed OAuth apps](partners/oauth/installed-oauth-apps.md): Manage your installed OAuth apps.
+- [OAuth integration guide](partners/oauth/integration.md): Integrate with our OAuth service to make API requests on your customer's behalf
+- [OAuth scopes](partners/oauth/scopes.md): Limit your application's access to your customer's resources.
+- [Enable Adyen Uplift](partners/uplift-enablement.md): Learn which features to enable and which decisions to make so that your customers can use Adyen Uplift to optimize conversion, risk, and cost.
+
+## Payment methods
+An overview of the payment methods that you can add to your online payments integration.
+
+- [Payment methods](payment-methods.md): An overview of the payment methods that you can add to your online payments integration.
+- [ACH Direct Debit](payment-methods/ach-direct-debit.md): Accept ACH Direct Debit payments with your online payments integration.
+- [ACH Direct Debit for Android](payment-methods/ach-direct-debit/android.md): Add ACH Direct Debit to your Android app.
+- [Android Component](payment-methods/ach-direct-debit/android-component.md): Add ACH Direct Debit to your Components integration.
+- [Android Drop-in](payment-methods/ach-direct-debit/android-drop-in.md): Add ACH Direct Debit to your Drop-in integration.
+- [ACH Direct Debit for API only](payment-methods/ach-direct-debit/api-only.md): Add ACH Direct Debit to your API-only integration.
+- [ACH Direct Debit Flutter Drop-in](payment-methods/ach-direct-debit/flutter-drop-in.md): Add ACH Direct Debit to your Drop-in integration.
+- [ACH Direct Debit for iOS](payment-methods/ach-direct-debit/ios.md): Add ACH Direct Debit to your iOS app.
+- [ACH Direct Debit iOS Component](payment-methods/ach-direct-debit/ios-component.md): Add ACH Direct Debit to your Components integration.
+- [ACH Direct Debit iOS Drop-in](payment-methods/ach-direct-debit/ios-drop-in.md): Add ACH Direct Debit to your Drop-in integration.
+- [Account validation with giact](payment-methods/ach-direct-debit/verification-with-giact.md): Use giact gVERIFY for account validation of ACH Direct Debit payments.
+- [ACH Direct Debit for Web](payment-methods/ach-direct-debit/web.md): Add ACH Direct Debit to your Web integration.
+- [Web Component](payment-methods/ach-direct-debit/web-component.md): Add ACH Direct Debit to your Components integration.
+- [Web Drop-in](payment-methods/ach-direct-debit/web-drop-in.md): Add ACH Direct Debit to your Drop-in integration.
+- [Manage payment methods in your account](payment-methods/add-payment-methods.md): Learn how to add and manage payment methods in your merchant account.
+- [Affirm](payment-methods/affirm.md): Accept Affirm payments in Canada, the UK, and the US.
+- [Affirm for API only](payment-methods/affirm/api-only.md): Add Affirm to an existing API-only integration.
+- [Affirm for iOS](payment-methods/affirm/ios.md): Add Affirm to your iOS app.
+- [Affirm iOS Component integration](payment-methods/affirm/ios-component.md): Add Affirm to your existing iOS Components integration.
+- [Affirm Drop-in integration](payment-methods/affirm/ios-drop-in.md): Add Affirm to an existing iOS Drop-in integration.
+- [Affirm for Web](payment-methods/affirm/web.md): Accept Affirm payments on your website.
+- [Affirm Component](payment-methods/affirm/web-component.md): Add Affirm to an existing Components integration.
+- [Affirm Drop-in integration](payment-methods/affirm/web-drop-in.md): Add Affirm to an existing Drop-in integration.
+- [Afterpay](payment-methods/afterpaytouch.md): Accept Afterpay payments with your online payments integration.
+- [Afterpay for Android](payment-methods/afterpaytouch/android.md): Add Afterpay to your Android app.
+- [Afterpay Android Component](payment-methods/afterpaytouch/android-component.md): Add Afterpay to your Components integration.
+- [Afterpay Android Drop-in](payment-methods/afterpaytouch/android-drop-in.md): Add Afterpay to your Drop-in integration.
+- [Afterpay for API only](payment-methods/afterpaytouch/api-only.md): Add Afterpay to your API-only integration.
+- [Afterpay Flutter Component](payment-methods/afterpaytouch/flutter-component.md): Add Afterpay to your Components integration.
+- [Afterpay Flutter Drop-in](payment-methods/afterpaytouch/flutter-drop-in.md): Add Afterpay to your Drop-in integration.
+- [Afterpay for iOS](payment-methods/afterpaytouch/ios.md): Add Afterpay to your iOS app.
+- [Afterpay iOS Component](payment-methods/afterpaytouch/ios-component.md): Add Afterpay to your Components integration.
+- [Afterpay iOS Drop-in](payment-methods/afterpaytouch/ios-drop-in.md): Add Afterpay to your Drop-in integration.
+- [Afterpay React Native Component](payment-methods/afterpaytouch/react-native-component.md): Add Afterpay to your Components integration.
+- [Afterpay React Native Drop-in](payment-methods/afterpaytouch/react-native-drop-in.md): Add Afterpay to your Drop-in integration.
+- [Afterpay for Web](payment-methods/afterpaytouch/web.md): Add Afterpay to your Web integration.
+- [Afterpay Web Component](payment-methods/afterpaytouch/web-component.md): Add Afterpay to your Components integration.
+- [Afterpay Web Drop-in](payment-methods/afterpaytouch/web-drop-in.md): Add Afterpay to your Drop-in integration.
+- [Alipay](payment-methods/alipay.md): Accept Alipay payments with your online payments integration.
+- [Alipay+](payment-methods/alipay-plus.md): Accept Alipay+ payments with your online payments integration.
+- [Alipay+ for Android](payment-methods/alipay-plus/android.md): Add Alipay+ to your Android app.
+- [Alipay+ Android Component](payment-methods/alipay-plus/android-component.md): Add Alipay+ to your Components integration.
+- [Alipay+ Android Drop-in](payment-methods/alipay-plus/android-drop-in.md): Add Alipay+ to your Drop-in integration.
+- [Alipay+ for API only](payment-methods/alipay-plus/api-only.md): Add Alipay+ to your API only integration.
+- [Alipay+ for iOS](payment-methods/alipay-plus/ios.md): Add Alipay+ to your iOS app.
+- [Alipay+ iOS Component](payment-methods/alipay-plus/ios-component.md): Add Alipay+ to your Components integration.
+- [Alipay+ iOS Drop-in](payment-methods/alipay-plus/ios-drop-in.md): Add Alipay+ to your Drop-in integration.
+- [Alipay+ for Web](payment-methods/alipay-plus/web.md): Add Alipay+ to your Web integration.
+- [Alipay+ Web Component](payment-methods/alipay-plus/web-component.md): Add Alipay+ to your Components integration.
+- [Alipay+ Web Drop-in](payment-methods/alipay-plus/web-drop-in.md): Add Alipay+ to your Drop-in integration.
+- [Alipay for Android](payment-methods/alipay/android.md): Add Alipay to your Android app.
+- [Alipay Android Component](payment-methods/alipay/android-component.md): Add Alipay to your Components integration.
+- [Alipay Android Drop-in](payment-methods/alipay/android-drop-in.md): Add Alipay to your Drop-in integration.
+- [Alipay for API only](payment-methods/alipay/api-only.md): Add Alipay to your API-only integration.
+- [Alipay Flutter Component](payment-methods/alipay/flutter-component.md): Add Alipay to your Components integration.
+- [Alipay Flutter Drop-in](payment-methods/alipay/flutter-drop-in.md): Add Alipay to your Drop-in integration.
+- [Alipay for iOS](payment-methods/alipay/ios.md): Add Alipay to your iOS app.
+- [Alipay iOS Component](payment-methods/alipay/ios-component.md): Add Alipay to your Components integration.
+- [Alipay iOS Drop-in](payment-methods/alipay/ios-drop-in.md): Add Alipay to your Drop-in integration.
+- [Alipay React Component](payment-methods/alipay/react-native-component.md): Add Alipay to your Components integration.
+- [Alipay React Native Drop-in](payment-methods/alipay/react-native-drop-in.md): Add Alipay to your Drop-in integration.
+- [Alipay for Web](payment-methods/alipay/web.md): Add Alipay to your Web integration.
+- [Alipay Web Component](payment-methods/alipay/web-component.md): Add Alipay to your Components integration.
+- [Alipay Web Drop-in](payment-methods/alipay/web-drop-in.md): Add Alipay to your Drop-in integration.
+- [Alipay HK](payment-methods/alipayhk.md): Accept Alipay HK payments with your online payments integration.
+- [Alipay HK for Android](payment-methods/alipayhk/android.md): Add Alipay HK to your Android app.
+- [Alipay HK Android Component](payment-methods/alipayhk/android-component.md): Add Alipay HK to your Components integration.
+- [Alipay HK Android Drop-in](payment-methods/alipayhk/android-drop-in.md): Add Alipay HK to your Drop-in integration.
+- [Alipay HK for API only](payment-methods/alipayhk/api-only.md): Add Alipay HK to your API-only integration.
+- [Alipay HK Flutter Component](payment-methods/alipayhk/flutter-component.md): Add Alipay HK to your Components integration.
+- [Alipay HK Flutter Drop-in](payment-methods/alipayhk/flutter-drop-in.md): Add Alipay HK to your Drop-in integration.
+- [Alipay HK for iOS](payment-methods/alipayhk/ios.md): Add Alipay HK to your iOS app.
+- [Alipay HK iOS Component](payment-methods/alipayhk/ios-component.md): Add Alipay HK to your Components integration.
+- [Alipay HK iOS Drop-in](payment-methods/alipayhk/ios-drop-in.md): Add Alipay HK to your Drop-in integration.
+- [Alipay HK React Component](payment-methods/alipayhk/react-native-component.md): Add Alipay HK to your Components integration.
+- [Alipay HK React Native Drop-in](payment-methods/alipayhk/react-native-drop-in.md): Add Alipay HK to your Drop-in integration.
+- [Alipay HK for Web](payment-methods/alipayhk/web.md): Add Alipay HK to your Web integration.
+- [Alipay HK Web Component](payment-methods/alipayhk/web-component.md): Add Alipay HK to your Components integration.
+- [Alipay HK Web Drop-in](payment-methods/alipayhk/web-drop-in.md): Add Alipay HK to your Drop-in integration.
+- [Alma](payment-methods/alma.md): Accept Alma payments with your online payments integration.
+- [Alma for Android](payment-methods/alma/android.md): Add Alma to your Android app.
+- [Alma Android Component](payment-methods/alma/android-component.md): Add Alma to your Components integration.
+- [Alma Android Drop-in](payment-methods/alma/android-drop-in.md): Add Alma to your Drop-in integration.
+- [Alma for API only](payment-methods/alma/api-only.md): Add Alma to your API-only integration.
+- [Alma Flutter Component](payment-methods/alma/flutter-component.md): Add Alma to your Components integration.
+- [Alma Flutter Drop-in](payment-methods/alma/flutter-drop-in.md): Add Alma to your Drop-in integration.
+- [Alma for iOS](payment-methods/alma/ios.md): Add Alma to your iOS app.
+- [Alma iOS Component](payment-methods/alma/ios-component.md): Add Alma to your Components integration.
+- [Alma iOS Drop-in](payment-methods/alma/ios-drop-in.md): Add Alma to your Drop-in integration.
+- [Alma React Native Component](payment-methods/alma/react-native-component.md): Add Alma to your Components integration.
+- [Alma React Native Drop-in](payment-methods/alma/react-native-drop-in.md): Add Alma to your Drop-in integration.
+- [Alma for Web](payment-methods/alma/web.md): Add Alma to your Web integration.
+- [Alma Web Component](payment-methods/alma/web-component.md): Add Alma to your Components integration.
+- [Alma Web Drop-in](payment-methods/alma/web-drop-in.md): Add Alma to your Drop-in integration.
+- [ANCV](payment-methods/ancv.md): Accept ANCV payments with your online payments integration.
+- [ANCV for API only](payment-methods/ancv/api-only.md): Add ANCV to your API-only integration.
+- [ANCV for Web](payment-methods/ancv/web.md): Add ANCV to your Web integration.
+- [ANCV Web Component](payment-methods/ancv/web-component.md): Add ANCV to your Components integration.
+- [ANCV Web Drop-in](payment-methods/ancv/web-drop-in.md): Add ANCV to your Drop-in integration.
+- [Apple Pay](payment-methods/apple-pay.md): Learn how to accept Apple Pay payments.
+- [Apple Pay for API only](payment-methods/apple-pay/api-only.md): Add Apple Pay to an existing API-only integration.
+- [Decrypt Apple Pay tokens](payment-methods/apple-pay/api-only/apple-pay-token-decryption.md): Learn how to decrypt Apple Pay tokens.
+- [Apple Pay certificate](payment-methods/apple-pay/apple-pay-certificate.md): Enable Apple Pay by using an Apple Pay certificate.
+- [Use your own certificate for iOS](payment-methods/apple-pay/apple-pay-certificate/ios.md): Enable Apple Pay for your mobile integration with your own Apple Pay certificate.
+- [Use your own certificate for web](payment-methods/apple-pay/apple-pay-certificate/web.md): Enable Apple Pay for your web integration with your own Apple Pay certificate.
+- [Apple Pay Component integration](payment-methods/apple-pay/flutter-component.md): Add Apple Pay to an existing Components integration.
+- [Apple Pay Drop-in integration](payment-methods/apple-pay/flutter-drop-in.md): Add Apple Pay to an existing Drop-in integration.
+- [Handle Apple Pay errors](payment-methods/apple-pay/handle-apple-pay-errors.md): Troubleshoot common Apple Pay errors.
+- [Apple Pay for iOS](payment-methods/apple-pay/ios.md): Accept Apple Pay payments on your iOS app.
+- [Apple Pay Component](payment-methods/apple-pay/ios-component.md): Add Apple Pay to an existing iOS Components integration.
+- [Apple Pay Drop-in integration](payment-methods/apple-pay/ios-drop-in.md): Add Apple Pay to an existing iOS Drop-in integration.
+- [Apple Pay Component integration](payment-methods/apple-pay/react-native-component.md): Add Apple Pay to an existing Components integration.
+- [Apple Pay Drop-in integration](payment-methods/apple-pay/react-native-drop-in.md): Add Apple Pay to an existing Drop-in integration.
+- [Apple Pay for Web](payment-methods/apple-pay/web.md): Accept Apple Pay payments on your website.
+- [Apple Pay Component](payment-methods/apple-pay/web-component.md): Add Apple Pay to an existing Components integration.
+- [Apple Pay express checkout](payment-methods/apple-pay/web-component/express-checkout.md): Configure Apple Pay for express checkout.
+- [Apple Pay Drop-in integration](payment-methods/apple-pay/web-drop-in.md): Add Apple Pay to an existing Drop-in integration.
+- [Atome](payment-methods/atome.md): Learn how to accept Atome payments in Malaysia and Singapore.
+- [Atome for Android](payment-methods/atome/android.md): Add Atome to your Android app.
+- [Atome Android Component](payment-methods/atome/android-component.md): Add Atome to your Components integration.
+- [Atome Android Drop-in](payment-methods/atome/android-drop-in.md): Add Atome to your Drop-in integration.
+- [Atome for API only](payment-methods/atome/api-only.md): Add Atome to your API-only integration.
+- [Atome Flutter Drop-in](payment-methods/atome/flutter-drop-in.md): Add Atome to your Drop-in integration.
+- [Atome for iOS](payment-methods/atome/ios.md): Add Atome to your iOS app.
+- [Atome iOS Component](payment-methods/atome/ios-component.md): Add Atome to your Components integration.
+- [Atome iOS Drop-in](payment-methods/atome/ios-drop-in.md): Add Atome to your Drop-in integration.
+- [Atome React Native Component](payment-methods/atome/react-native-component.md): Add Atome to your Components integration.
+- [Atome React Native Drop-in](payment-methods/atome/react-native-drop-in.md): Add Atome to your Drop-in integration.
+- [Atome for Web](payment-methods/atome/web.md): Add Atome to your Web integration.
+- [Atome Web Component](payment-methods/atome/web-component.md): Add Atome to your Components integration.
+- [Atome Web Drop-in](payment-methods/atome/web-drop-in.md): Add Atome to your Drop-in integration.
+- [BACS Direct Debit](payment-methods/bacs.md): Accept BACS Direct Debit payments with your online payments integration.
+- [BACS Direct Debit for Android](payment-methods/bacs/android.md): Add BACS Direct Debit to your Android app.
+- [BACS Direct Debit Android Component](payment-methods/bacs/android-component.md): Add BACS Direct Debit to your Components integration.
+- [BACS Direct Debit Android Drop-in](payment-methods/bacs/android-drop-in.md): Add BACS Direct Debit to your Drop-in integration.
+- [BACS Direct Debit for API only](payment-methods/bacs/api-only.md): Add BACS Direct Debit to your API-only integration.
+- [BACS Direct Debit Flutter Drop-in](payment-methods/bacs/flutter-drop-in.md): Add BACS Direct Debit to your Drop-in integration.
+- [BACS Direct Debit for iOS](payment-methods/bacs/ios.md): Add BACS Direct Debit to your iOS app.
+- [BACS Direct Debit iOS Component](payment-methods/bacs/ios-component.md): Add BACS Direct Debit to your Components integration.
+- [BACS Direct Debit iOS Drop-in](payment-methods/bacs/ios-drop-in.md): Add BACS Direct Debit to your Drop-in integration.
+- [BACS Direct Debit React Native Component](payment-methods/bacs/react-native-component.md): Add BACS Direct Debit to your Components integration.
+- [BACS Direct Debit React Native Drop-in](payment-methods/bacs/react-native-drop-in.md): Add BACS Direct Debit to your Drop-in integration.
+- [BACS Direct Debit for Web](payment-methods/bacs/web.md): Add BACS Direct Debit to your Web integration.
+- [BACS Direct Debit Web Component](payment-methods/bacs/web-component.md): Add BACS Direct Debit to your Components integration.
+- [BACS Direct Debit Web Drop-in](payment-methods/bacs/web-drop-in.md): Add BACS Direct Debit to your Drop-in integration.
+- [Bancontact](payment-methods/bancontact.md): Learn how to accept Bancontact payments.
+- [Bancontact card](payment-methods/bancontact/bancontact-card.md): Accept Bancontact cards payments in Belgium.
+- [Bancontact card for Android](payment-methods/bancontact/bancontact-card/android.md): Add Bancontact card to your Android app.
+- [Bancontact card Component integration](payment-methods/bancontact/bancontact-card/android-component.md): Add Bancontact card to an existing Components integration.
+- [Bancontact card Component v4.x.x integration](payment-methods/bancontact/bancontact-card/android-component/earlier-versions.md): Add Bancontact card to an existing Components integration.
+- [Bancontact card Drop-in integration](payment-methods/bancontact/bancontact-card/android-drop-in.md): Add Bancontact card to an existing Drop-in integration.
+- [Bancontact card Drop-in v4.x.x integration](payment-methods/bancontact/bancontact-card/android-drop-in/earlier-versions.md): Add Bancontact card to an existing Drop-in integration.
+- [Bancontact card for API only](payment-methods/bancontact/bancontact-card/api-only.md): Accept Bancontact with raw card data, and build your own UI to have full control over the look and feel of your checkout page.
+- [Issues processing co-badged Bancontact cards](payment-methods/bancontact/bancontact-card/co-branded-cards.md): Find out whether your integration is impacted.
+- [Bancontact card for iOS](payment-methods/bancontact/bancontact-card/ios.md): Add Bancontact card to your iOS app.
+- [Bancontact card iOS Component](payment-methods/bancontact/bancontact-card/ios-component.md): Add Bancontact card to your existing iOS Components integration.
+- [Bancontact card Drop-in integration](payment-methods/bancontact/bancontact-card/ios-drop-in.md): Add Bancontact card to your existing iOS Drop-in integration.
+- [Payment method for Web](payment-methods/bancontact/bancontact-card/web.md): Accept Payment method payments on your website.
+- [Bancontact card Component](payment-methods/bancontact/bancontact-card/web-component.md): Add Bancontact card to an existing Components integration.
+- [Bancontact card Drop-in integration](payment-methods/bancontact/bancontact-card/web-drop-in.md): Add Bancontact card to an existing Drop-in integration.
+- [Bancontact mobile](payment-methods/bancontact/bancontact-mobile.md): Accept Bancontact payments in Belgium.
+- [Bancontact mobile for Android](payment-methods/bancontact/bancontact-mobile/android.md): Accept Bancontact payments in your Android app.
+- [Bancontact mobile Redirect Component](payment-methods/bancontact/bancontact-mobile/android-component.md): Add Bancontact mobile to an existing Components integration.
+- [Bancontact mobile Drop-in integration](payment-methods/bancontact/bancontact-mobile/android-drop-in.md): Add Bancontact mobile to an existing Drop-in integration.
+- [Bancontact mobile for API only](payment-methods/bancontact/bancontact-mobile/api-only.md): Accept Bancontact payments using our APIs, and build your own payment form.
+- [Bancontact mobile for iOS](payment-methods/bancontact/bancontact-mobile/ios.md): Accept Bancontact mobile payments in your iOS app.
+- [Bancontact mobile Component](payment-methods/bancontact/bancontact-mobile/ios-component.md): Add Bancontact mobile to an existing Components integration.
+- [Bancontact mobile Drop-in integration](payment-methods/bancontact/bancontact-mobile/ios-drop-in.md): Add Bancontact mobile to an existing Drop-in integration.
+- [Bancontact mobile for Web](payment-methods/bancontact/bancontact-mobile/web.md): Accept Bancontact mobile payments on your website.
+- [Bancontact mobile Component](payment-methods/bancontact/bancontact-mobile/web-component.md): Add Bancontact mobile to an existing Components integration.
+- [Bancontact mobile Drop-in integration](payment-methods/bancontact/bancontact-mobile/web-drop-in.md): Add Bancontact mobile to an existing Drop-in integration.
+- [Bank Transfer](payment-methods/bank-transfer.md): Offer bank transfers to collect high ATV or invoice payments.
+- [Bank Transfer via KCP](payment-methods/bank-transfer-kcp.md): Accept Bank Transfer via KCP payments with your online payments integration.
+- [Bank Transfer via KCP for Android](payment-methods/bank-transfer-kcp/android.md): Add Bank Transfer via KCP to your Android app.
+- [Bank Transfer via KCP Android Component](payment-methods/bank-transfer-kcp/android-component.md): Add Bank Transfer via KCP to your Components integration.
+- [Bank Transfer via KCP Android Drop-in](payment-methods/bank-transfer-kcp/android-drop-in.md): Add Bank Transfer via KCP to your Drop-in integration.
+- [Bank Transfer via KCP for API only](payment-methods/bank-transfer-kcp/api-only.md): Add Bank Transfer via KCP to your API-only integration.
+- [Bank Transfer via KCP for iOS](payment-methods/bank-transfer-kcp/ios.md): Add Bank Transfer via KCP to your iOS app.
+- [Bank Transfer via KCP iOS Component](payment-methods/bank-transfer-kcp/ios-component.md): Add Bank Transfer via KCP to your Components integration.
+- [Bank Transfer via KCP iOS Drop-in](payment-methods/bank-transfer-kcp/ios-drop-in.md): Add Bank Transfer via KCP to your Drop-in integration.
+- [Bank Transfer via KCP for Web](payment-methods/bank-transfer-kcp/web.md): Add Bank Transfer via KCP to your Web integration.
+- [Bank Transfer via KCP Web Component](payment-methods/bank-transfer-kcp/web-component.md): Add Bank Transfer via KCP to your Components integration.
+- [Bank Transfer via KCP Web Drop-in](payment-methods/bank-transfer-kcp/web-drop-in.md): Add Bank Transfer via KCP to your Drop-in integration.
+- [Bank Transfer for API only](payment-methods/bank-transfer/api-only.md): Add Bank Transfer to an existing API-only integration.
+- [Bizum](payment-methods/bizum.md): Accept Bizum payments with your online payments integration.
+- [Bizum for API only](payment-methods/bizum/api-only.md): Add Bizum to your API-only integration.
+- [Bizum for Web](payment-methods/bizum/web.md): Add Bizum to your Web integration.
+- [Bizum Web Component](payment-methods/bizum/web-component.md): Add Bizum to your Components integration.
+- [Bizum Web Drop-in](payment-methods/bizum/web-drop-in.md): Add Bizum to your Drop-in integration.
+- [BLIK](payment-methods/blik.md): Accept BLIK payments in Poland.
+- [BLIK for Android](payment-methods/blik/android.md): Add BLIK to your Android app.
+- [BLIK Component integration](payment-methods/blik/android-component.md): Add BLIK to an existing Android Components integration.
+- [BLIK Component v4.x.x integration](payment-methods/blik/android-component/earlier-versions.md): Add BLIK to an existing Android Components integration.
+- [BLIK Drop-in integration](payment-methods/blik/android-drop-in.md): Add BLIK to an existing Android Drop-in integration.
+- [BLIK Drop-in v4.x.x integration](payment-methods/blik/android-drop-in/earlier-versions.md): Add BLIK to an existing Android Drop-in integration.
+- [BLIK for API only](payment-methods/blik/api-only.md): Add BLIK to an existing API-only integration.
+- [BLIK for iOS](payment-methods/blik/ios.md): Add BLIK to your iOS app.
+- [BLIK iOS Component](payment-methods/blik/ios-component.md): Add BLIK to an existing iOS Components integration.
+- [BLIK iOS Drop-in](payment-methods/blik/ios-drop-in.md): Add BLIK to an existing iOS Drop-in integration.
+- [BLIK for Web](payment-methods/blik/web.md): Accept BLIK payments on your website.
+- [BLIK Web Component](payment-methods/blik/web-component.md): Add BLIK to an existing Components integration.
+- [BLIK Web Drop-in](payment-methods/blik/web-drop-in.md): Learn how to accept BLIK payments.
+- [Boleto Bancário](payment-methods/boleto-bancario.md): Accept Boleto Bancário payments with your online payments integration.
+- [Boleto Bancário for Android](payment-methods/boleto-bancario/android.md): Add Boleto Bancário to your Android app.
+- [Boleto Bancário Android Component](payment-methods/boleto-bancario/android-component.md): Add Boleto Bancário to your Components integration.
+- [Boleto Bancário Android Drop-in](payment-methods/boleto-bancario/android-drop-in.md): Add Boleto Bancário to your Drop-in integration.
+- [Boleto Bancário for API only](payment-methods/boleto-bancario/api-only.md): Add Boleto Bancário to your API-only integration.
+- [Boleto Bancário Flutter Drop-in](payment-methods/boleto-bancario/flutter-drop-in.md): Add Boleto Bancário to your Drop-in integration.
+- [Boleto Bancário for iOS](payment-methods/boleto-bancario/ios.md): Add Boleto Bancário to your iOS app.
+- [Boleto Bancário iOS Component](payment-methods/boleto-bancario/ios-component.md): Add Boleto Bancário to your Components integration.
+- [Boleto Bancário iOS Drop-in](payment-methods/boleto-bancario/ios-drop-in.md): Add Boleto Bancário to your Drop-in integration.
+- [Boleto Bancário React Native Component](payment-methods/boleto-bancario/react-native-component.md): Add Boleto Bancário to your Components integration.
+- [Boleto Bancário React Native Drop-in](payment-methods/boleto-bancario/react-native-drop-in.md): Add Boleto Bancário to your Drop-in integration.
+- [Boleto Bancário for Web](payment-methods/boleto-bancario/web.md): Add Boleto Bancário to your Web integration.
+- [Boleto Bancário Web Component](payment-methods/boleto-bancario/web-component.md): Add Boleto Bancário to your Components integration.
+- [Boleto Bancário Web Drop-in](payment-methods/boleto-bancario/web-drop-in.md): Add Boleto Bancário to your Drop-in integration.
+- [Boost Wallet](payment-methods/boost.md): Accept Boost payments with your online payments integration.
+- [Boost Wallet for Android](payment-methods/boost/android.md): Add Boost Wallet to your Android app.
+- [Boost Wallet Android Component](payment-methods/boost/android-component.md): Add Boost Wallet to your Components integration.
+- [Boost Wallet Android Drop-in](payment-methods/boost/android-drop-in.md): Add Boost Wallet to your Drop-in integration.
+- [Boost Wallet for API only](payment-methods/boost/api-only.md): Add Boost Wallet to your API-only integration.
+- [Boost Wallet for iOS](payment-methods/boost/ios.md): Add Boost Wallet to your iOS app.
+- [Boost Wallet iOS Component](payment-methods/boost/ios-component.md): Add Boost Wallet to your Components integration.
+- [Boost Wallet iOS Drop-in](payment-methods/boost/ios-drop-in.md): Add Boost Wallet to your Drop-in integration.
+- [Boost Wallet for Web](payment-methods/boost/web.md): Add Boost Wallet to your Web integration.
+- [Boost Wallet Web Component](payment-methods/boost/web-component.md): Add Boost Wallet to your Components integration.
+- [Boost Wallet Web Drop-in](payment-methods/boost/web-drop-in.md): Add Boost Wallet to your Drop-in integration.
+- [Cards](payment-methods/cards.md): Accept credit and debit card payments.
+- [Card payments for Android](payment-methods/cards/android.md): Use our solutions to add card payments on your Android app.
+- [Card Component integration](payment-methods/cards/android-component.md): Add cards to an existing Components integration.
+- [Card Component v4.x.x integration](payment-methods/cards/android-component/earlier-versions.md): Add card payments to your existing Components integration.
+- [Cards Drop-in integration](payment-methods/cards/android-drop-in.md): Add cards to an existing Drop-in integration.
+- [Cards Drop-in v4.x.x integration](payment-methods/cards/android-drop-in/earlier-versions.md): Add card payments to your existing Android Drop-in integration.
+- [Card receipts](payment-methods/cards/card-receipts.md): Guidelines for e-commerce card receipts.
+- [Recurring card payments in India](payment-methods/cards/cards-recurring-india.md)
+- [Click to Pay](payment-methods/cards/click-to-pay.md): Offer one-off card payments.
+- [Credit card installments](payment-methods/cards/credit-card-installments.md): Learn how you can accept credit card payments in installments.
+- [API only with encrypted card data](payment-methods/cards/custom-card-integration.md): Build your own UI and use Adyen's client-side solutions to encrypt card details.
+- [Enhanced scheme data](payment-methods/cards/enhanced-scheme-data.md): Get lower fees on US domestic card payments with enhanced scheme data (ESD).
+- [Airline data](payment-methods/cards/enhanced-scheme-data/airline.md): Send airline data for US domestic transactions.
+- [Enhanced scheme data for American Express](payment-methods/cards/enhanced-scheme-data/amex.md): Send enhanced scheme data for US domestic transactions with American Express.
+- [Car rental data](payment-methods/cards/enhanced-scheme-data/car-rental.md): Send car rental data for US domestic transactions.
+- [Level 2/3 data](payment-methods/cards/enhanced-scheme-data/l2-l3.md): Include level 2/3 data in your requests for US payments with Mastercard and Visa.
+- [Lodging data](payment-methods/cards/enhanced-scheme-data/lodging.md): Send lodging data for US domestic transactions.
+- [Card Component integration](payment-methods/cards/flutter-component.md): Add cards to an existing Components integration.
+- [Cards Drop-in integration](payment-methods/cards/flutter-drop-in.md): Add cards to an existing Drop-in integration.
+- [Card payments for iOS](payment-methods/cards/ios.md): Use our solutions to add card payments on your iOS app.
+- [Card Component](payment-methods/cards/ios-component.md): Add card payments to an existing Components integration.
+- [Card Drop-in integration](payment-methods/cards/ios-drop-in.md): Add cards to an existing Drop-in integration.
+- [Korean Card Payments via redirect](payment-methods/cards/korean-cards.md): Accept Korean Card Payments via redirect with your online payments integration.
+- [Korean Card Payments via redirect for API only](payment-methods/cards/korean-cards/api-only.md): Add Korean Card Payments via redirect to your API-only integration.
+- [Korean Card Payments via redirect for Web](payment-methods/cards/korean-cards/web.md): Add Korean Card Payments via redirect to your Web integration.
+- [Korean Card Payments via redirect Web Component](payment-methods/cards/korean-cards/web-component.md): Add Korean Card Payments via redirect to your Components integration.
+- [Korean Card Payments via redirect Web Drop-in](payment-methods/cards/korean-cards/web-drop-in.md): Add Korean Card Payments via redirect to your Drop-in integration.
+- [Name validation](payment-methods/cards/name-validation.md): Validate the cardholder name when making a payment.
+- [Card scheme requirements for payment facilitators](payment-methods/cards/payment-facilitators.md): Send sub-merchant transactions to Adyen to comply with Visa and Mastercard requirements
+- [API only with raw card data](payment-methods/cards/raw-card-data.md): Accept card payments submitting raw card data.
+- [Card Component integration](payment-methods/cards/react-native-component.md): Add cards to an existing Components integration.
+- [Card Drop-in integration](payment-methods/cards/react-native-drop-in.md): Add cards to an existing Drop-in integration.
+- [Cards for Web](payment-methods/cards/web.md): Use our solutions to add card payments on your website.
+- [Card Component](payment-methods/cards/web-component.md): Add card payments to an existing Components integration.
+- [Cards Drop-in integration](payment-methods/cards/web-drop-in.md): Add cards to an existing Drop-in integration.
+- [Cash App Afterpay](payment-methods/cash-app-afterpay.md): Learn how to accept Cash App Afterpay payments in the United States of America.
+- [Afterpay for Android](payment-methods/cash-app-afterpay/android.md): Add Afterpay to your Android app.
+- [Cash App Afterpay Redirect Component](payment-methods/cash-app-afterpay/android-component.md): Add Cash App Afterpay to an existing Components integration.
+- [Cash App Afterpay Drop-in integration](payment-methods/cash-app-afterpay/android-drop-in.md): Add Cash App Afterpay to an existing Drop-in integration.
+- [Cash App Afterpay for API only](payment-methods/cash-app-afterpay/api-only.md): Add Cash App Afterpay to an existing API-only integration.
+- [Afterpay for iOS](payment-methods/cash-app-afterpay/ios.md): Add Afterpay to your iOS app.
+- [Afterpay Redirect Component](payment-methods/cash-app-afterpay/ios-component.md): Use the Redirect Component to handle the redirect to Afterpay.
+- [Cash App Afterpay Drop-in integration](payment-methods/cash-app-afterpay/ios-drop-in.md): Add Cash App Afterpay to anexisting iOS Drop-in integration.
+- [Afterpay for Web](payment-methods/cash-app-afterpay/web.md): Accept Afterpay payments on your website.
+- [Cash App Afterpay Component](payment-methods/cash-app-afterpay/web-component.md): Add Cash App Afterpay to your existing Components integration.
+- [Cash App Afterpay Drop-in integration](payment-methods/cash-app-afterpay/web-drop-in.md): Add Cash App Afterpay to your existing Drop-in integration.
+- [Cash App Pay](payment-methods/cash-app-pay.md): Learn how to accept Cash App Pay payments.
+- [Cash App Pay for Android](payment-methods/cash-app-pay/android.md): Add Cash App Pay to your Android app.
+- [Cash App Pay Component integration](payment-methods/cash-app-pay/android-component.md)
+- [Cash App Pay Component v4.x.x integration](payment-methods/cash-app-pay/android-component/earlier-versions.md)
+- [Cash App Pay Drop-in integration](payment-methods/cash-app-pay/android-drop-in.md)
+- [Cash App Pay Drop-in v4.x.x integration](payment-methods/cash-app-pay/android-drop-in/earlier-versions.md)
+- [Cash App Pay for API only](payment-methods/cash-app-pay/api-only.md): Add Cash App Pay to an existing API-only integration.
+- [Cash App Pay payments for iOS](payment-methods/cash-app-pay/ios.md): Use our solutions to add Cash App Pay payments on your iOS app.
+- [iOS Component](payment-methods/cash-app-pay/ios-component.md)
+- [iOS Drop-in](payment-methods/cash-app-pay/ios-drop-in.md)
+- [Cash App Pay for Web](payment-methods/cash-app-pay/web.md): Use our solutions to add Cash App Pay payments on your website.
+- [Cash App Pay Component](payment-methods/cash-app-pay/web-component.md): Add Cash App Pay to an existing Components integration.
+- [Cash App Pay Drop-in](payment-methods/cash-app-pay/web-drop-in.md)
+- [Clearpay](payment-methods/clearpay.md): Accept Clearpay payments with your online payments integration.
+- [Clearpay for Android](payment-methods/clearpay/android.md): Add Clearpay to your Android app.
+- [Clearpay Android Component](payment-methods/clearpay/android-component.md): Add Clearpay to your Components integration.
+- [Clearpay Android Drop-in](payment-methods/clearpay/android-drop-in.md): Add Clearpay to your Drop-in integration.
+- [Clearpay for API only](payment-methods/clearpay/api-only.md): Add Clearpay to your API-only integration.
+- [Clearpay Flutter Component](payment-methods/clearpay/flutter-component.md): Add Clearpay to your Components integration.
+- [Clearpay Flutter Drop-in](payment-methods/clearpay/flutter-drop-in.md): Add Clearpay to your Drop-in integration.
+- [Clearpay for iOS](payment-methods/clearpay/ios.md): Add Clearpay to your iOS app.
+- [Clearpay iOS Component](payment-methods/clearpay/ios-component.md): Add Clearpay to your Components integration.
+- [Clearpay iOS Drop-in](payment-methods/clearpay/ios-drop-in.md): Add Clearpay to your Drop-in integration.
+- [Clearpay React Native Component](payment-methods/clearpay/react-native-component.md): Add Clearpay to your Components integration.
+- [Clearpay React Native Drop-in](payment-methods/clearpay/react-native-drop-in.md): Add Clearpay to your Drop-in integration.
+- [Clearpay for Web](payment-methods/clearpay/web.md): Add Clearpay to your Web integration.
+- [Clearpay Web Component](payment-methods/clearpay/web-component.md): Add Clearpay to your Components integration.
+- [Clearpay Web Drop-in](payment-methods/clearpay/web-drop-in.md): Add Clearpay to your Drop-in integration.
+- [DANA](payment-methods/dana.md): Accept DANA payments with your online payments integration.
+- [DANA for Android](payment-methods/dana/android.md): Add DANA to your Android app.
+- [DANA Android Component](payment-methods/dana/android-component.md): Add DANA to your Components integration.
+- [DANA Android Drop-in](payment-methods/dana/android-drop-in.md): Add DANA to your Drop-in integration.
+- [DANA for API only](payment-methods/dana/api-only.md): Add DANA to your API-only integration.
+- [DANA Flutter Component](payment-methods/dana/flutter-component.md): Add DANA to your Components integration.
+- [DANA Flutter Drop-in](payment-methods/dana/flutter-drop-in.md): Add DANA to your Drop-in integration.
+- [DANA for iOS](payment-methods/dana/ios.md): Add DANA to your iOS app.
+- [DANA iOS Component](payment-methods/dana/ios-component.md): Add DANA to your Components integration.
+- [DANA iOS Drop-in](payment-methods/dana/ios-drop-in.md): Add DANA to your Drop-in integration.
+- [DANA React Component](payment-methods/dana/react-native-component.md): Add DANA to your Components integration.
+- [DANA React Native Drop-in](payment-methods/dana/react-native-drop-in.md): Add DANA to your Drop-in integration.
+- [DANA for Web](payment-methods/dana/web.md): Add DANA to your Web integration.
+- [DANA Web Component](payment-methods/dana/web-component.md): Add DANA to your Components integration.
+- [DANA Web Drop-in](payment-methods/dana/web-drop-in.md): Add DANA to your Drop-in integration.
+- [Bank transfers and convenience store payments in Indonesia](payment-methods/doku.md): Learn how to accept DOKU bank transfers and cash payments at convenience stores in Indonesia.
+- [DOKU payment methods Component](payment-methods/doku/component.md): Add payments through bank transfers and convenience stores in Indonesia to an existing Components integration.
+- [API only integration](payment-methods/doku/doku-api-only.md): Learn how to add Indonesian payment methods to an existing API-only integration for mobile and web banking.
+- [DOKU bank transfers and convenience store payments for Web](payment-methods/doku/doku-web.md): Accept bank transfers and convenience store payments in Indonesia on your website.
+- [DOKU payment methods Drop-in integration](payment-methods/doku/drop-in.md): Add payments through bank transfers and convenience stores in Indonesia to an existing Drop-in integration.
+- [DuitNow](payment-methods/duitnow.md): Learn how to accept DuitNow QR payments.
+- [DuitNow for Android](payment-methods/duitnow/android.md): Add DuitNow to your Android app.
+- [DuitNow Android Component](payment-methods/duitnow/android-component.md): Add DuitNow to an existing Components integration.
+- [DuitNow Drop-in integration](payment-methods/duitnow/android-drop-in.md): Add DuitNow to an existing Drop-in integration.
+- [DuitNow for iOS](payment-methods/duitnow/ios.md): Add DuitNow to your iOS app.
+- [DuitNow iOS Component](payment-methods/duitnow/ios-component.md): Add DuitNow to your existing iOS Components integration.
+- [DuitNow Drop-in integration](payment-methods/duitnow/ios-drop-in.md): Add DuitNow to your existing iOS Drop-in integration.
+- [DuitNow for Web](payment-methods/duitnow/web.md): Accept DuitNow payments on your website.
+- [DuitNow Component](payment-methods/duitnow/web-component.md): Add DuitNow to an existing Components integration.
+- [DuitNow Drop-in integration](payment-methods/duitnow/web-drop-in.md): Add DuitNow to an existing Drop-in integration.
+- [Japanese convenience stores](payment-methods/econtext-konbini.md): Accept payments through convenience stores in Japan.
+- [Japanese convenience stores for API only](payment-methods/econtext-konbini/api-only.md): Add payments through Japanese convenience stores to an existing API-only integration.
+- [Japanese convenience stores for Web](payment-methods/econtext-konbini/web.md): Accept payments through Japanese convenience stores on your website.
+- [Japanese convenience stores Component](payment-methods/econtext-konbini/web-component.md): Accept payments through Japanese convenience stores using your existing Components integration.
+- [Japanese convenience stores Drop-in integration](payment-methods/econtext-konbini/web-drop-in.md): Add payments through Japanese convenience stores to an existing Drop-in integration.
+- [EPS](payment-methods/eps.md): Accept EPS payments with your online payments integration.
+- [EPS for Android](payment-methods/eps/android.md): Add EPS to your Android app.
+- [EPS Android Component](payment-methods/eps/android-component.md): Add EPS to your Components integration.
+- [EPS Android Drop-in](payment-methods/eps/android-drop-in.md): Add EPS to your Drop-in integration.
+- [EPS for API only](payment-methods/eps/api-only.md): Add EPS to your API-only integration.
+- [EPS Flutter Drop-in](payment-methods/eps/flutter-drop-in.md): Add EPS to your Drop-in integration.
+- [EPS for iOS](payment-methods/eps/ios.md): Add EPS to your iOS app.
+- [EPS iOS Component](payment-methods/eps/ios-component.md): Add EPS to your Components integration.
+- [EPS iOS Drop-in](payment-methods/eps/ios-drop-in.md): Add EPS to your Drop-in integration.
+- [EPS React Native Component](payment-methods/eps/react-native-component.md): Add EPS to your Components integration.
+- [EPS React Native Drop-in](payment-methods/eps/react-native-drop-in.md): Add EPS to your Drop-in integration.
+- [EPS for Web](payment-methods/eps/web.md): Add EPS to your Web integration.
+- [EPS Web Component](payment-methods/eps/web-component.md): Add EPS to your Components integration.
+- [EPS Web Drop-in](payment-methods/eps/web-drop-in.md): Add EPS to your Drop-in integration.
+- [Express checkout](payment-methods/express-checkout.md): Let shoppers pay seamlessly with express payment methods.
+- [Online banking Finland](payment-methods/finland-online-banking.md): Accept Online banking Finland payments with your online payments integration.
+- [Online banking Finland for Android](payment-methods/finland-online-banking/android.md): Add Online banking Finland to your Android app.
+- [Online banking Finland Android Component](payment-methods/finland-online-banking/android-component.md): Add Online banking Finland to your Components integration.
+- [Online banking Finland Android Drop-in](payment-methods/finland-online-banking/android-drop-in.md): Add Online banking Finland to your Drop-in integration.
+- [Online banking Finland for API only](payment-methods/finland-online-banking/api-only.md): Add Online banking Finland to your API-only integration.
+- [Online banking Finland Flutter Drop-in](payment-methods/finland-online-banking/flutter-drop-in.md): Add Online banking Finland to your Drop-in integration.
+- [Online banking Finland for iOS](payment-methods/finland-online-banking/ios.md): Add Online banking Finland to your iOS app.
+- [Online banking Finland iOS Component](payment-methods/finland-online-banking/ios-component.md): Add Online banking Finland to your Components integration.
+- [Online banking Finland iOS Drop-in](payment-methods/finland-online-banking/ios-drop-in.md): Add Online banking Finland to your Drop-in integration.
+- [Online banking Finland React Native Component](payment-methods/finland-online-banking/react-native-component.md): Add Online banking Finland to your Components integration.
+- [Online banking Finland React Native Drop-in](payment-methods/finland-online-banking/react-native-drop-in.md): Add Online banking Finland to your Drop-in integration.
+- [Online banking Finland for Web](payment-methods/finland-online-banking/web.md): Add Online banking Finland to your Web integration.
+- [Online banking Finland Web Component](payment-methods/finland-online-banking/web-component.md): Add Online banking Finland to your Components integration.
+- [Online banking Finland Web Drop-in](payment-methods/finland-online-banking/web-drop-in.md): Add Online banking Finland to your Drop-in integration.
+- [FPX Online Banking Malaysia](payment-methods/fpx-online-banking-malaysia.md): Accept FPX Online Banking Malaysia payments with your online payments integration.
+- [FPX Online Banking Malaysia for Android](payment-methods/fpx-online-banking-malaysia/android.md): Add FPX Online Banking Malaysia to your Android app.
+- [FPX Online Banking Malaysia Android Component](payment-methods/fpx-online-banking-malaysia/android-component.md): Add FPX Online Banking Malaysia to your Components integration.
+- [FPX Online Banking Malaysia Android Drop-in](payment-methods/fpx-online-banking-malaysia/android-drop-in.md): Add FPX Online Banking Malaysia to your Drop-in integration.
+- [FPX Online Banking Malaysia for API only](payment-methods/fpx-online-banking-malaysia/api-only.md): Add FPX Online Banking Malaysia to your API-only integration.
+- [FPX Online Banking Malaysia Flutter Drop-in](payment-methods/fpx-online-banking-malaysia/flutter-drop-in.md): Add FPX Online Banking Malaysia to your Drop-in integration.
+- [FPX Online Banking Malaysia for iOS](payment-methods/fpx-online-banking-malaysia/ios.md): Add FPX Online Banking Malaysia to your iOS app.
+- [FPX Online Banking Malaysia iOS Component](payment-methods/fpx-online-banking-malaysia/ios-component.md): Add FPX Online Banking Malaysia to your Components integration.
+- [FPX Online Banking Malaysia iOS Drop-in](payment-methods/fpx-online-banking-malaysia/ios-drop-in.md): Add FPX Online Banking Malaysia to your Drop-in integration.
+- [FPX Online Banking Malaysia React Native Component](payment-methods/fpx-online-banking-malaysia/react-native-component.md): Add FPX Online Banking Malaysia to your Components integration.
+- [FPX Online Banking Malaysia React Native Drop-in](payment-methods/fpx-online-banking-malaysia/react-native-drop-in.md): Add FPX Online Banking Malaysia to your Drop-in integration.
+- [FPX Online Banking Malaysia for Web](payment-methods/fpx-online-banking-malaysia/web.md): Add FPX Online Banking Malaysia to your Web integration.
+- [FPX Online Banking Malaysia Web Component](payment-methods/fpx-online-banking-malaysia/web-component.md): Add FPX Online Banking Malaysia to your Components integration.
+- [FPX Online Banking Malaysia Web Drop-in](payment-methods/fpx-online-banking-malaysia/web-drop-in.md): Add FPX Online Banking Malaysia to your Drop-in integration.
+- [GCash](payment-methods/gcash.md): Accept GCash payments with your online payments integration.
+- [GCash for Android](payment-methods/gcash/android.md): Add GCash to your Android app.
+- [GCash Android Component](payment-methods/gcash/android-component.md): Add GCash to your Components integration.
+- [GCash Android Drop-in](payment-methods/gcash/android-drop-in.md): Add GCash to your Drop-in integration.
+- [GCash for API only](payment-methods/gcash/api-only.md): Add GCash to your API-only integration.
+- [GCash Flutter Component](payment-methods/gcash/flutter-component.md): Add GCash to your Components integration.
+- [GCash Flutter Drop-in](payment-methods/gcash/flutter-drop-in.md): Add GCash to your Drop-in integration.
+- [GCash for iOS](payment-methods/gcash/ios.md): Add GCash to your iOS app.
+- [GCash iOS Component](payment-methods/gcash/ios-component.md): Add GCash to your Components integration.
+- [GCash iOS Drop-in](payment-methods/gcash/ios-drop-in.md): Add GCash to your Drop-in integration.
+- [GCash React Component](payment-methods/gcash/react-native-component.md): Add GCash to your Components integration.
+- [GCash React Native Drop-in](payment-methods/gcash/react-native-drop-in.md): Add GCash to your Drop-in integration.
+- [GCash for Web](payment-methods/gcash/web.md): Add GCash to your Web integration.
+- [GCash Web Component](payment-methods/gcash/web-component.md): Add GCash to your Components integration.
+- [GCash Web Drop-in](payment-methods/gcash/web-drop-in.md): Add GCash to your Drop-in integration.
+- [Gift cards](payment-methods/gift-cards.md): Learn how to accept gift card payments.
+- [Gift cards Android Drop-in integration](payment-methods/gift-cards/android-drop-in.md): Add gift cards to an existing Drop-in integration.
+- [Gift cards for API only](payment-methods/gift-cards/api-only.md): Add gift card payments to an existing API-only integration.
+- [Gift card iOS Drop-in integration](payment-methods/gift-cards/ios-drop-in.md): Add gift cards to your iOS Drop-in integration
+- [Stored Value API for managing gift cards](payment-methods/gift-cards/stored-value-api.md): Use our Stored Value API to manage gift cards and other stored-value cards.
+- [Activate or deactivate a gift card](payment-methods/gift-cards/stored-value-api/change-status.md): Change the status of a gift card or other stored-value card.
+- [Check the balance of a gift card](payment-methods/gift-cards/stored-value-api/check-balance.md): View the value of a gift card or other stored-value card.
+- [Issue a new gift card](payment-methods/gift-cards/stored-value-api/issue.md): Issue a new gift card or other stored-value card.
+- [Load funds to a gift card](payment-methods/gift-cards/stored-value-api/load.md): Add an amount to a gift card or other stored-value card.
+- [Merge the balance of two gift cards](payment-methods/gift-cards/stored-value-api/merge-balance.md): Transfer the value from one stored-value card to another one of the same type.
+- [Undo a Stored Value API transaction](payment-methods/gift-cards/stored-value-api/void.md): Learn how to undo a previous transaction on a gift card or other stored-value card.
+- [Gift cards for Web](payment-methods/gift-cards/web.md): Accept gift card payments on your website.
+- [Gift card Component](payment-methods/gift-cards/web-component.md): Add gift card payments to an existing Components integration.
+- [Gift card Drop-in integration](payment-methods/gift-cards/web-drop-in.md): Add gift cards to your Drop-in integration
+- [Google Pay](payment-methods/google-pay.md): Learn how to accept Google Pay payments.
+- [Google Pay for Android](payment-methods/google-pay/android.md): Add Google Pay to your Android app.
+- [Android Component](payment-methods/google-pay/android-component.md): Add Google Pay to your Components integration.
+- [Migrate to 5.9.x](payment-methods/google-pay/android-component/migrate.md): Migrate Google Pay to version 5.9.x.
+- [Android Drop-in](payment-methods/google-pay/android-drop-in.md): Add Google Pay to your Drop-in integration.
+- [Google Pay for API only](payment-methods/google-pay/api-only.md): Add Google Pay to an existing API-only integration.
+- [Decrypt Google Pay tokens if you are PCI-compliant](payment-methods/google-pay/api-only/google-pay-token-decryption.md): Learn how to decrypt Google Pay tokens.
+- [Google Pay Component integration](payment-methods/google-pay/flutter-component.md): Add Google Pay to an existing Components integration.
+- [Google Pay Drop-in integration](payment-methods/google-pay/flutter-drop-in.md): Add Google Pay to an existing Drop-in integration.
+- [Google Pay Component integration](payment-methods/google-pay/react-native-component.md): Add Google Pay to an existing Components integration.
+- [Google Pay Drop-in integration](payment-methods/google-pay/react-native-drop-in.md): Add Google Pay to an existing Drop-in integration.
+- [Google Pay for Web](payment-methods/google-pay/web.md): Accept Google Pay payments on your website.
+- [Google Pay Component](payment-methods/google-pay/web-component.md): Add Google Pay to an existing Components integration.
+- [Google Pay express checkout](payment-methods/google-pay/web-component/express-checkout.md): Configure Google Pay for express checkout.
+- [Google Pay Drop-in integration](payment-methods/google-pay/web-drop-in.md): Add Google Pay to an existing Drop-in integration.
+- [GoPay](payment-methods/gopay.md): Accept GoPay payments with your online payments integration.
+- [GoPay for Android](payment-methods/gopay/android.md): Add GoPay to your Android app.
+- [GoPay Android Component](payment-methods/gopay/android-component.md): Add GoPay to your Components integration.
+- [GoPay Android Drop-in](payment-methods/gopay/android-drop-in.md): Add GoPay to your Drop-in integration.
+- [GoPay for API only](payment-methods/gopay/api-only.md): Add GoPay to your API-only integration.
+- [GoPay Flutter Component](payment-methods/gopay/flutter-component.md): Add GoPay to your Components integration.
+- [GoPay Flutter Drop-in](payment-methods/gopay/flutter-drop-in.md): Add GoPay to your Drop-in integration.
+- [GoPay for iOS](payment-methods/gopay/ios.md): Add GoPay to your iOS app.
+- [GoPay iOS Component](payment-methods/gopay/ios-component.md): Add GoPay to your Components integration.
+- [GoPay iOS Drop-in](payment-methods/gopay/ios-drop-in.md): Add GoPay to your Drop-in integration.
+- [GoPay React Native Component](payment-methods/gopay/react-native-component.md): Add GoPay to your Components integration.
+- [GoPay React Native Drop-in](payment-methods/gopay/react-native-drop-in.md): Add GoPay to your Drop-in integration.
+- [GoPay for Web](payment-methods/gopay/web.md): Add GoPay to your Web integration.
+- [GoPay Web Component](payment-methods/gopay/web-component.md): Add GoPay to your Components integration.
+- [GoPay Web Drop-in](payment-methods/gopay/web-drop-in.md): Add GoPay to your Drop-in integration.
+- [GrabPay](payment-methods/grabpay.md): Learn how to accept GrabPay payments.
+- [GrabPay for Android](payment-methods/grabpay/android.md): Add GrabPay to your Android app.
+- [GrabPay Android Component](payment-methods/grabpay/android-component.md): Add GrabPay to your Components integration.
+- [GrabPay Drop-in integration](payment-methods/grabpay/android-drop-in.md): Add GrabPay to your Drop-in integration.
+- [GrabPay for API only](payment-methods/grabpay/api-only.md): Add GrabPay to an existing API-only integration.
+- [GrabPay for iOS](payment-methods/grabpay/ios.md): Add GrabPay to your iOS app.
+- [GrabPay iOS Component](payment-methods/grabpay/ios-component.md): Add GrabPay to your iOS Components integration.
+- [GrabPay Drop-in integration](payment-methods/grabpay/ios-drop-in.md): Add GrabPay to your iOS Drop-in integration.
+- [GrabPay for Web](payment-methods/grabpay/web.md): Accept GrabPay payments on your website.
+- [GrabPay Component](payment-methods/grabpay/web-component.md): Add GrabPay to your Components integration.
+- [GrabPay Drop-in integration](payment-methods/grabpay/web-drop-in.md): Add GrabPay to your Drop-in integration.
+- [iDEAL](payment-methods/ideal.md): Accept iDEAL payments with your online payments integration.
+- [iDEAL for Android](payment-methods/ideal/android.md): Add iDEAL to your Android app.
+- [iDEAL Android Component](payment-methods/ideal/android-component.md): Add iDEAL to your Components integration.
+- [iDEAL Android Drop-in](payment-methods/ideal/android-drop-in.md): Add iDEAL to your Drop-in integration.
+- [iDEAL for API only](payment-methods/ideal/api-only.md): Add iDEAL to your API-only integration.
+- [iDEAL Flutter Component](payment-methods/ideal/flutter-component.md): Add iDEAL to your Components integration.
+- [iDEAL Flutter Drop-in](payment-methods/ideal/flutter-drop-in.md): Add iDEAL to your Drop-in integration.
+- [iDEAL for iOS](payment-methods/ideal/ios.md): Add iDEAL to your iOS app.
+- [iDEAL iOS Component](payment-methods/ideal/ios-component.md): Add iDEAL to your Components integration.
+- [iDEAL iOS Drop-in](payment-methods/ideal/ios-drop-in.md): Add iDEAL to your Drop-in integration.
+- [iDEAL React Component](payment-methods/ideal/react-native-component.md): Add iDEAL to your Components integration.
+- [iDEAL React Native Drop-in](payment-methods/ideal/react-native-drop-in.md): Add iDEAL to your Drop-in integration.
+- [iDEAL for Web](payment-methods/ideal/web.md): Add iDEAL to your Web integration.
+- [iDEAL Web Component](payment-methods/ideal/web-component.md): Add iDEAL to your Components integration.
+- [iDEAL Web Drop-in](payment-methods/ideal/web-drop-in.md): Add iDEAL to your Drop-in integration.
+- [IRIS](payment-methods/iris.md): Accept IRIS payments with your online payments integration.
+- [IRIS for API only](payment-methods/iris/api-only.md): Add IRIS to your API-only integration.
+- [IRIS for Web](payment-methods/iris/web.md): Add IRIS to your Web integration.
+- [IRIS Web Component](payment-methods/iris/web-component.md): Add IRIS to your Components integration.
+- [IRIS Web Drop-in](payment-methods/iris/web-drop-in.md): Add IRIS to your Drop-in integration.
+- [KakaoPay](payment-methods/kakaopay.md): Accept KakaoPay payments with your online payments integration.
+- [KakaoPay for Android](payment-methods/kakaopay/android.md): Add KakaoPay to your Android app.
+- [KakaoPay Android Component](payment-methods/kakaopay/android-component.md): Add KakaoPay to your Components integration.
+- [KakaoPay Android Drop-in](payment-methods/kakaopay/android-drop-in.md): Add KakaoPay to your Drop-in integration.
+- [KakaoPay for API only](payment-methods/kakaopay/api-only.md): Add KakaoPay to your API-only integration.
+- [KakaoPay Flutter Component](payment-methods/kakaopay/flutter-component.md): Add KakaoPay to your Components integration.
+- [KakaoPay Flutter Drop-in](payment-methods/kakaopay/flutter-drop-in.md): Add KakaoPay to your Drop-in integration.
+- [KakaoPay for iOS](payment-methods/kakaopay/ios.md): Add KakaoPay to your iOS app.
+- [KakaoPay iOS Component](payment-methods/kakaopay/ios-component.md): Add KakaoPay to your Components integration.
+- [KakaoPay iOS Drop-in](payment-methods/kakaopay/ios-drop-in.md): Add KakaoPay to your Drop-in integration.
+- [KakaoPay React Component](payment-methods/kakaopay/react-native-component.md): Add KakaoPay to your Components integration.
+- [KakaoPay React Native Drop-in](payment-methods/kakaopay/react-native-drop-in.md): Add KakaoPay to your Drop-in integration.
+- [KakaoPay for Web](payment-methods/kakaopay/web.md): Add KakaoPay to your Web integration.
+- [KakaoPay Web Component](payment-methods/kakaopay/web-component.md): Add KakaoPay to your Components integration.
+- [KakaoPay Web Drop-in](payment-methods/kakaopay/web-drop-in.md): Add KakaoPay to your Drop-in integration.
+- [Klarna](payment-methods/klarna.md): Learn how to accept Klarna payments.
+- [Klarna Debit Risk](payment-methods/klarna-debit-risk.md): Accept Klarna Debit Risk payments with your online payments integration.
+- [Klarna Debit Risk for Android](payment-methods/klarna-debit-risk/android.md): Add Klarna Debit Risk to your Android app.
+- [Klarna Debit Risk Android Component](payment-methods/klarna-debit-risk/android-component.md): Add Klarna Debit Risk to your Components integration.
+- [Klarna Debit Risk Android Drop-in](payment-methods/klarna-debit-risk/android-drop-in.md): Add Klarna Debit Risk to your Drop-in integration.
+- [Klarna Debit Risk for API only](payment-methods/klarna-debit-risk/api-only.md): Add Klarna Debit Risk to your API-only integration.
+- [Klarna Debit Risk for iOS](payment-methods/klarna-debit-risk/ios.md): Add Klarna Debit Risk to your iOS app.
+- [Klarna Debit Risk iOS Component](payment-methods/klarna-debit-risk/ios-component.md): Add Klarna Debit Risk to your Components integration.
+- [Klarna Debit Risk iOS Drop-in](payment-methods/klarna-debit-risk/ios-drop-in.md): Add Klarna Debit Risk to your Drop-in integration.
+- [Klarna Debit Risk for Web](payment-methods/klarna-debit-risk/web.md): Add Klarna Debit Risk to your Web integration.
+- [Klarna Debit Risk Web Component](payment-methods/klarna-debit-risk/web-component.md): Add Klarna Debit Risk to your Components integration.
+- [Klarna Debit Risk Web Drop-in](payment-methods/klarna-debit-risk/web-drop-in.md): Add Klarna Debit Risk to your Drop-in integration.
+- [Klarna for airlines](payment-methods/klarna/airlines.md): Learn how to accept Klarna payments to airlines.
+- [Klarna for Android](payment-methods/klarna/android.md): Add Klarna to your Android app.
+- [Klarna Redirect Component](payment-methods/klarna/android-component.md): Add Klarna to an existing Components integration.
+- [Klarna Drop-in integration](payment-methods/klarna/android-drop-in.md): Add Klarna to an existing Drop-in integration.
+- [Klarna for API only](payment-methods/klarna/api-only.md): Add Klarna to an existing API-only integration.
+- [Billie via Klarna](payment-methods/klarna/billie.md): Accept Billie payments through a connection with Klarna.
+- [Specifying invoice lines and discounts](payment-methods/klarna/invoice-lines.md): Include information about purchased items in your API requests and apply discounts.
+- [Klarna for iOS](payment-methods/klarna/ios.md): Add Klarna to your iOS app.
+- [Klarna Redirect Component](payment-methods/klarna/ios-component.md): Add Klarna to your existing iOS Components integration.
+- [Klarna Drop-in integration](payment-methods/klarna/ios-drop-in.md): Add Klarna to an existing iOS Drop-in integration.
+- [Klarna raw acquirer responses](payment-methods/klarna/raw-responses.md)
+- [Klarna for Web](payment-methods/klarna/web.md): Accept Klarna payments on your website.
+- [Klarna Component](payment-methods/klarna/web-component.md): Add Klarna to an existing Components integration.
+- [Klarna Drop-in integration](payment-methods/klarna/web-drop-in.md): Learn how to accept Klarna payments.
+- [MB Way](payment-methods/mb-way.md): Accept MB Way payments with your online payments integration.
+- [MB Way for Android](payment-methods/mb-way/android.md): Add MB Way to your Android app.
+- [MB Way Android Component](payment-methods/mb-way/android-component.md): Add MB Way to your Components integration.
+- [MB Way Android Drop-in](payment-methods/mb-way/android-drop-in.md): Add MB Way to your Drop-in integration.
+- [MB Way for API only](payment-methods/mb-way/api-only.md): Add MB Way to your API-only integration.
+- [MB Way Flutter Drop-in](payment-methods/mb-way/flutter-drop-in.md): Add MB Way to your Drop-in integration.
+- [MB Way for iOS](payment-methods/mb-way/ios.md): Add MB Way to your iOS app.
+- [MB Way iOS Component](payment-methods/mb-way/ios-component.md): Add MB Way to your Components integration.
+- [MB Way iOS Drop-in](payment-methods/mb-way/ios-drop-in.md): Add MB Way to your Drop-in integration.
+- [MB Way React Native Component](payment-methods/mb-way/react-native-component.md): Add MB Way to your Components integration.
+- [MB Way React Native Drop-in](payment-methods/mb-way/react-native-drop-in.md): Add MB Way to your Drop-in integration.
+- [MB Way for Web](payment-methods/mb-way/web.md): Add MB Way to your Web integration.
+- [MB Way Web Component](payment-methods/mb-way/web-component.md): Add MB Way to your Components integration.
+- [MB Way Web Drop-in](payment-methods/mb-way/web-drop-in.md): Add MB Way to your Drop-in integration.
+- [MobilePay](payment-methods/mobilepay.md): Accept MobilePay payments with your online payments integration.
+- [MobilePay for Android](payment-methods/mobilepay/android.md): Add MobilePay to your Android app.
+- [MobilePay Android Component](payment-methods/mobilepay/android-component.md): Add MobilePay to your Components integration.
+- [MobilePay Android Drop-in](payment-methods/mobilepay/android-drop-in.md): Add MobilePay to your Drop-in integration.
+- [MobilePay for API only](payment-methods/mobilepay/api-only.md): Add MobilePay to your API-only integration.
+- [MobilePay Flutter Component](payment-methods/mobilepay/flutter-component.md): Add MobilePay to your Components integration.
+- [MobilePay Flutter Drop-in](payment-methods/mobilepay/flutter-drop-in.md): Add MobilePay to your Drop-in integration.
+- [MobilePay for iOS](payment-methods/mobilepay/ios.md): Add MobilePay to your iOS app.
+- [MobilePay iOS Component](payment-methods/mobilepay/ios-component.md): Add MobilePay to your Components integration.
+- [MobilePay iOS Drop-in](payment-methods/mobilepay/ios-drop-in.md): Add MobilePay to your Drop-in integration.
+- [MobilePay React Component](payment-methods/mobilepay/react-native-component.md): Add MobilePay to your Components integration.
+- [MobilePay React Native Drop-in](payment-methods/mobilepay/react-native-drop-in.md): Add MobilePay to your Drop-in integration.
+- [MobilePay for Web](payment-methods/mobilepay/web.md): Add MobilePay to your Web integration.
+- [MobilePay Web Component](payment-methods/mobilepay/web-component.md): Add MobilePay to your Components integration.
+- [MobilePay Web Drop-in](payment-methods/mobilepay/web-drop-in.md): Add MobilePay to your Drop-in integration.
+- [MoMo](payment-methods/momo-wallet.md): Accept MoMo payments with your online payments integration.
+- [MoMo for Android](payment-methods/momo-wallet/android.md): Add MoMo to your Android app.
+- [MoMo Android Component](payment-methods/momo-wallet/android-component.md): Add MoMo to your Components integration.
+- [MoMo Android Drop-in](payment-methods/momo-wallet/android-drop-in.md): Add MoMo to your Drop-in integration.
+- [MoMo for API only](payment-methods/momo-wallet/api-only.md): Add MoMo to your API-only integration.
+- [MoMo Flutter Component](payment-methods/momo-wallet/flutter-component.md): Add MoMo to your Components integration.
+- [MoMo Flutter Drop-in](payment-methods/momo-wallet/flutter-drop-in.md): Add MoMo to your Drop-in integration.
+- [MoMo for iOS](payment-methods/momo-wallet/ios.md): Add MoMo to your iOS app.
+- [MoMo iOS Component](payment-methods/momo-wallet/ios-component.md): Add MoMo to your Components integration.
+- [MoMo iOS Drop-in](payment-methods/momo-wallet/ios-drop-in.md): Add MoMo to your Drop-in integration.
+- [MoMo React Component](payment-methods/momo-wallet/react-native-component.md): Add MoMo to your Components integration.
+- [MoMo React Native Drop-in](payment-methods/momo-wallet/react-native-drop-in.md): Add MoMo to your Drop-in integration.
+- [MoMo for Web](payment-methods/momo-wallet/web.md): Add MoMo to your Web integration.
+- [MoMo Web Component](payment-methods/momo-wallet/web-component.md): Add MoMo to your Components integration.
+- [MoMo Web Drop-in](payment-methods/momo-wallet/web-drop-in.md): Add MoMo to your Drop-in integration.
+- [Multibanco](payment-methods/multibanco.md): Accept Multibanco payments with your online payments integration.
+- [Multibanco for Android](payment-methods/multibanco/android.md): Add Multibanco to your Android app.
+- [Multibanco Android Component](payment-methods/multibanco/android-component.md): Add Multibanco to your Components integration.
+- [Multibanco Android Drop-in](payment-methods/multibanco/android-drop-in.md): Add Multibanco to your Drop-in integration.
+- [Multibanco for API only](payment-methods/multibanco/api-only.md): Add Multibanco to your API-only integration.
+- [Multibanco Flutter Drop-in](payment-methods/multibanco/flutter-drop-in.md): Add Multibanco to your Drop-in integration.
+- [Multibanco for iOS](payment-methods/multibanco/ios.md): Add Multibanco to your iOS app.
+- [Multibanco iOS Component](payment-methods/multibanco/ios-component.md): Add Multibanco to your Components integration.
+- [Multibanco iOS Drop-in](payment-methods/multibanco/ios-drop-in.md): Add Multibanco to your Drop-in integration.
+- [Multibanco React Component](payment-methods/multibanco/react-native-component.md): Add Multibanco to your Components integration.
+- [Multibanco React Native Drop-in](payment-methods/multibanco/react-native-drop-in.md): Add Multibanco to your Drop-in integration.
+- [Multibanco for Web](payment-methods/multibanco/web.md): Add Multibanco to your Web integration.
+- [Multibanco Web Component](payment-methods/multibanco/web-component.md): Add Multibanco to your Components integration.
+- [Multibanco Web Drop-in](payment-methods/multibanco/web-drop-in.md): Add Multibanco to your Drop-in integration.
+- [Napas card](payment-methods/napas-card.md): Learn how to accept Napas card payments in Vietnam.
+- [Napas card for Android](payment-methods/napas-card/android.md): Add Napas card to your Android app.
+- [Napas card Redirect Component](payment-methods/napas-card/android-component.md): Add Napas card to an existing Components integration.
+- [Napas card Drop-in integration](payment-methods/napas-card/android-drop-in.md): Add Napas card to an existing Drop-in integration.
+- [Napas card for API only](payment-methods/napas-card/api-only.md): Add Napas card to an existing API-only integration.
+- [Napas card for iOS](payment-methods/napas-card/ios.md): Add Napas card to your iOS app.
+- [Napas card Redirect Component](payment-methods/napas-card/ios-component.md): Add Napas card to your existing iOS Components integration.
+- [Napas card Drop-in integration](payment-methods/napas-card/ios-drop-in.md): Add Napas card to your existing iOS Drop-in integration.
+- [Napas card for Web](payment-methods/napas-card/web.md): Accept Napas card payments on your website.
+- [Napas card Component](payment-methods/napas-card/web-component.md): Add Napas card to an existing Components integration.
+- [Napas card](payment-methods/napas-card/web-drop-in.md): Add online banking payments to an existing Drop-in integration.
+- [NaverPay](payment-methods/naverpay.md): Accept NaverPay payments with your online payments integration.
+- [NaverPay for API only](payment-methods/naverpay/api-only.md): Add NaverPay to your API-only integration.
+- [NaverPay for Web](payment-methods/naverpay/web.md): Add NaverPay to your Web integration.
+- [NaverPay Web Component](payment-methods/naverpay/web-component.md): Add NaverPay to your Components integration.
+- [NaverPay Web Drop-in](payment-methods/naverpay/web-drop-in.md): Add NaverPay to your Drop-in integration.
+- [Oney](payment-methods/oney.md): Learn how to accept Oney payments.
+- [Oney for API only](payment-methods/oney/api-only.md): Add Oney to an existing API-only integration.
+- [Oney for Web](payment-methods/oney/web.md): Accept Oney payments on your website.
+- [Oney Component](payment-methods/oney/web-component.md): Add Oney to an existing Components integration.
+- [Oney Drop-in integration](payment-methods/oney/web-drop-in.md): Add Oney to an existing Drop-in integration.
+- [Online banking Czech Republic](payment-methods/online-banking-czech-republic.md): Accept Online banking Czech Republic payments with your online payments integration.
+- [Online banking Czech Republic for Android](payment-methods/online-banking-czech-republic/android.md): Add Online banking Czech Republic to your Android app.
+- [Online banking Czech Republic Android Component](payment-methods/online-banking-czech-republic/android-component.md): Add Online banking Czech Republic to your Components integration.
+- [Online banking Czech Republic Android Drop-in](payment-methods/online-banking-czech-republic/android-drop-in.md): Add Online banking Czech Republic to your Drop-in integration.
+- [Online banking Czech Republic for API only](payment-methods/online-banking-czech-republic/api-only.md): Add Online banking Czech Republic to your API-only integration.
+- [Online banking Czech Republic Flutter Drop-in](payment-methods/online-banking-czech-republic/flutter-drop-in.md): Add Online banking Czech Republic to your Drop-in integration.
+- [Online banking Czech Republic for iOS](payment-methods/online-banking-czech-republic/ios.md): Add Online banking Czech Republic to your iOS app.
+- [Online banking Czech Republic iOS Component](payment-methods/online-banking-czech-republic/ios-component.md): Add Online banking Czech Republic to your Components integration.
+- [Online banking Czech Republic iOS Drop-in](payment-methods/online-banking-czech-republic/ios-drop-in.md): Add Online banking Czech Republic to your Drop-in integration.
+- [Online banking Czech Republic React Native Component](payment-methods/online-banking-czech-republic/react-native-component.md): Add Online banking Czech Republic to your Components integration.
+- [Online banking Czech Republic React Native Drop-in](payment-methods/online-banking-czech-republic/react-native-drop-in.md): Add Online banking Czech Republic to your Drop-in integration.
+- [Online banking Czech Republic for Web](payment-methods/online-banking-czech-republic/web.md): Add Online banking Czech Republic to your Web integration.
+- [Online banking Czech Republic Web Component](payment-methods/online-banking-czech-republic/web-component.md): Add Online banking Czech Republic to your Components integration.
+- [Online banking Czech Republic Web Drop-in](payment-methods/online-banking-czech-republic/web-drop-in.md): Add Online banking Czech Republic to your Drop-in integration.
+- [Online Banking India](payment-methods/online-banking-india.md): Accept Online Banking India payments with your online payments integration.
+- [Online Banking India for API only](payment-methods/online-banking-india/api-only.md): Add Online Banking India to your API-only integration.
+- [Online Banking India for Web](payment-methods/online-banking-india/web.md): Add Online Banking India to your Web integration.
+- [Web Component](payment-methods/online-banking-india/web-component.md): Add Online Banking India to your Components integration.
+- [Web Drop-in](payment-methods/online-banking-india/web-drop-in.md): Add Online Banking India to your Drop-in integration.
+- [Online banking Poland](payment-methods/online-banking-poland.md): Accept Online banking Poland payments with your online payments integration.
+- [Online banking Poland for Android](payment-methods/online-banking-poland/android.md): Add Online banking Poland to your Android app.
+- [Online banking Poland Android Component](payment-methods/online-banking-poland/android-component.md): Add Online banking Poland to your Components integration.
+- [Online banking Poland Android Drop-in](payment-methods/online-banking-poland/android-drop-in.md): Add Online banking Poland to your Drop-in integration.
+- [Online banking Poland for API only](payment-methods/online-banking-poland/api-only.md): Add Online banking Poland to your API-only integration.
+- [Online banking Poland Flutter Drop-in](payment-methods/online-banking-poland/flutter-drop-in.md): Add Online banking Poland to your Drop-in integration.
+- [Online banking Poland for iOS](payment-methods/online-banking-poland/ios.md): Add Online banking Poland to your iOS app.
+- [Online banking Poland iOS Component](payment-methods/online-banking-poland/ios-component.md): Add Online banking Poland to your Components integration.
+- [Online banking Poland iOS Drop-in](payment-methods/online-banking-poland/ios-drop-in.md): Add Online banking Poland to your Drop-in integration.
+- [Online banking Poland React Native Component](payment-methods/online-banking-poland/react-native-component.md): Add Online banking Poland to your Components integration.
+- [Online banking Poland React Native Drop-in](payment-methods/online-banking-poland/react-native-drop-in.md): Add Online banking Poland to your Drop-in integration.
+- [Online banking Poland for Web](payment-methods/online-banking-poland/web.md): Add Online banking Poland to your Web integration.
+- [Online banking Poland Web Component](payment-methods/online-banking-poland/web-component.md): Add Online banking Poland to your Components integration.
+- [Online banking Poland Web Drop-in](payment-methods/online-banking-poland/web-drop-in.md): Add Online banking Poland to your Drop-in integration.
+- [Online banking Slovakia](payment-methods/online-banking-slovakia.md): Accept Online banking Slovakia payments with your online payments integration.
+- [Online banking Slovakia for Android](payment-methods/online-banking-slovakia/android.md): Add Online banking Slovakia to your Android app.
+- [Android Component](payment-methods/online-banking-slovakia/android-component.md): Add Online banking Slovakia to your Components integration.
+- [Android Drop-in](payment-methods/online-banking-slovakia/android-drop-in.md): Add Online banking Slovakia to your Drop-in integration.
+- [Online banking Slovakia for API only](payment-methods/online-banking-slovakia/api-only.md): Add Online banking Slovakia to your API-only integration.
+- [Online banking Slovakia Flutter Drop-in](payment-methods/online-banking-slovakia/flutter-drop-in.md): Add Online banking Slovakia to your Drop-in integration.
+- [Online banking Slovakia for iOS](payment-methods/online-banking-slovakia/ios.md): Add Online banking Slovakia to your iOS app.
+- [Online banking Slovakia iOS Component](payment-methods/online-banking-slovakia/ios-component.md): Add Online banking Slovakia to your Components integration.
+- [Online banking Slovakia iOS Drop-in](payment-methods/online-banking-slovakia/ios-drop-in.md): Add Online banking Slovakia to your Drop-in integration.
+- [Online banking Slovakia React Component](payment-methods/online-banking-slovakia/react-native-component.md): Add Online banking Slovakia to your Components integration.
+- [Online banking Slovakia React Native Drop-in](payment-methods/online-banking-slovakia/react-native-drop-in.md): Add Online banking Slovakia to your Drop-in integration.
+- [Online banking Slovakia for Web](payment-methods/online-banking-slovakia/web.md): Add Online banking Slovakia to your Web integration.
+- [Web Component](payment-methods/online-banking-slovakia/web-component.md): Add Online banking Slovakia to your Components integration.
+- [Web Drop-in](payment-methods/online-banking-slovakia/web-drop-in.md): Add Online banking Slovakia to your Drop-in integration.
+- [Online banking Thailand](payment-methods/online-banking-thailand.md): Accept Online banking Thailand payments with your online payments integration.
+- [Online banking Thailand for Android](payment-methods/online-banking-thailand/android.md): Add Online banking Thailand to your Android app.
+- [Online banking Thailand Android Component](payment-methods/online-banking-thailand/android-component.md): Add Online banking Thailand to your Components integration.
+- [Online banking Thailand Android Drop-in](payment-methods/online-banking-thailand/android-drop-in.md): Add Online banking Thailand to your Drop-in integration.
+- [Online banking Thailand for API only](payment-methods/online-banking-thailand/api-only.md): Add Online banking Thailand to your API-only integration.
+- [Online banking Thailand Flutter Drop-in](payment-methods/online-banking-thailand/flutter-drop-in.md): Add Online banking Thailand to your Drop-in integration.
+- [Online banking Thailand for iOS](payment-methods/online-banking-thailand/ios.md): Add Online banking Thailand to your iOS app.
+- [Online banking Thailand iOS Component](payment-methods/online-banking-thailand/ios-component.md): Add Online banking Thailand to your Components integration.
+- [Online banking Thailand iOS Drop-in](payment-methods/online-banking-thailand/ios-drop-in.md): Add Online banking Thailand to your Drop-in integration.
+- [Online banking Thailand React Native Component](payment-methods/online-banking-thailand/react-native-component.md): Add Online banking Thailand to your Components integration.
+- [Online banking Thailand React Native Drop-in](payment-methods/online-banking-thailand/react-native-drop-in.md): Add Online banking Thailand to your Drop-in integration.
+- [Online banking Thailand for Web](payment-methods/online-banking-thailand/web.md): Add Online banking Thailand to your Web integration.
+- [Online banking Thailand Web Component](payment-methods/online-banking-thailand/web-component.md): Add Online banking Thailand to your Components integration.
+- [Online banking Thailand Web Drop-in](payment-methods/online-banking-thailand/web-drop-in.md): Add Online banking Thailand to your Drop-in integration.
+- [OXXO](payment-methods/oxxo.md): Accept OXXO payments with your online payments integration.
+- [OXXO for API only](payment-methods/oxxo/api-only.md): Add OXXO to your API-only integration.
+- [OXXO for Web](payment-methods/oxxo/web.md): Add OXXO to your Web integration.
+- [OXXO Web Component](payment-methods/oxxo/web-component.md): Add OXXO to your Components integration.
+- [OXXO Web Drop-in](payment-methods/oxxo/web-drop-in.md): Add OXXO to your Drop-in integration.
+- [Pre-Authorized Debit Canada](payment-methods/pad.md): Accept Pre-Authorized Debit Canada (PADs Canada) payments with your online payments integration.
+- [Pre-Authorized Debit Canada for API only](payment-methods/pad/api-only.md): Add Pre-Authorized Debit Canada (PADs Canada) to your API-only integration.
+- [Pre-Authorized Debit Canada for Web](payment-methods/pad/web.md): Add Pre-Authorized Debit Canada (PADs Canada) to your Web integration.
+- [Pre-Authorized Debit Canada Web Component](payment-methods/pad/web-component.md): Add Pre-Authorized Debit Canada (PADs Canada) to your Components integration.
+- [Pre-Authorized Debit Canada Web Drop-in](payment-methods/pad/web-drop-in.md): Add Pre-Authorized Debit Canada (PADs Canada) to your Drop-in integration.
+- [Pay by Bank (Europe)](payment-methods/pay-by-bank-europe.md): Learn how to accept Pay by Bank (Europe) payments.
+- [Pay by Bank (Europe) for API only](payment-methods/pay-by-bank-europe/api-only.md): Add Pay by Bank (Europe) to an existing API-only integration.
+- [Pay by Bank (Europe) for Web](payment-methods/pay-by-bank-europe/web.md): Accept Pay by Bank (Europe) payments on your website.
+- [Pay by Bank (Europe) Component integration](payment-methods/pay-by-bank-europe/web-component.md): Add Pay by Bank (Europe) to an existing Components integration.
+- [Pay by Bank (Europe) Drop-in integration](payment-methods/pay-by-bank-europe/web-drop-in.md): Add Pay by Bank (Europe) to an existing Drop-in integration.
+- [Pay by Bank (US)](payment-methods/pay-by-bank-us.md): Learn how to accept Pay by Bank (US) payments.
+- [Pay by Bank (US) for Android](payment-methods/pay-by-bank-us/android.md): Accept Pay by Bank (US) payments in your Android app.
+- [Pay by Bank (US) Android Component integration](payment-methods/pay-by-bank-us/android-component.md): Add Pay by Bank (US) to an existing Android Components integration.
+- [Pay by Bank (US) Android Drop-in integration](payment-methods/pay-by-bank-us/android-drop-in.md): Add Pay by Bank (US) to an existing Android Drop-in integration.
+- [Pay by Bank (US) for API only](payment-methods/pay-by-bank-us/api-only.md): Add Pay by Bank (US) to an existing API-only integration.
+- [Pay by Bank (US) for iOS](payment-methods/pay-by-bank-us/ios.md): Accept Pay by Bank (US) payments in your iOS app.
+- [Pay by Bank (US) Redirect Component for iOS](payment-methods/pay-by-bank-us/ios-component.md): Add Pay by Bank (US) to your existing iOS Components integration.
+- [Pay by Bank (US) iOS Drop-in integration](payment-methods/pay-by-bank-us/ios-drop-in.md): Add Pay by Bank (US) to an existing iOS Drop-in integration.
+- [Pay by Bank (US) for Web](payment-methods/pay-by-bank-us/web.md): Accept Pay by Bank (US) payments on your website.
+- [Pay by Bank (US) Web Component integration](payment-methods/pay-by-bank-us/web-component.md): Add Pay by Bank (US) to an existing Web Components integration.
+- [Pay by Bank (US) Web Drop-in integration](payment-methods/pay-by-bank-us/web-drop-in.md): Add Pay by Bank (US) to an existing Web Drop-in integration.
+- [PayBright](payment-methods/paybright.md): Learn how to accept PayBright payments in Canada.
+- [PayBright for Android](payment-methods/paybright/android.md): Add PayBright to your Android app.
+- [PayBright Redirect Component](payment-methods/paybright/android-component.md): Add PayBright to an existing Components integration.
+- [PayBright Drop-in integration](payment-methods/paybright/android-drop-in.md): Add PayBright to an existing Drop-in integration.
+- [PayBright for API only](payment-methods/paybright/api-only.md): Add PayBright to an existing API-only integration.
+- [PayBright for iOS](payment-methods/paybright/ios.md): Add PayBright to your iOS app.
+- [PayBright Redirect Component](payment-methods/paybright/ios-component.md): Add PayBright to your existing iOS Components integration.
+- [PayBright Drop-in integration](payment-methods/paybright/ios-drop-in.md): Add PayBright to anexisting iOS Drop-in integration.
+- [PayBright for Web](payment-methods/paybright/web.md): Accept PayBright payments on your website.
+- [PayBright Component](payment-methods/paybright/web-component.md): Add PayBright to an existing Components integration.
+- [PayBright Drop-in integration](payment-methods/paybright/web-drop-in.md): Add PayBright to an existing Drop-in integration.
+- [PayCo](payment-methods/payco.md): Accept PayCo payments with your online payments integration.
+- [PayCo for Android](payment-methods/payco/android.md): Add PayCo to your Android app.
+- [PayCo Android Component](payment-methods/payco/android-component.md): Add PayCo to your Components integration.
+- [PayCo Android Drop-in](payment-methods/payco/android-drop-in.md): Add PayCo to your Drop-in integration.
+- [PayCo for API only](payment-methods/payco/api-only.md): Add PayCo to your API-only integration.
+- [PayCo for iOS](payment-methods/payco/ios.md): Add PayCo to your iOS app.
+- [PayCo iOS Component](payment-methods/payco/ios-component.md): Add PayCo to your Components integration.
+- [PayCo iOS Drop-in](payment-methods/payco/ios-drop-in.md): Add PayCo to your Drop-in integration.
+- [PayCo for Web](payment-methods/payco/web.md): Add PayCo to your Web integration.
+- [PayCo Web Component](payment-methods/payco/web-component.md): Add PayCo to your Components integration.
+- [PayCo Web Drop-in](payment-methods/payco/web-drop-in.md): Add PayCo to your Drop-in integration.
+- [PayMe](payment-methods/payme.md): Learn how to accept PayMe payments.
+- [PayMe for Android](payment-methods/payme/android.md): Accept PayMe payments in your Android app.
+- [PayMe Redirect Component](payment-methods/payme/android-component.md): Add PayMe to an existing Components integration.
+- [PayMe Drop-in integration](payment-methods/payme/android-drop-in.md): Add PayMe to an existing Drop-in integration.
+- [PayMe for API only](payment-methods/payme/api-only.md): Accept PayMe payments using our APIs, and build your own payment form.
+- [PayMe for iOS](payment-methods/payme/ios.md): Accept PayMe payments in your iOS app.
+- [PayMe Component](payment-methods/payme/ios-component.md): Add PayMe to an existing Components integration.
+- [PayMe Drop-in integration](payment-methods/payme/ios-drop-in.md): Add PayMe to an existing Drop-in integration.
+- [PayMe for Web](payment-methods/payme/web.md): Accept PayMe payments on your website.
+- [PayMe Component](payment-methods/payme/web-component.md): Add PayMe QR to an existing Components integration.
+- [PayMe Drop-in integration](payment-methods/payme/web-drop-in.md): Add PayMe to an existing Drop-in integration.
+- [PayNow](payment-methods/paynow.md): Accept PayNow payments with your online payments integration.
+- [PayNow for Android](payment-methods/paynow/android.md): Add PayNow to your Android app.
+- [PayNow Android Component](payment-methods/paynow/android-component.md): Add PayNow to your Components integration.
+- [PayNow Android Drop-in](payment-methods/paynow/android-drop-in.md): Add PayNow to your Drop-in integration.
+- [PayNow Flutter Drop-in](payment-methods/paynow/flutter-drop-in.md): Add PayNow to your Drop-in integration.
+- [PayNow for iOS](payment-methods/paynow/ios.md): Add PayNow to your iOS app.
+- [PayNow iOS Component](payment-methods/paynow/ios-component.md): Add PayNow to your Components integration.
+- [PayNow iOS Drop-in](payment-methods/paynow/ios-drop-in.md): Add PayNow to your Drop-in integration.
+- [PayNow React Native Component](payment-methods/paynow/react-native-component.md): Add PayNow to your Components integration.
+- [PayNow React Native Drop-in](payment-methods/paynow/react-native-drop-in.md): Add PayNow to your Drop-in integration.
+- [PayNow for Web](payment-methods/paynow/web.md): Add PayNow to your Web integration.
+- [PayNow Web Component](payment-methods/paynow/web-component.md): Add PayNow to your Components integration.
+- [PayNow Web Drop-in](payment-methods/paynow/web-drop-in.md): Add PayNow to your Drop-in integration.
+- [PayPal](payment-methods/paypal.md): Learn how to accept PayPal payments.
+- [PayPal for Android](payment-methods/paypal/android.md): Add PayPal to your Android app.
+- [PayPal Redirect Component](payment-methods/paypal/android-component.md): Add PayPal to an existing Android Components integration.
+- [PayPal Drop-in integration](payment-methods/paypal/android-drop-in.md): Add PayPal to an existing Android Drop-in integration.
+- [PayPal for API only](payment-methods/paypal/api-only.md): Add PayPal to your API-only integration.
+- [PayPal for iOS](payment-methods/paypal/ios.md): Add PayPal to your iOS app.
+- [PayPal Redirect Component](payment-methods/paypal/ios-component.md): Add PayPal to an existing iOS Components integration.
+- [PayPal Drop-in integration](payment-methods/paypal/ios-drop-in.md): Add PayPal to an existing iOS Drop-in integration.
+- [Troubleshooting PayPal errors](payment-methods/paypal/paypal-troubleshooting.md): Troubleshoot common PayPal issues in a Web Drop-in or Components integration using the /payments endpoint.
+- [Set up PayPal](payment-methods/paypal/setup-paypal-direct-merchants.md): Create a PayPal environment and add PayPal to your Customer Area.
+- [Set up PayPal for your marketplace](payment-methods/paypal/setup-paypal-marketplaces.md): Create a PayPal environment and add PayPal to your marketplace.
+- [PayPal for Web](payment-methods/paypal/web.md): Accept PayPal payments on your website.
+- [PayPal Component](payment-methods/paypal/web-component.md): Add PayPal to an existing Components integration.
+- [PayPal Express Checkout](payment-methods/paypal/web-component/express-checkout.md): Render a PayPal Express Checkout button for one-click checkout.
+- [PayPal Drop-in integration](payment-methods/paypal/web-drop-in.md): Add PayPal to an existing Drop-in integration.
+- [PayPay](payment-methods/paypay.md): Accept PayPay payments with your online payments integration.
+- [PayPay for Android](payment-methods/paypay/android.md): Add PayPay to your Android app.
+- [PayPay Android Component](payment-methods/paypay/android-component.md): Add PayPay to your Components integration.
+- [PayPay Android Drop-in](payment-methods/paypay/android-drop-in.md): Add PayPay to your Drop-in integration.
+- [PayPay for API only](payment-methods/paypay/api-only.md): Add PayPay to your API-only integration.
+- [PayPay Flutter Component](payment-methods/paypay/flutter-component.md): Add PayPay to your Components integration.
+- [PayPay Flutter Drop-in](payment-methods/paypay/flutter-drop-in.md): Add PayPay to your Drop-in integration.
+- [PayPay for iOS](payment-methods/paypay/ios.md): Add PayPay to your iOS app.
+- [PayPay iOS Component](payment-methods/paypay/ios-component.md): Add PayPay to your Components integration.
+- [PayPay iOS Drop-in](payment-methods/paypay/ios-drop-in.md): Add PayPay to your Drop-in integration.
+- [PayPay React Component](payment-methods/paypay/react-native-component.md): Add PayPay to your Components integration.
+- [PayPay React Native Drop-in](payment-methods/paypay/react-native-drop-in.md): Add PayPay to your Drop-in integration.
+- [PayPay for Web](payment-methods/paypay/web.md): Add PayPay to your Web integration.
+- [PayPay Web Component](payment-methods/paypay/web-component.md): Add PayPay to your Components integration.
+- [PayPay Web Drop-in](payment-methods/paypay/web-drop-in.md): Add PayPay to your Drop-in integration.
+- [PayPo](payment-methods/paypo.md): Accept PayPo payments with your online payments integration.
+- [PayPo for Android](payment-methods/paypo/android.md): Add PayPo to your Android app.
+- [PayPo Android Component](payment-methods/paypo/android-component.md): Add PayPo to your Components integration.
+- [PayPo Android Drop-in](payment-methods/paypo/android-drop-in.md): Add PayPo to your Drop-in integration.
+- [PayPo for API only](payment-methods/paypo/api-only.md): Add PayPo to your API-only integration.
+- [PayPo Flutter Component](payment-methods/paypo/flutter-component.md): Add PayPo to your Components integration.
+- [PayPo Flutter Drop-in](payment-methods/paypo/flutter-drop-in.md): Add PayPo to your Drop-in integration.
+- [PayPo for iOS](payment-methods/paypo/ios.md): Add PayPo to your iOS app.
+- [PayPo iOS Component](payment-methods/paypo/ios-component.md): Add PayPo to your Components integration.
+- [PayPo iOS Drop-in](payment-methods/paypo/ios-drop-in.md): Add PayPo to your Drop-in integration.
+- [PayPo React Native Component](payment-methods/paypo/react-native-component.md): Add PayPo to your Components integration.
+- [PayPo React Native Drop-in](payment-methods/paypo/react-native-drop-in.md): Add PayPo to your Drop-in integration.
+- [PayPo for Web](payment-methods/paypo/web.md): Add PayPo to your Web integration.
+- [PayPo Web Component](payment-methods/paypo/web-component.md): Add PayPo to your Components integration.
+- [PayPo Web Drop-in](payment-methods/paypo/web-drop-in.md): Add PayPo to your Drop-in integration.
+- [PaySafeCard](payment-methods/paysafecard.md): Accept PaySafeCard payments with your online payments integration.
+- [PaySafeCard for Android](payment-methods/paysafecard/android.md): Add PaySafeCard to your Android app.
+- [PaySafeCard Android Component](payment-methods/paysafecard/android-component.md): Add PaySafeCard to your Components integration.
+- [PaySafeCard Android Drop-in](payment-methods/paysafecard/android-drop-in.md): Add PaySafeCard to your Drop-in integration.
+- [PaySafeCard for API only](payment-methods/paysafecard/api-only.md): Add PaySafeCard to your API-only integration.
+- [Customer Data Exchange](payment-methods/paysafecard/customer-data-exchange.md): Learn how to use Customer Data Exchange with PaySafeCard.
+- [PaySafeCard Flutter Component](payment-methods/paysafecard/flutter-component.md): Add PaySafeCard to your Components integration.
+- [PaySafeCard Flutter Drop-in](payment-methods/paysafecard/flutter-drop-in.md): Add PaySafeCard to your Drop-in integration.
+- [PaySafeCard for iOS](payment-methods/paysafecard/ios.md): Add PaySafeCard to your iOS app.
+- [PaySafeCard iOS Component](payment-methods/paysafecard/ios-component.md): Add PaySafeCard to your Components integration.
+- [PaySafeCard iOS Drop-in](payment-methods/paysafecard/ios-drop-in.md): Add PaySafeCard to your Drop-in integration.
+- [PaySafeCard React Native Component](payment-methods/paysafecard/react-native-component.md): Add PaySafeCard to your Components integration.
+- [PaySafeCard React Native Drop-in](payment-methods/paysafecard/react-native-drop-in.md): Add PaySafeCard to your Drop-in integration.
+- [Recurring payments](payment-methods/paysafecard/recurring.md): Learn how to use recurring payments with PaySafeCard.
+- [PaySafeCard for Web](payment-methods/paysafecard/web.md): Add PaySafeCard to your Web integration.
+- [PaySafeCard Web Component](payment-methods/paysafecard/web-component.md): Add PaySafeCard to your Components integration.
+- [PaySafeCard Web Drop-in](payment-methods/paysafecard/web-drop-in.md): Add PaySafeCard to your Drop-in integration.
+- [PayTo](payment-methods/payto.md): Accept PayTo payments with your online payments integration.
+- [PayTo for Android](payment-methods/payto/android.md): Add PayTo to your Android app.
+- [Android Component](payment-methods/payto/android-component.md): Add PayTo to your Components integration.
+- [Android Drop-in](payment-methods/payto/android-drop-in.md): Add PayTo to your Drop-in integration.
+- [PayTo for API only](payment-methods/payto/api-only.md): Add PayTo to your API-only integration.
+- [PayTo for iOS](payment-methods/payto/ios.md): Add PayTo to your iOS app.
+- [PayTo iOS Component](payment-methods/payto/ios-component.md): Add PayTo to your Components integration.
+- [PayTo iOS Drop-in](payment-methods/payto/ios-drop-in.md): Add PayTo to your Drop-in integration.
+- [PayTo for Web](payment-methods/payto/web.md): Add PayTo to your Web integration.
+- [Web Component](payment-methods/payto/web-component.md): Add PayTo to your Components integration.
+- [Web Drop-in](payment-methods/payto/web-drop-in.md): Add PayTo to your Drop-in integration.
+- [Pix](payment-methods/pix.md): Accept Pix payments with your online payments integration.
+- [Pix for Android](payment-methods/pix/android.md): Add Pix to your Android app.
+- [Pix Android Component](payment-methods/pix/android-component.md): Add Pix to your Components integration.
+- [Pix Android Drop-in](payment-methods/pix/android-drop-in.md): Add Pix to your Drop-in integration.
+- [Pix for API only](payment-methods/pix/api-only.md): Add Pix to your API-only integration.
+- [Pix Flutter Component](payment-methods/pix/flutter-component.md): Add Pix to your Components integration.
+- [Pix Flutter Drop-in](payment-methods/pix/flutter-drop-in.md): Add Pix to your Drop-in integration.
+- [Pix for iOS](payment-methods/pix/ios.md): Add Pix to your iOS app.
+- [Pix iOS Component](payment-methods/pix/ios-component.md): Add Pix to your Components integration.
+- [Pix iOS Drop-in](payment-methods/pix/ios-drop-in.md): Add Pix to your Drop-in integration.
+- [Pix React Native Component](payment-methods/pix/react-native-component.md): Add Pix to your Components integration.
+- [Pix React Native Drop-in](payment-methods/pix/react-native-drop-in.md): Add Pix to your Drop-in integration.
+- [Recurring payments with Pix](payment-methods/pix/recurring-payments.md): Offer recurring payments to your shoppers with our Pix Automático integration.
+- [Pix for Web](payment-methods/pix/web.md): Add Pix to your Web integration.
+- [Pix Web Component](payment-methods/pix/web-component.md): Add Pix to your Components integration.
+- [Pix Web Drop-in](payment-methods/pix/web-drop-in.md): Add Pix to your Drop-in integration.
+- [PromptPay](payment-methods/promptpay.md): Learn how to accept PromptPay payments.
+- [PromptPay for Android](payment-methods/promptpay/android.md): Add PromptPay to your Android app.
+- [PromptPay Android Component](payment-methods/promptpay/android-component.md): Add PromptPay to an existing Components integration.
+- [PromptPay Drop-in integration](payment-methods/promptpay/android-drop-in.md): Add PromptPay to an existing Drop-in integration.
+- [PromptPay for iOS](payment-methods/promptpay/ios.md): Add PromptPay to your iOS app.
+- [PromptPay iOS Component](payment-methods/promptpay/ios-component.md): Add PromptPay to your existing iOS Components integration.
+- [PromptPay Drop-in integration](payment-methods/promptpay/ios-drop-in.md): Add PromptPay to your existing iOS Drop-in integration.
+- [PromptPay for Web](payment-methods/promptpay/web.md): Accept PromptPay payments on your website.
+- [PromptPay Component](payment-methods/promptpay/web-component.md): Add PromptPay to an existing Components integration.
+- [PromptPay Drop-in integration](payment-methods/promptpay/web-drop-in.md): Add PromptPay to an existing Drop-in integration.
+- [Rakuten Pay](payment-methods/rakutenpay.md): Accept Rakuten Pay payments with your online payments integration.
+- [Rakuten Pay for Android](payment-methods/rakutenpay/android.md): Add Rakuten Pay to your Android app.
+- [Rakuten Pay Android Component](payment-methods/rakutenpay/android-component.md): Add Rakuten Pay to your Components integration.
+- [Rakuten Pay Android Drop-in](payment-methods/rakutenpay/android-drop-in.md): Add Rakuten Pay to your Drop-in integration.
+- [Rakuten Pay for API only](payment-methods/rakutenpay/api-only.md): Add Rakuten Pay to your API-only integration.
+- [Rakuten Pay Flutter Component](payment-methods/rakutenpay/flutter-component.md): Add Rakuten Pay to your Components integration.
+- [Rakuten Pay Flutter Drop-in](payment-methods/rakutenpay/flutter-drop-in.md): Add Rakuten Pay to your Drop-in integration.
+- [Rakuten Pay for iOS](payment-methods/rakutenpay/ios.md): Add Rakuten Pay to your iOS app.
+- [Rakuten Pay iOS Component](payment-methods/rakutenpay/ios-component.md): Add Rakuten Pay to your Components integration.
+- [Rakuten Pay iOS Drop-in](payment-methods/rakutenpay/ios-drop-in.md): Add Rakuten Pay to your Drop-in integration.
+- [Rakuten Pay React Native Component](payment-methods/rakutenpay/react-native-component.md): Add Rakuten Pay to your Components integration.
+- [Rakuten Pay React Native Drop-in](payment-methods/rakutenpay/react-native-drop-in.md): Add Rakuten Pay to your Drop-in integration.
+- [Rakuten Pay for Web](payment-methods/rakutenpay/web.md): Add Rakuten Pay to your Web integration.
+- [Rakuten Pay Web Component](payment-methods/rakutenpay/web-component.md): Add Rakuten Pay to your Components integration.
+- [Rakuten Pay Web Drop-in](payment-methods/rakutenpay/web-drop-in.md): Add Rakuten Pay to your Drop-in integration.
+- [Ratepay](payment-methods/ratepay.md): Accept Ratepay payments in Austria, Germany, the Netherlands, and Switzerland
+- [Ratepay for API only](payment-methods/ratepay/api-only.md): Add Ratepay to an existing API-only integration.
+- [Ratepay for Web](payment-methods/ratepay/web.md): Use our UI solutions to add Ratepay to your website.
+- [Ratepay Component](payment-methods/ratepay/web-component.md): Add Ratepay to an existing Components integration.
+- [Ratepay Drop-in integration](payment-methods/ratepay/web-drop-in.md): Add Ratepay to an existing Drop-in integration.
+- [Revolut Pay](payment-methods/revolutpay.md): Learn how to accept payments with Revolut Pay.
+- [Revolut Pay for API only](payment-methods/revolutpay/api-only.md): Add Revolut Pay to your API-only integration.
+- [Riverty](payment-methods/riverty.md): Accept Riverty payments with your online payments integration.
+- [Riverty for API only](payment-methods/riverty/api-only.md): Add Riverty to your API-only integration.
+- [Riverty for Web](payment-methods/riverty/web.md): Add Riverty payments to your Web integration.
+- [Riverty Web Component](payment-methods/riverty/web-component.md): Add Riverty to your Components integration.
+- [Riverty Web Drop-in](payment-methods/riverty/web-drop-in.md): Add Riverty to your Drop-in integration.
+- [Samsung Pay](payment-methods/samsung-pay.md): Learn how to accept Samsung Pay payments.
+- [Enable Samsung Pay](payment-methods/samsung-pay/enable-samsung-pay.md): Learn about additional steps that you need to do before you can accept Samsung Pay payments.
+- [Samsung Pay for API only](payment-methods/samsung-pay/samsung-pay-api.md): Accept Samsung Pay payments with your existing API-only integration.
+- [Scalapay](payment-methods/scalapay.md): Learn how to accept payments with Scalapay.
+- [Scalapay for Android](payment-methods/scalapay/android.md): Add Scalapay to your Android app.
+- [Scalapay Android Component](payment-methods/scalapay/android-component.md): Add Scalapay to an existing Components integration.
+- [Scalapay Drop-in integration](payment-methods/scalapay/android-drop-in.md): Add Scalapay to an existing Drop-in integration.
+- [Scalapay for API only](payment-methods/scalapay/api-only.md): Add Scalapay to an existing API-only integration.
+- [Scalapay for iOS](payment-methods/scalapay/ios.md): Add Scalapay to your iOS app.
+- [Scalapay Redirect Component](payment-methods/scalapay/ios-component.md): Add Scalapay to your existing iOS Components integration.
+- [Scalapay Drop-in integration](payment-methods/scalapay/ios-drop-in.md): Add Scalapay to your existing iOS Drop-in integration.
+- [Scalapay for Web](payment-methods/scalapay/web.md): Accept Scalapay payments on your website.
+- [Scalapay Component](payment-methods/scalapay/web-component.md): Add Scalapay to an existing Components integration.
+- [Scalapay Drop-in integration](payment-methods/scalapay/web-drop-in.md): Add Scalapay to an existing Drop-in integration.
+- [SEPA Direct Debit](payment-methods/sepa-direct-debit.md): Accept SEPA Direct Debit payments with your online payments integration.
+- [SEPA Direct Debit for Android](payment-methods/sepa-direct-debit/android.md): Add SEPA Direct Debit to your Android app.
+- [SEPA Direct Debit Android Component](payment-methods/sepa-direct-debit/android-component.md): Add SEPA Direct Debit to your Components integration.
+- [SEPA Direct Debit Android Drop-in](payment-methods/sepa-direct-debit/android-drop-in.md): Add SEPA Direct Debit to your Drop-in integration.
+- [SEPA Direct Debit for API only](payment-methods/sepa-direct-debit/api-only.md): Add SEPA Direct Debit to your API-only integration.
+- [SEPA Direct Debit Flutter Drop-in](payment-methods/sepa-direct-debit/flutter-drop-in.md): Add SEPA Direct Debit to your Drop-in integration.
+- [SEPA Direct Debit for iOS](payment-methods/sepa-direct-debit/ios.md): Add SEPA Direct Debit to your iOS app.
+- [SEPA Direct Debit iOS Component](payment-methods/sepa-direct-debit/ios-component.md): Add SEPA Direct Debit to your Components integration.
+- [SEPA Direct Debit iOS Drop-in](payment-methods/sepa-direct-debit/ios-drop-in.md): Add SEPA Direct Debit to your Drop-in integration.
+- [SEPA Direct Debit React Native Component](payment-methods/sepa-direct-debit/react-native-component.md): Add SEPA Direct Debit to your Components integration.
+- [SEPA Direct Debit React Native Drop-in](payment-methods/sepa-direct-debit/react-native-drop-in.md): Add SEPA Direct Debit to your Drop-in integration.
+- [SEPA Direct Debit for Web](payment-methods/sepa-direct-debit/web.md): Add SEPA Direct Debit to your Web integration.
+- [SEPA Direct Debit Web Component](payment-methods/sepa-direct-debit/web-component.md): Add SEPA Direct Debit to your Components integration.
+- [SEPA Direct Debit Web Drop-in](payment-methods/sepa-direct-debit/web-drop-in.md): Add SEPA Direct Debit to your Drop-in integration.
+- [Swish](payment-methods/swish.md): Accept Swish payments with your online payments integration.
+- [Swish for Android](payment-methods/swish/android.md): Add Swish to your Android app.
+- [Swish Android Component](payment-methods/swish/android-component.md): Add Swish to your Components integration.
+- [Swish Android Drop-in](payment-methods/swish/android-drop-in.md): Add Swish to your Drop-in integration.
+- [Swish for API only](payment-methods/swish/api-only.md): Add Swish to your API-only integration.
+- [Swish Flutter Component](payment-methods/swish/flutter-component.md): Add Swish to your Components integration.
+- [Swish Flutter Drop-in](payment-methods/swish/flutter-drop-in.md): Add Swish to your Drop-in integration.
+- [Swish for iOS](payment-methods/swish/ios.md): Add Swish to your iOS app.
+- [Swish iOS Component](payment-methods/swish/ios-component.md): Add Swish to your Components integration.
+- [Swish iOS Drop-in](payment-methods/swish/ios-drop-in.md): Add Swish to your Drop-in integration.
+- [Swish React Component](payment-methods/swish/react-native-component.md): Add Swish to your Components integration.
+- [Swish React Native Drop-in](payment-methods/swish/react-native-drop-in.md): Add Swish to your Drop-in integration.
+- [Swish for Web](payment-methods/swish/web.md): Add Swish to your Web integration.
+- [Swish Web Component](payment-methods/swish/web-component.md): Add Swish to your Components integration.
+- [Swish Web Drop-in](payment-methods/swish/web-drop-in.md): Add Swish to your Drop-in integration.
+- [Titres-restaurant](payment-methods/titres-restaurant.md): Learn how to accept Titres-restaurant payments.
+- [Titres-restaurant for API only](payment-methods/titres-restaurant/api-only.md): Add Titres-restaurant payments to an existing API-only integration.
+- [Titres-restaurant for iOS](payment-methods/titres-restaurant/ios.md): Add Titres-restaurant to your iOS app.
+- [Titres-restaurant iOS Drop-in integration](payment-methods/titres-restaurant/ios-drop-in.md): Add Titres-restaurant to your iOS Drop-in integration
+- [Titres-restaurant for Web](payment-methods/titres-restaurant/web.md): Accept Titres-restaurant payments on your website.
+- [Titres-restaurant Component](payment-methods/titres-restaurant/web-component.md): Add Titres-restaurant payments to an existing Components integration.
+- [Titres-restaurant Drop-in integration](payment-methods/titres-restaurant/web-drop-in.md): Add Titres-restaurant to your Drop-in integration
+- [Touch'n Go](payment-methods/touchngo.md): Learn how to accept Touch'n Go payments.
+- [Touch'n Go for Android](payment-methods/touchngo/android.md): Add Touch'n Go to your Android app.
+- [Touch'n Go Android Component](payment-methods/touchngo/android-component.md): Add Touch'n Go to an existing Components integration.
+- [Touch'n Go Drop-in integration](payment-methods/touchngo/android-drop-in.md): Add Touch'n Go to an existing Drop-in integration.
+- [Touch'n Go for API only](payment-methods/touchngo/api-only.md): Add Touch'n Go to an existing API-only integration.
+- [Touch'n Go for iOS](payment-methods/touchngo/ios.md): Add Touch'n Go to your iOS app.
+- [Touch'n Go iOS Component](payment-methods/touchngo/ios-component.md): Add Touch'n Go to your existing iOS Components integration.
+- [Touch'n Go Drop-in integration](payment-methods/touchngo/ios-drop-in.md): Add Touch'n Go to your existing iOS Drop-in integration.
+- [Touch'n Go for Web](payment-methods/touchngo/web.md): Accept Touch'n Go payments on your website.
+- [Touch'n Go Component](payment-methods/touchngo/web-component.md): Add Touch'n Go to an existing Components integration.
+- [Touch'n Go Drop-in integration](payment-methods/touchngo/web-drop-in.md): Add Touch'n Go to an existing Drop-in integration.
+- [Trustly](payment-methods/trustly.md): Learn how to accept Trustly payments.
+- [Trustly for Android](payment-methods/trustly/android.md): Add Trustly to your Android app.
+- [Trustly Redirect Component](payment-methods/trustly/android-component.md): Add Trustly to an existing Components integration.
+- [Trustly Drop-in integration](payment-methods/trustly/android-drop-in.md): Add Trustly to an existing Drop-in integration.
+- [Trustly for API only](payment-methods/trustly/api-only.md): Add Trustly to an existing API-only integration.
+- [Trustly for iOS](payment-methods/trustly/ios.md): Add Trustly to your iOS app.
+- [Trustly Redirect Component](payment-methods/trustly/ios-component.md): Add Trustly to your existing iOS Components integration.
+- [Trustly Drop-in integration](payment-methods/trustly/ios-drop-in.md): Add Trustly to anexisting iOS Drop-in integration.
+- [Trustly for Web](payment-methods/trustly/web.md): Accept Trustly payments on your website.
+- [Trustly Component](payment-methods/trustly/web-component.md): Add Trustly to an existing Components integration.
+- [Trustly Drop-in integration](payment-methods/trustly/web-drop-in.md): Learn how to accept Trustly payments.
+- [TWINT](payment-methods/twint.md): Accept TWINT payments with your online payments integration.
+- [Twint for Android](payment-methods/twint/android.md): Add Twint to your Android app.
+- [Android Component](payment-methods/twint/android-component.md): Add Twint to your Components integration.
+- [Android Drop-in](payment-methods/twint/android-drop-in.md): Add Twint to your Drop-in integration.
+- [TWINT for API only](payment-methods/twint/api-only.md): Add TWINT to your API-only integration.
+- [Twint Flutter Component](payment-methods/twint/flutter-component.md): Add Twint to your Components integration.
+- [Twint Flutter Drop-in](payment-methods/twint/flutter-drop-in.md): Add Twint to your Drop-in integration.
+- [Twint for iOS](payment-methods/twint/ios.md): Add Twint to your iOS app.
+- [Twint iOS Component](payment-methods/twint/ios-component.md): Add Twint to your Components integration.
+- [Twint iOS Drop-in](payment-methods/twint/ios-drop-in.md): Add Twint to your Drop-in integration.
+- [TWINT for Web](payment-methods/twint/web.md): Add TWINT to your Web integration.
+- [Web Component](payment-methods/twint/web-component.md): Add TWINT to your Components integration.
+- [Web Drop-in](payment-methods/twint/web-drop-in.md): Add TWINT to your Drop-in integration.
+- [UPI](payment-methods/upi.md): Accept UPI payments with your online payments integration.
+- [UPI for Android](payment-methods/upi/android.md): Add UPI to your Android app.
+- [Android Component](payment-methods/upi/android-component.md): Add UPI to your Components integration.
+- [Android Drop-in](payment-methods/upi/android-drop-in.md): Add UPI to your Drop-in integration.
+- [API only](payment-methods/upi/api-only.md)
+- [UPI Flutter Drop-in](payment-methods/upi/flutter-drop-in.md): Add UPI to your Drop-in integration.
+- [UPI for iOS](payment-methods/upi/ios.md): Add UPI to your iOS app.
+- [UPI iOS Component](payment-methods/upi/ios-component.md): Add UPI to your Components integration.
+- [UPI iOS Drop-in](payment-methods/upi/ios-drop-in.md): Add UPI to your Drop-in integration.
+- [UPI React Component](payment-methods/upi/react-native-component.md): Add UPI to your Components integration.
+- [UPI React Native Drop-in](payment-methods/upi/react-native-drop-in.md): Add UPI to your Drop-in integration.
+- [UPI Autopay](payment-methods/upi/upi-autopay.md): Offer recurring payments to your shoppers with our UPI Autopay integration.
+- [UPI Autopay for API only](payment-methods/upi/upi-autopay/api-only.md): Offer recurring payments to your shoppers with our UPI Autopay integration.
+- [UPI Autopay for Web](payment-methods/upi/upi-autopay/web.md): Offer recurring payments to your shoppers with our UPI Autopay integration.
+- [UPI for Web](payment-methods/upi/web.md): Add UPI to your Web integration.
+- [Web Component](payment-methods/upi/web-component.md): Add UPI to your Components integration.
+- [Web Drop-in](payment-methods/upi/web-drop-in.md): Add UPI to your Drop-in integration.
+- [Vipps](payment-methods/vipps.md): Accept Vipps payments with your online payments integration.
+- [Vipps for Android](payment-methods/vipps/android.md): Add Vipps to your Android app.
+- [Vipps Android Component](payment-methods/vipps/android-component.md): Add Vipps to your Components integration.
+- [Vipps Android Drop-in](payment-methods/vipps/android-drop-in.md): Add Vipps to your Drop-in integration.
+- [Vipps for API only](payment-methods/vipps/api-only.md): Add Vipps to your API-only integration.
+- [Vipps Flutter Component](payment-methods/vipps/flutter-component.md): Add Vipps to your Components integration.
+- [Vipps Flutter Drop-in](payment-methods/vipps/flutter-drop-in.md): Add Vipps to your Drop-in integration.
+- [Vipps for iOS](payment-methods/vipps/ios.md): Add Vipps to your iOS app.
+- [Vipps iOS Component](payment-methods/vipps/ios-component.md): Add Vipps to your Components integration.
+- [Vipps iOS Drop-in](payment-methods/vipps/ios-drop-in.md): Add Vipps to your Drop-in integration.
+- [Vipps React Native Component](payment-methods/vipps/react-native-component.md): Add Vipps to your Components integration.
+- [Vipps React Native Drop-in](payment-methods/vipps/react-native-drop-in.md): Add Vipps to your Drop-in integration.
+- [Vipps for Web](payment-methods/vipps/web.md): Add Vipps to your Web integration.
+- [Vipps Web Component](payment-methods/vipps/web-component.md): Add Vipps to your Components integration.
+- [Vipps Web Drop-in](payment-methods/vipps/web-drop-in.md): Add Vipps to your Drop-in integration.
+- [Wallets India](payment-methods/wallets-india.md): Accept Wallets India payments with your online payments integration.
+- [Wallets India for API only](payment-methods/wallets-india/api-only.md): Add Wallets India to an existing API-only integration.
+- [Wallets India for Web](payment-methods/wallets-india/web.md): Add Wallets India to your Web integration.
+- [Web Component](payment-methods/wallets-india/web-component.md): Add Wallets India to your Components integration.
+- [Web Drop-in](payment-methods/wallets-india/web-drop-in.md): Add Wallets India to your Drop-in integration.
+- [Walley](payment-methods/walley.md): Learn how to accept Walley payments.
+- [Walley for Android](payment-methods/walley/android.md): Add Walley to your Android app.
+- [Walley Redirect Component](payment-methods/walley/android-component.md): Add Walley to an existing Components integration.
+- [Walley Android Drop-in integration](payment-methods/walley/android-drop-in.md): Add Walley to an existing Drop-in integration.
+- [Walley for API-only](payment-methods/walley/api-only.md): Add Walley to an existing API-only integration.
+- [Walley for iOS](payment-methods/walley/ios.md): Add Walley to your iOS app.
+- [Walley iOS Component](payment-methods/walley/ios-component.md): Add Walley to your existing iOS Components integration.
+- [Walley iOS Drop-in integration](payment-methods/walley/ios-drop-in.md): Add Walley to your existing iOS Drop-in integration.
+- [Walley for Web](payment-methods/walley/web.md): Accept Walley payments on your website.
+- [Walley Component](payment-methods/walley/web-component.md): Add Walley to an existing Components integration.
+- [Walley Drop-in integration](payment-methods/walley/web-drop-in.md): Add Walley to an existing Drop-in integration.
+- [WeChat Pay](payment-methods/wechat-pay.md): Learn how to accept WeChat Pay payments.
+- [WeChat Pay QR for desktop browser and H5 for mobile browser.](payment-methods/wechat-pay/wechat-pay-desktop-qr-payments.md): Accept WeChat Pay payments on your website accessed using a desktop or mobile browser.
+- [WeChat Pay web for API only](payment-methods/wechat-pay/wechat-pay-desktop-qr-payments/api-only.md): Add WeChat Pay web to an existing API-only integration.
+- [WeChat Pay Component](payment-methods/wechat-pay/wechat-pay-desktop-qr-payments/web-component.md): Add WeChat Pay to an existing Components integration.
+- [WeChat Pay Drop-in integration](payment-methods/wechat-pay/wechat-pay-desktop-qr-payments/web-drop-in.md): Add WeChat Pay to an existing Drop-in integration.
+- [WeChat Pay in-app payments](payment-methods/wechat-pay/wechat-pay-in-app-payments.md): Accept WeChat Pay payments from your mobile app.
+- [WeChat Pay for Android](payment-methods/wechat-pay/wechat-pay-in-app-payments/android.md): Accept WeChat Pay payments on your Android app.
+- [WeChat Pay Component](payment-methods/wechat-pay/wechat-pay-in-app-payments/android-component.md): Add WeChat Pay to an existing Components integration.
+- [WeChat Pay Drop-in integration](payment-methods/wechat-pay/wechat-pay-in-app-payments/android-drop-in.md): Add WeChat Pay to an existing Drop-in integration.
+- [WeChat Pay in-app for API only](payment-methods/wechat-pay/wechat-pay-in-app-payments/api-only.md): Accept WeChat Pay payments from mobile app with your existing API-only integration.
+- [Enable WeChat Pay for in-app payments](payment-methods/wechat-pay/wechat-pay-in-app-payments/enable-wechat-pay.md): Learn about additional steps that you need to do to accept WeChat Pay in-app payments.
+- [WeChat Pay for iOS](payment-methods/wechat-pay/wechat-pay-in-app-payments/ios.md): Accept WeChat Pay payments on your iOS app.
+- [WeChat Pay iOS Component](payment-methods/wechat-pay/wechat-pay-in-app-payments/ios-component.md): Add WeChat Pay to an existing iOS Components integration.
+- [WeChat Pay Drop-in integration](payment-methods/wechat-pay/wechat-pay-in-app-payments/ios-drop-in.md): Add WeChat Pay to an existing iOS Drop-in integration.
+- [WeChat Pay Mini Program](payment-methods/wechat-pay/wechat-pay-mini-program.md): Add a Mini Program to the WeChat Pay app.
+- [Mini Program for API-only](payment-methods/wechat-pay/wechat-pay-mini-program/api-only.md): How to offer WeChat Pay through WeChat Mini Program with an API-only integration.
+- [Zip](payment-methods/zip.md): Accept Zip payments in Australia or the United States.
+- [Zip for Android](payment-methods/zip/android.md): Add Zip to your Android app.
+- [Zip Redirect Component](payment-methods/zip/android-component.md): Add Zip to an existing Components integration.
+- [Zip Drop-in integration](payment-methods/zip/android-drop-in.md): Add Zip to an existing Drop-in integration.
+- [Zip for API only](payment-methods/zip/api-only.md): Add Zip to an existing API-only integration.
+- [Zip for iOS](payment-methods/zip/ios.md): Add Zip to your iOS app.
+- [Zip Redirect Component](payment-methods/zip/ios-component.md): Add Zip to your existing iOS Components integration.
+- [Zip Drop-in integration](payment-methods/zip/ios-drop-in.md): Add Zip to an existing iOS Drop-in integration.
+- [Zip for Web](payment-methods/zip/web.md): Accept Zip payments on your website.
+- [Zip Component](payment-methods/zip/web-component.md): Add Zip to your Web Components integration.
+- [Zip Drop-in integration](payment-methods/zip/web-drop-in.md): Learn how to accept Zip payments.
+
+## Payouts
+Learn how to send global payouts in real time.
+
+- [Adyen Payouts](payouts.md): Learn how to send global payouts in real time.
+- [Payouts and Payments](payouts/payout-service.md): Combine payment processing with Adyen’s payouts service.
+- [Account structure](payouts/payout-service/account-structure-resources.md): Understand the account structure required to use payouts with payments.
+- [Balance types](payouts/payout-service/balance-types.md): Learn about the different balance types in your balance accounts.
+- [Track balance updates](payouts/payout-service/balance-updates.md): Learn about balance changes and how you can get notified about them.
+- [Configure balance webhooks](payouts/payout-service/balance-updates/configure-balance-webhook.md): Learn how you can configure and receive automatic notifications about the balance changes in your balance platform.
+- [Manage your balance webhook settings](payouts/payout-service/balance-updates/manage-balance-webhook.md): Learn how you can update or delete your balance webhook settings.
+- [Example use cases](payouts/payout-service/balance-updates/use-cases.md): See examples of how you can configure the balance webhook for specific use cases.
+- [Enterprise accounts](payouts/payout-service/enterprise-accounts.md): Learn how to use enterprise accounts to manage your cash flow.
+- [Account statements for enterprise accounts](payouts/payout-service/enterprise-accounts/account-statements.md): Automate reconciliation and provide your users with transaction reports.
+- [Get started](payouts/payout-service/get-started.md): An overview of the steps from signing up for Adyen payouts to going live.
+- [Getting paid](payouts/payout-service/getting-paid.md): Learn how to send the funds from payments processed with Adyen to your bank account.
+- [Initiate on-demand payouts](payouts/payout-service/getting-paid/on-demand-payouts.md): Initiate an on-demand payout to your verified bank account.
+- [Calculating the payout amount](payouts/payout-service/getting-paid/payout-amount.md): Learn how Adyen calculates the amount that you can pay out.
+- [Payout webhooks](payouts/payout-service/getting-paid/payout-webhooks.md): Find out which webhooks Adyen sends for payout-related events.
+- [Configure custom payout schedules](payouts/payout-service/getting-paid/scheduled-payouts.md): Set up scheduled automatic payouts to your verified bank account.
+- [Transfer routes](payouts/payout-service/getting-paid/transfer-routes.md): Learn how to get the optimal routes for your payouts.
+- [Transfer statement description](payouts/payout-service/getting-paid/transfer-statement.md): Learn about .
+- [Integration and go-live checklist](payouts/payout-service/integration-checklist.md): Checklist for building and taking your Adyen payouts integration live.
+- [Transfer funds internally](payouts/payout-service/internal-fund-transfers.md): Manage funds within your balance platform.
+- [Webhooks for internal transfers](payouts/payout-service/internal-fund-transfers/internal-transfer-webhooks.md): Find out which webhooks Adyen sends for internal funds transfers.
+- [Initiate on-demand internal funds transfers](payouts/payout-service/internal-fund-transfers/on-demand-fund-transfers.md): Send funds or initiate an internal direct debit between balance accounts.
+- [Return transferred funds](payouts/payout-service/internal-fund-transfers/return-transfers.md): Return funds to the sender of the original internal transfer, without creating a new transfer.
+- [Schedule internal funds transfers](payouts/payout-service/internal-fund-transfers/scheduled-fund-transfers.md): Create a schedule to automatically transfer funds between balance accounts.
+- [Manage access for your team](payouts/payout-service/manage-access.md): Learn how to manage your integration in your account using the Customer Area.
+- [API credentials for your balance platform](payouts/payout-service/manage-access/api-credentials-web-service.md): Generate and configure credentials for API requests related to the balance platform
+- [Roles for API credentials](payouts/payout-service/manage-access/webservice-roles.md): Learn what roles your API credential needs to perform an action
+- [Pay out to bank accounts](payouts/payout-service/pay-out-to-bank-accounts.md): Pay out your funds to a third-party bank account.
+- [Approve or cancel payouts](payouts/payout-service/pay-out-to-bank-accounts/approve-cancel-payouts.md): Allow members of your team to approve or cancel payouts before Adyen processes them.
+- [Make a payout to a third-party bank account](payouts/payout-service/pay-out-to-bank-accounts/bank-payout-request.md): Make an API request to pay out funds to a third-party bank account.
+- [Manage bank account details](payouts/payout-service/pay-out-to-bank-accounts/manage-bank-details.md): Learn how to securely process the details of third-party bank accounts.
+- [Webhooks for payouts to bank accounts](payouts/payout-service/pay-out-to-bank-accounts/payout-webhooks.md): Find out which webhooks Adyen sends for payout-related events.
+- [Transfer routes](payouts/payout-service/pay-out-to-bank-accounts/transfer-routes.md): Learn how to get the optimal routes for external fund transfers.
+- [Verify counterparty name](payouts/payout-service/pay-out-to-bank-accounts/verify-counterparty.md): Learn how to verify the counterparty name registered to a third-party bank account for outgoing transfers.
+- [Pay out to third-party cards](payouts/payout-service/pay-out-to-cards.md): Pay out your funds from your balance account to a third-party card.
+- [Make a payout to a third-party card](payouts/payout-service/pay-out-to-cards/funds-disbursement.md): Make an API request to pay out funds to a third-party card.
+- [Manage card details](payouts/payout-service/pay-out-to-cards/manage-card-details.md): Learn how to securely process the details of third-party cards.
+- [Webhooks for card payouts](payouts/payout-service/pay-out-to-cards/payout-webhooks.md): Find out which webhooks Adyen sends for payout-related events.
+- [Reconciliation of payouts to cards](payouts/payout-service/pay-out-to-cards/reconciliation.md): How to perform reconciliation of payouts to cards.
+- [Payout lifecycle](payouts/payout-service/payout-lifecycle.md): Learn about payout statuses and how you can track them.
+- [Prepare the reports](payouts/payout-service/prepare-reports.md): Configure and download reports.
+- [Get platform reports](payouts/payout-service/prepare-reports/generate-download-reports.md): Learn how to generate and download reports for your balance platform automatically or manually.
+- [Reconcile balances](payouts/payout-service/reconcile-balances.md): Learn how to reconcile fund movements between your merchant account and the balance platform using settlement and balance platform reports.
+- [Common reconciliation processes](payouts/payout-service/reconciliation-use-cases.md): Use reports to track and reconcile payout transactions for the accounts in your balance platform.
+- [Reconcile fees](payouts/payout-service/reconciliation-use-cases/reconcile-fees.md): Reconcile invoice fees with the underlying transactions.
+- [Reconcile pay ins](payouts/payout-service/reconciliation-use-cases/reconcile-pay-ins.md): Reconcile pay in and top-up transfers to your Balance Platform.
+- [Reconcile fund transfers](payouts/payout-service/reconciliation-use-cases/reconcile-transfers.md): Track payouts (bank transfers) and internal transfers in your payout account.
+- [Verify balances](payouts/payout-service/reconciliation-use-cases/verify-balances.md): Spot-check account balance positions across your balance platform.
+- [Reports and fees](payouts/payout-service/reports-and-fees.md): Learn about relevant report data and how you can use it to reconcile enterprise payouts in your account.
+- [Balance Platform Accounting Report](payouts/payout-service/reports-and-fees/balance-platform-accounting-report.md): Get an overview of all financial activities on your payout account.
+- [Balance Platform Statement report](payouts/payout-service/reports-and-fees/statement-report.md): Get the starting and ending balance, and the balance changes throughout the day.
+- [Settle funds](payouts/payout-service/settle-funds.md): Learn how and when funds are made available in the balance platform.
+- [Top up accounts](payouts/payout-service/top-up-balance-accounts.md): Pull funds into balance accounts using top-ups.
+- [Create recurring top-ups](payouts/payout-service/top-up-balance-accounts/create-recurring-top-ups.md): Learn how to configure recurring top-ups for your balance accounts.
+- [Manage recurring top-ups](payouts/payout-service/top-up-balance-accounts/manage-recurring-top-ups.md): Learn how to view, change, and delete recurring top-ups.
+- [Show Terms of Service document](payouts/payout-service/top-up-balance-accounts/sign-terms-of-service.md): Accept Adyen's Terms of Service
+- [Top-up webhooks](payouts/payout-service/top-up-balance-accounts/top-up-webhooks.md): Stay updated about changes to the recurring top-ups on your platform.
+- [Use transaction rules](payouts/payout-service/transaction-rules.md): Evaluate transactions with predefined conditions and outcomes.
+- [Create and manage rules](payouts/payout-service/transaction-rules/create-and-manage.md): Use transaction rules to automatically approve or decline an outgoing transfer from balance accounts.
+- [Track transactions](payouts/payout-service/transfer-transactions.md): Use our API to get updates about transactions resulting from payouts.
+- [Transaction webhooks](payouts/payout-service/transfer-transactions/transaction-webhooks.md): Find out which webhooks Adyen sends for transfers involving third-party bank accounts.
+- [View transfer details](payouts/payout-service/view-transfers-details.md): View information about the transfers occurring in your platform.
+- [Webhook structure and types for payouts](payouts/payout-service/webhook-types.md): Learn which webhook types are sent for each event.
+
+## Platforms
+Onboard users of your platform, process payments for them, and pay out their funds.
+
+- [Platforms](platforms.md): Onboard users of your platform, process payments for them, and pay out their funds.
+- [Account holder status](platforms/account-holder-status.md): Learn about how different status values affect your users.
+- [Account structure](platforms/account-structure-resources.md): Understand account structures to design a platform that suits your business needs.
+- [Account structure with financial products](platforms/account-structure-resources/financial-products.md): Understand how additional financial products can be connected to your platform account.
+- [Legal entity management](platforms/account-structure-resources/legal-entity-management.md): Understand legal entities, their importance in the verification process and place in your account structure.
+- [Platform account structure](platforms/account-structure-resources/platform-structure.md): Understand your account structure to design a platform that suits your business needs.
+- [Split payments automatically](platforms/automatic-split-configuration.md): Split payments automatically when processing through stores.
+- [Create split configuration profiles](platforms/automatic-split-configuration/create-split-configuration.md): Create a split configuration profile for all payments processed through your user's store.
+- [Manage split configuration profiles](platforms/automatic-split-configuration/manage-split-configurations.md): Learn how you can view, change, and delete the conditions and instructions in split configuration profiles.
+- [Manage split configuration profiles](platforms/automatic-split-configuration/manage-split-configurations/api.md): Learn how you can view, change, and delete the conditions and instructions in split configuration profiles.
+- [Manage split configuration profiles in your Customer Area](platforms/automatic-split-configuration/manage-split-configurations/customer-area.md): Learn how you can view, change, and delete the conditions and instructions in split configuration profiles in your Customer Area.
+- [Balance types](platforms/balance-types.md): Learn about the different balance types in your balance accounts.
+- [Track balance updates](platforms/balance-updates.md): Learn about balance changes and how you can get notified about them.
+- [Configure balance webhooks](platforms/balance-updates/configure-balance-webhook.md): Learn how you can configure and receive automatic notifications about the balance changes in your balance platform.
+- [Manage your balance webhook settings](platforms/balance-updates/manage-balance-webhook.md): Learn how you can update or delete your balance webhook settings.
+- [Example use cases](platforms/balance-updates/use-cases.md): See examples of how you can configure the balance webhook for specific use cases.
+- [Build user dashboards with UI components](platforms/build-user-dashboards.md): Use Platform Experience components to build interactive dashboards for your users.
+- [Cash out pending funds instantly](platforms/cash-out-instantly.md): Instantly make available your user's pending balance.
+- [Make a cashout request](platforms/cash-out-instantly/cashout-request.md): Learn how to make a cashout request using Adyen's API.
+- [Webhooks for cashouts](platforms/cash-out-instantly/cashout-webhooks.md): Learn about the webhooks that Adyen sends for events related to cashouts.
+- [Compliance guidelines for financial products](platforms/compliance-financial-products.md): Learn how to remain compliant with financial regulations when offering financial products in your platform.
+- [Account statements for business accounts and Issuing](platforms/compliance-financial-products/account-statements.md): Learn about the requirements for account statements that you present to your users for business accounts and issued cards.
+- [Customer complaints and escalation](platforms/compliance-financial-products/customer-complaints.md): Learn about types of customer complaints and proper complaint handling.
+- [Customer service and support](platforms/compliance-financial-products/customer-service-support.md): Learn about the compliance guidelines you need to follow when offering support to your users.
+- [EU depositor information sheet](platforms/compliance-financial-products/eu-depositor-info-sheet.md): Information about deposit protection in the EU.
+- [Foreign exchange fees](platforms/compliance-financial-products/foreign-exchange-fees.md): Learn about foreign exchange fees.
+- [Registration as an intermediary in France](platforms/compliance-financial-products/french-intermediary.md): To be allowed to offer financial products to French users, register as an intermediary with ORIAS.
+- [Keeping records](platforms/compliance-financial-products/keeping-records.md): Learn about the guidelines for keeping records regarding financial products.
+- [Material for marketing and communication with users](platforms/compliance-financial-products/marketing-user-communication.md): Learn about the requirements and review process for your collateral material about financial product offerings.
+- [Pricing and eligibility](platforms/compliance-financial-products/pricing-and-eligibility.md): Learn how to disclose prices, fees, and requirements for financial products.
+- [Notification and reporting to Adyen](platforms/compliance-financial-products/reporting-to-adyen.md): Learn what situations to notify Adyen of and what reports to submit periodically.
+- [User application and interface](platforms/compliance-financial-products/user-interface.md): Learn about the compliance requirements for your user interface and application.
+- [Additional user interface requirements for Capital](platforms/compliance-financial-products/user-interface/capital-requirements.md): Learn about the additional compliance requirements for your user interface related to offering Capital.
+- [Vulnerable users (UK and Ireland only)](platforms/compliance-financial-products/vulnerable-users.md): Learn how to support potential users in vulnerable circumstances.
+- [Build your interface with UI component libraries](platforms/components-overview.md): Discover prebuilt UI component libraries that simplify your integration with Adyen and reduce your time to launch.
+- [Custom payouts](platforms/custom-payouts.md): Pay out your user's funds to their verified bank account.
+- [Configure settlement delay](platforms/custom-payouts/configure-settlement-delay.md): Learn how you can change the default settlement delay for your users' balance accounts.
+- [Initiate on-demand payouts](platforms/custom-payouts/on-demand-payouts.md): Initiate an on-demand payout to your user's verified bank account.
+- [Approve or cancel payouts](platforms/custom-payouts/on-demand-payouts/approve-cancel-payouts.md): Allow members of your team to approve or cancel payouts before Adyen processes them.
+- [Configure custom payout schedules](platforms/custom-payouts/scheduled-payouts.md): Set up scheduled automatic payouts to your user's verified bank account.
+- [View the executions of a custom payout schedule](platforms/custom-payouts/scheduled-payouts/view-custom-payout-executions.md): You can view all payout executions of a custom payout schedule on your balance account.
+- [Transfer routes](platforms/custom-payouts/transfer-routes.md): Learn how to get the optimal routes for your payouts.
+- [Adyen Giving donation campaigns](platforms/donations.md): Enable your users to accept donations from shoppers using Adyen Giving functionality.
+- [Create and manage donation campaigns](platforms/donations/create-manage-campaigns.md): Set up donation campaigns and manage the campaign life cycle in the Customer Area or using API calls.
+- [Financial products](platforms/financial-products.md): Expand your offering by providing financial products to your users
+- [Get started](platforms/get-started.md): An overview of the steps from signing up for Adyen for Platforms to going live.
+- [Identify and mitigate user risk](platforms/identify-account-holder-risk.md): Use Score to spot potential malicious activities from users in your platform.
+- [Process in-person payments](platforms/in-person-payments.md): Process in-person payments on behalf of your users.
+- [In-person donations using Adyen Giving](platforms/in-person-payments/donations-in-person.md): Enable your users to accept in-person donations from shoppers using Adyen Giving.
+- [Dynamic Currency Conversion (DCC)](platforms/in-person-payments/dynamic-currency-conversion.md): Use Dynamic Currency Conversion to let your users' customers pay in their own currency.
+- [Payment facilitators](platforms/in-person-payments/payment-facilitators.md): Learn what additional information you must provide with your transactions if you are a payment facilitator.
+- [Split transactions between balance accounts](platforms/in-person-payments/split-transactions.md): Learn how to split transactions in your platform.
+- [Split payments at authorization](platforms/in-person-payments/split-transactions/split-payments-at-authorization.md): Learn how to split a Terminal API payment at the time of authorization.
+- [Split payments at capture](platforms/in-person-payments/split-transactions/split-payments-at-capture.md): Learn how to split a transaction at the time of capture.
+- [Split refunds](platforms/in-person-payments/split-transactions/split-refunds.md): Split a refund between the balance accounts in your platform.
+- [Refund with original split ratio](platforms/in-person-payments/split-transactions/split-refunds/refund-original-split.md): Split a refund between the balance accounts in your platform, according to the original payment's split ratio.
+- [Refund with split instructions](platforms/in-person-payments/split-transactions/split-refunds/refund-split-instructions.md): Split a refund between the balance accounts in your platform.
+- [Surcharge](platforms/in-person-payments/surcharge.md): Pass on payment acceptance fees to customers as a surcharge to their payments.
+- [Configuration-based surcharge](platforms/in-person-payments/surcharge/configuration.md): Define rules for surcharge amounts or percentages, and when to apply them.
+- [Dynamic surcharge](platforms/in-person-payments/surcharge/dynamic.md): Provide the surcharge amount in your Terminal API request.
+- [Tipping](platforms/in-person-payments/tipping.md): Implement tipping (gratuity) in your payment flow.
+- [Transaction fees](platforms/in-person-payments/transaction-fees.md): Learn how you can handle the fees incurred by transactions.
+- [Integration and go-live checklist](platforms/integration-checklist.md): Checklist for building and taking your Adyen for Platforms integration live.
+- [Transfer funds internally](platforms/internal-fund-transfers.md): Manage funds within your platform.
+- [Approve or cancel transfers](platforms/internal-fund-transfers/approve-cancel-transfers.md): Allow members of your team to approve or cancel transfers before Adyen processes them.
+- [Webhooks for internal funds transfers](platforms/internal-fund-transfers/internal-transfer-webhooks.md): Find out which webhooks Adyen sends for internal funds transfers.
+- [Initiate on-demand internal funds transfers](platforms/internal-fund-transfers/on-demand-fund-transfers.md): Send funds or initiate an internal direct debit between balance accounts within your platform.
+- [Return transferred funds](platforms/internal-fund-transfers/return-transfers.md): Return funds to the sender of the original internal transfer, without creating a new transfer.
+- [Schedule internal funds transfers](platforms/internal-fund-transfers/scheduled-fund-transfers.md): Create a schedule to automatically transfer funds between balance accounts within your platform.
+- [KYC verification insights](platforms/kyc-insights.md): Evaluate the performance of verification and onboarding processes on your platform.
+- [Verification codes](platforms/kyc-verification-codes.md): Verification errors and remediation codes in webhooks or API responses
+- [General error codes](platforms/kyc-verification-codes/general-verification-errors.md)
+- [Remediating action codes](platforms/kyc-verification-codes/remediating-actions.md)
+- [Suberror codes](platforms/kyc-verification-codes/sub-errors.md)
+- [Manage access for your team](platforms/manage-access.md): Learn how to manage your integration in your Customer Area.
+- [API credentials for your balance platform](platforms/manage-access/api-credentials-web-service.md): Generate and configure credentials for API requests related to the balance platform
+- [Roles for API credentials](platforms/manage-access/webservice-roles.md): Learn what roles your API credential needs to perform an action
+- [Manage account holder risk](platforms/manage-account-holder-risk.md): Review and manage the risk settings of your users.
+- [Manage account holders](platforms/manage-account-holders.md): Learn how to manage account holders on your platform.
+- [Manage balance accounts](platforms/manage-balance-accounts.md): View and manage the balance accounts in your platform.
+- [Manage legal entities](platforms/manage-legal-entities.md): View and manage your users' legal entity resources.
+- [Manage liable balance accounts](platforms/manage-liable-accounts.md): Understand and manage the different liable accounts in your platform.
+- [Manage your reserve account](platforms/manage-reserve-account.md): Understand and manage the reserve account in your platform.
+- [Manage stores](platforms/manage-stores.md): Learn how to manage stores for your users.
+- [Manage transfer instruments](platforms/manage-transfer-instruments.md): Learn how to manage transfer instruments on your platform.
+- [Managed payouts](platforms/managed-payouts.md): Set up automatic and optimized payouts using preconfigured managed payout schedules on your balance platform.
+- [Use managed payouts](platforms/managed-payouts/use-managed-payouts.md): Set up automatic and optimized payouts using preconfigured managed payout schedules on your balance platform.
+- [View payout executions](platforms/managed-payouts/view-payout-executions.md): You can view all payout executions of a managed payout schedule on your balance account.
+- [Multi pay-in](platforms/multi-pay-in.md): Learn how you can consolidate payments processed by Adyen and a third-party payment provider in your balance platform.
+- [Allocate third-party payments](platforms/multi-pay-in/payments.md): Learn how you can transfer payments processed by a third-party payment provider to your balance platform.
+- [Receive funds](platforms/multi-pay-in/receive-funds.md): Receive funds from your pay-in partner in your multi pay-in account.
+- [Refund third-party payments](platforms/multi-pay-in/refunds.md): Learn how to refund payments processed by third-party providers, but settled in your user's balance accounts.
+- [Top up multi pay-in account](platforms/multi-pay-in/top-up-multi-pay-in.md): Top up the balance of your multi pay-in account with funds from your liable balance account.
+- [Onboard and verify users](platforms/onboard-users.md): Learn to move your users through the onboarding and verification process.
+- [Onboarding components](platforms/onboard-users/components.md): Use Adyen's prebuilt UI components to collect information from your users as part of your onboarding flow.
+- [Customize and test hosted onboarding](platforms/onboard-users/customize-hosted-onboarding.md): Learn how to customize, test, and troubleshoot your hosted onboarding page.
+- [Onboarding steps for platforms](platforms/onboard-users/onboarding-steps.md): See how to onboard users in your platform.
+- [Onboarding versions](platforms/onboard-users/onboarding-versions.md): Learn how you can keep your integration up-to-date with the latest onboarding version.
+- [Onboarding v4](platforms/onboard-users/onboarding-versions/onboarding-v4.md): Learn about the changes in onboarding v4.
+- [Compliance with PCI DSS requirements](platforms/onboard-users/pci-forms.md): Ask your users to sign the required PCI security questionnaires.
+- [Terms of Service](platforms/onboard-users/terms-of-service.md): Get your users to accept Adyen's Terms of Service
+- [Process online payments](platforms/online-payments.md): Learn how to process online payments on behalf of your users.
+- [Checkout components](platforms/online-payments/checkout-components.md): Use Adyen's prebuilt components to show a checkout page with various payment methods to your users.
+- [Currency conversion](platforms/online-payments/currency-conversion.md): Learn how to convert the currency of a transaction.
+- [Convert the currency of a payment](platforms/online-payments/currency-conversion/payments.md): Learn how to convert the currency of a payment.
+- [Fix the cost of goods in the processing currency](platforms/online-payments/currency-conversion/payments/fix-processing-currency.md): Learn how to convert the currency of a payment when the cost of the goods is fixed in the processing currency
+- [Fix the cost of goods in the settlement currency](platforms/online-payments/currency-conversion/payments/fix-settlement-currency.md): Learn how to convert the currency of a payment when the cost of the goods is fixed in the settlement currency
+- [Convert the currency of a refund](platforms/online-payments/currency-conversion/refunds.md): Learn how to convert the currency of a refund.
+- [Book the remainder to your platform](platforms/online-payments/currency-conversion/refunds/your-platform.md): Learn how to convert the currency of a refund and book the remainder to your platform.
+- [Book the remainder to your user](platforms/online-payments/currency-conversion/refunds/your-user.md): Learn how to convert the currency of a refund and book the remainder to your user.
+- [Online donations using Adyen Giving](platforms/online-payments/donations-online.md): Enable your users to accept online donations from shoppers using Adyen Giving.
+- [Payment facilitators](platforms/online-payments/payment-facilitators.md): Learn what additional information you must send in your requests if you are a payment facilitator.
+- [Split transactions between balance accounts](platforms/online-payments/split-transactions.md): Learn how to split transactions in your platform.
+- [Split chargebacks](platforms/online-payments/split-transactions/split-chargebacks.md): Learn how to handle the disputed amount during a chargeback.
+- [Split payments at authorization](platforms/online-payments/split-transactions/split-payments-at-authorization.md): Learn how to split a payment at the time of authorization.
+- [Split payments at capture](platforms/online-payments/split-transactions/split-payments-at-capture.md): Learn how to split a payment at the time of capture.
+- [Split refunds](platforms/online-payments/split-transactions/split-refunds.md): Learn how to split the funds in a refund.
+- [Surcharge](platforms/online-payments/surcharge.md): Enable your users to pass on payment acceptance fees to their customers as a surcharge to their payments.
+- [Transaction fees](platforms/online-payments/transaction-fees.md): Learn how to handle the fees incurred on a payment.
+- [Payment methods](platforms/payment-methods.md): Learn how you can configure additional payment methods in your balance platform integration.
+- [Manage payment methods with API](platforms/payment-methods/api.md): Request and manage payment methods using the Management API.
+- [Manage payment methods in Customer Area](platforms/payment-methods/customer-area.md): Request and manage payment methods in your Customer Area.
+- [Calculating the payout amount](platforms/payout-amount.md): Learn how Adyen calculates the amount your user receives when you have a managed or custom payout schedule set up.
+- [Payout descriptions](platforms/payout-descriptions.md): Learn how you can customize payout descriptions that appear on your users' bank statements.
+- [Payout reconciliation](platforms/payout-reconciliation.md): Learn how to reconcile payouts and choose the right report or webhook for your business needs.
+- [Payout transfer webhooks](platforms/payout-webhooks.md): Find out which webhooks Adyen sends for payout-related events.
+- [Prepare the reports](platforms/prepare-reports.md): Configure, download, and combine reports.
+- [Get platform reports](platforms/prepare-reports/generate-download-reports.md): Learn how to generate and download reports for your balance platform automatically or manually.
+- [Process payments](platforms/process-payments.md): Learn how to enable your users to accept payments, and how split them between balance account in your platform.
+- [Quickstart guide](platforms/quickstart-guide.md): Learn about Adyen and see how to setup and take your integration live.
+- [Customer Area](platforms/quickstart-guide/customer-area.md): Learn how to manage your Adyen account through your Customer Area
+- [Onboarding and verification](platforms/quickstart-guide/onboarding-and-kyc.md): Learn how to onboard your users and get them verified by Adyen.
+- [Payments](platforms/quickstart-guide/payments.md): Learn how to process payments, and allocate commissions and fees.
+- [Payouts](platforms/quickstart-guide/payouts.md): Pay out funds to the users of your platform.
+- [Reporting](platforms/quickstart-guide/reporting.md): Learn about different types of reports and how to use them to reconcile your balance platform accounts.
+- [Support](platforms/quickstart-guide/support.md): Learn how to set up your support team and help your users
+- [Terminals](platforms/quickstart-guide/terminals.md): Get started with in-person payments
+- [Common reconciliation processes](platforms/reconciliation-use-cases.md): Use reports to track and reconcile transactions for the accounts in your balance platform.
+- [First year operational tasks](platforms/reconciliation-use-cases/first-year-focus.md): An overview of the key reporting use cases for reconciliation to prioritize in your first year of operation.
+- [Platform-level reporting](platforms/reconciliation-use-cases/first-year-focus/platform-level-reporting.md): An overview of the key reporting use cases to prioritize for your business.
+- [User-level reporting](platforms/reconciliation-use-cases/first-year-focus/platform-user-level-reporting.md): An overview of the key reporting use cases to prioritize for your platform's users.
+- [Liable account summary](platforms/reconciliation-use-cases/liable-account-summary.md): View the starting and ending balances of your liable account for a chosen time frame.
+- [Reconcile fees](platforms/reconciliation-use-cases/reconcile-fees.md): Track and reconcile fees in your balance platform.
+- [Reconcile payments](platforms/reconciliation-use-cases/reconcile-payments.md): Reconcile the funds from payment processing to the accounts in your balance platform.
+- [Reconcile fund transfers](platforms/reconciliation-use-cases/reconcile-transfers.md): Track payouts (bank transfers) and internal transfers in your balance platform.
+- [Verify balances](platforms/reconciliation-use-cases/verify-balances.md): Spot-check account balance positions across your balance platform.
+- [Reports and fee types](platforms/reports-and-fees.md): Learn about relevant report data and how you can use it to reconcile your balance platform accounts.
+- [Balance Platform Accounting Report](platforms/reports-and-fees/balance-platform-accounting-report.md): Get an overview of all financial activities on your balance platform.
+- [Balance Platform Balance Report](platforms/reports-and-fees/balance-report.md): Get an overview of the balances across your balance platform.
+- [Balance Platform Fee report](platforms/reports-and-fees/fee-report.md): Get an overview of monthly fees charged to your balance platform users.
+- [Balance Platform Payout report](platforms/reports-and-fees/payout-report.md): Get an overview of daily, weekly, or monthly payouts to your balance platform users.
+- [Balance Platform Statement report](platforms/reports-and-fees/statement-report.md): Get the starting and ending balance, and the balance changes throughout the day.
+- [Settle funds](platforms/settle-funds.md): Learn how and when funds are made available for you and your users.
+- [Configure sales day closing time](platforms/settle-funds/configure-closing-time.md): Learn how you can configure the closing time for a sales day.
+- [Pass-through settlement](platforms/settle-funds/pass-through-settlement.md): Learn how the pass-through settlement works.
+- [Test verification/KYC scenarios](platforms/test-verification-errors.md): Learn how you can test your error handling flows.
+- [Top up balance accounts](platforms/top-up-balance-account.md): Set up a pull sweep to trigger a direct debit from a verified transfer instrument.
+- [Top up on demand](platforms/top-up-balance-account/on-demand-top-ups.md): Make payment requests to top up balance accounts on demand.
+- [Top up on a schedule](platforms/top-up-balance-account/scheduled-top-ups.md): Set up a pull sweep to trigger a direct debit from a verified transfer instrument.
+- [Webhooks](platforms/top-up-balance-account/top-up-webhooks.md): Find out which webhooks Adyen sends for events related to top-ups.
+- [Track transactions](platforms/transfer-transactions.md): Use our API and webhooks to get updates about transactions in your balance platform.
+- [Track transactions with API requests](platforms/transfer-transactions/track-api.md): Use the Transfers API to query transactions in your platform.
+- [Track transactions with webhooks](platforms/transfer-transactions/track-webhooks.md): Use transaction webhooks to get real-time updates about fund movements in your platform.
+- [Provide tax forms (US only)](platforms/us-tax-forms.md): Provide a 1099-K or 1099-NEC tax form to your users.
+- [Register consent for paperless delivery of tax forms (US only)](platforms/us-tax-forms-edelivery-consent.md): Check and register user-consent preferences for electronic delivery of US tax forms.
+- [Verification process](platforms/verification-overview.md): Learn how Adyen verifies the users in your platform.
+- [User capabilities](platforms/verification-overview/capabilities.md): Learn what capabilities your users can have in your platform
+- [Periodic data reviews](platforms/verification-overview/data-review-process.md): Learn how Adyen may request your user to verify that their data is up-to-date.
+- [Verification types](platforms/verification-overview/verification-types.md): Collect verification information from your users upfront or in a staggered process.
+- [Determine the verification requirements](platforms/verification-requirements.md): Learn what verification information you must collect from your users
+- [Data formats per country/region](platforms/verification-requirements/data-formats-per-country.md): Find out the accepted identification, registration, and tax ID numbers for each supported country/region.
+- [Requirements for document uploads](platforms/verification-requirements/document-requirements.md): Check the size, file format, and information required when uploading documents.
+- [Onboarding guidelines](platforms/verification-requirements/onboarding-guidelines.md): Learn about best practices for onboarding and see guidance for selected countries/regions
+- [Reference for additional capabilities](platforms/verification-requirements/reference-additional-products.md): Learn what additional information is required to offer financial products to your users, such as business accounts.
+- [Brand-specific industry codes list](platforms/verification-requirements/reference-additional-products/brand-specific-industry-codes.md): Select the industry code that most accurately represents the brand and the business activity of your user.
+- [Industry codes list](platforms/verification-requirements/reference-additional-products/industry-codes.md): Select the industry code that most accurately represents the business activity of your user.
+- [Upload a bank document in Hosted Onboarding](platforms/verification-requirements/upload-bank-document.md): Learn what to expect when you upload a bank document during onboarding, and how to fix common issues.
+- [View payout transfer details](platforms/view-payout-transfers-details.md): View information about the transfers occurring in your platform.
+- [View transfer details](platforms/view-transfers-details.md): View information about the transfers occurring in your platform.
+- [Webhook structures and types for platforms](platforms/webhook-types.md): Learn which webhook types are sent for each event.
+
+## Plugins
+Connect your existing commerce system to our payments platform.
+
+- [Plugins](plugins.md): Connect your existing commerce system to our payments platform.
+- [Adobe Commerce](plugins/adobe-commerce.md): Use Adyen's plugin for Adobe Commerce to offer online, in-app, and in-person payments.
+- [Customize the plugin](plugins/adobe-commerce/customize.md): Learn how to customize your plugin integration with Adyen
+- [Go-live checklist](plugins/adobe-commerce/go-live-checklist.md): Follow this checklist before you start accepting live payments.
+- [Headless integration](plugins/adobe-commerce/headless-integration.md): Integrate an Adobe Commerce headless storefront with the Adyen platform.
+- [Express checkout](plugins/adobe-commerce/headless-integration/express-checkout.md): Integrate express payment methods for your headless Adobe Commerce integration.
+- [Manage orders](plugins/adobe-commerce/manage-orders.md): Capture, cancel and refund orders in Adobe Commerce.
+- [Migrate to a new version](plugins/adobe-commerce/migrate-to-a-new-version.md): Follow these instructions to migrate your Adobe Commerce plugin to a new major version
+- [Set up Adyen Customer Area](plugins/adobe-commerce/set-up-adyen-customer-area.md): To use Adyen's plugin for Adobe Commerce, you need to set up your Customer Area with Adyen.
+- [Set up in-person payments](plugins/adobe-commerce/set-up-in-person-payments.md): Use our Adobe Commerce plugin to process in-person payments with our terminal API.
+- [Set up payment methods](plugins/adobe-commerce/set-up-the-payment-methods-in-adobe-commerce.md): Set up the payment methods you want you offer, and customize how they are shown to your shoppers during checkout.
+- [Set up the plugin in Adobe Commerce](plugins/adobe-commerce/set-up-the-plugin-in-adobe-commerce.md): Install Adyen's plugin for Adobe Commerce, and configure it in your Adobe Commerce admin panel.
+- [Manage multiple merchant accounts](plugins/adobe-commerce/set-up-the-plugin-in-adobe-commerce/multiple-merchant-accounts.md): Process payments from multiple merchant accounts in your Adobe Commerce installation.
+- [Set up tokenization](plugins/adobe-commerce/set-up-tokenization.md): Store your shopper's payment details for later payments.
+- [Supported payment methods](plugins/adobe-commerce/supported-payment-methods.md): Learn what payment methods are supported by our Adobe Commerce plugin.
+- [Adobe Commerce troubleshooting](plugins/adobe-commerce/troubleshooting.md): Troubleshoot your Adobe Commerce integration.
+- [Upgrade the plugin](plugins/adobe-commerce/upgrade.md)
+- [Cegid Retail Y2](plugins/cegid-retail-y2.md): Use our Cegid Retail Y2 CPOS plugin to accept in-person payments.
+- [Set up gift card payments](plugins/cegid-retail-y2/giftcards.md): Learn how to set up gift card payments with the Cegid Y2 plugin .
+- [Pay by Link](plugins/cegid-retail-y2/pay-by-link.md): Learn how to use Pay by Link with Cegid Retail Mobile POS and Cegid Retail Live Store.
+- [Set up the plugin](plugins/cegid-retail-y2/set-up-the-plugin.md): Learn how to set up, test, and go live with our Cegid Retail Y2 CPOS plugin.
+- [Tap to Pay](plugins/cegid-retail-y2/tap-to-pay.md): Learn how to use Tap to Pay with Cegid Retail Mobile POS on iPhone and Cegid Retail Live Store on Android.
+- [Cegid Retail Y2 CPOS troubleshooting](plugins/cegid-retail-y2/troubleshooting.md): Troubleshoot your Cegid Retail Y2 CPOS integration.
+- [Microsoft Dynamics 365](plugins/microsoft-dynamics.md): Set up the Adyen payment connector for Dynamics 365
+- [Mirakl](plugins/mirakl.md): Power your Mirakl Marketplace with onboarding and payouts.
+- [Onboard sellers](plugins/mirakl/onboard-sellers.md): Understand how Adyen's Mirakl connector manages onboarding and handles KYC checks.
+- [Seller payouts](plugins/mirakl/payouts.md): Learn how the connector handles seller payouts and commissions.
+- [Reconciliation](plugins/mirakl/reconciliation-and-invoices.md): Learn how to reconcile balances when using our connector.
+- [Set up payment flows](plugins/mirakl/set-up-payment-flows.md): Implement payments, refunds, and chargebacks.
+- [Set up the connector](plugins/mirakl/set-up-the-connector.md): Integrate your Mirakl Marketplace with Adyen for Platforms.
+- [Test and go live](plugins/mirakl/test-and-go-live.md): Test your Mirakl Marketplace connector integration before you go live.
+- [Troubleshooting](plugins/mirakl/troubleshooting.md): Troubleshoot your Mirakl Marketplace connector setup.
+- [NetSuite](plugins/netsuite.md): Use Adyen's NetSuite bundles to offer online, in-app, and in-person payments.
+- [Payment notifications in NetSuite](plugins/netsuite/payment-notifications-in-netsuite.md)
+- [Payment processing in NetSuite](plugins/netsuite/payment-processing-in-netsuite.md)
+- [Adyen NetSuite reconciliation bundle](plugins/netsuite/reconciliation-bundle.md): Use our bank reconciliation solution to fully automate your bank reconciliation process.
+- [NetSuite reconciliation bundle troubleshooting](plugins/netsuite/reconciliation-bundle/troubleshooting.md): Troubleshoot your NetSuite reconciliation bundle integration.
+- [Set up Adyen Customer Area](plugins/netsuite/set-up-adyen-customer-area.md): Set up ecommerce payments in your Adyen Customer Area.
+- [Set up NetSuite Customer Center](plugins/netsuite/set-up-netsuite-customer-center.md)
+- [Set up Pay by Link](plugins/netsuite/set-up-pay-by-link.md): Learn how to set up and use Pay by Link with NetSuite.
+- [Set up in-person payments](plugins/netsuite/set-up-point-of-sale.md): Configure SuiteCommerce InStore (SCIS) for processing point-of-sale (POS) payments with Adyen.
+- [Set up tokenization](plugins/netsuite/set-up-tokenization.md): Learn how to configure tokenization in NetSuite.
+- [Supported payment methods](plugins/netsuite/supported-payment-methods.md): Learn what payment methods are supported by our Netsuite bundles.
+- [NetSuite troubleshooting](plugins/netsuite/troubleshooting.md): Troubleshoot your NetSuite integration.
+- [Oracle Opera](plugins/oracle-opera.md): Use Oracle Opera to process payments for your hospitality business.
+- [Oracle Simphony](plugins/oracle-simphony.md): Use Oracle Simphony to process payments for your hospitality business.
+- [Oracle Xstore](plugins/oracle-xstore.md): Use Oracle Xstore to process payments for your retail business.
+- [Release notes](plugins/release-notes.md)
+- [Salesforce Commerce Cloud - B2C Commerce](plugins/salesforce-commerce-cloud.md): Use Adyen as your payments processor online, in-app, and in-store for your Salesforce store.
+- [Composable Storefront package](plugins/salesforce-commerce-cloud/composable-storefront.md): Use the Adyen Payments Composable Storefront package to accept payments with a headless solution in your Salesforce store.
+- [Customization guide](plugins/salesforce-commerce-cloud/composable-storefront/customization-guide.md): Customize your composable storefront integration.
+- [Go-live checklist](plugins/salesforce-commerce-cloud/composable-storefront/go-live-checklist.md): Follow this checklist before you start accepting live payments.
+- [Set up your Composable Storefront with Adyen](plugins/salesforce-commerce-cloud/composable-storefront/install-and-set-up-the-package.md): Install and set up the Adyen Composable Storefront package.
+- [Set up payment methods](plugins/salesforce-commerce-cloud/composable-storefront/set-up-payment-methods.md): Configure the payment methods that you want to offer in your Composable Storefront.
+- [Salesforce Commerce Cloud troubleshooting](plugins/salesforce-commerce-cloud/composable-storefront/troubleshooting.md): Troubleshoot your Salesforce Commerce Cloud integration.
+- [Upgrade the package](plugins/salesforce-commerce-cloud/composable-storefront/upgrade.md): Upgrade the package for your Composable Storefront integration.
+- [Storefront Reference Architecture (SFRA)](plugins/salesforce-commerce-cloud/sfra.md): Use our cartridge for SFRA to accept payments in your Salesforce store.
+- [Customization guide](plugins/salesforce-commerce-cloud/sfra/customization-guide.md): Learn how to customize your checkout.
+- [Go-live checklist](plugins/salesforce-commerce-cloud/sfra/go-live-checklist.md): Follow this checklist before you start accepting live payments.
+- [Install the cartridge and import the metadata](plugins/salesforce-commerce-cloud/sfra/install-the-cartridge-and-import-the-metadata.md)
+- [Set up payment methods](plugins/salesforce-commerce-cloud/sfra/set-up-payment-methods.md): Configure the payment methods that you want to offer in your Salesforce Commerce Cloud store.
+- [Set up the cartridge](plugins/salesforce-commerce-cloud/sfra/set-up-the-cartridge.md): Set up the cartridge in the Adyen Customer Area and in the Salesforce Business Manager.
+- [Salesforce Commerce Cloud troubleshooting](plugins/salesforce-commerce-cloud/sfra/troubleshooting.md): Troubleshoot your Salesforce Commerce Cloud integration.
+- [Upgrade the cartridge](plugins/salesforce-commerce-cloud/sfra/upgrade.md)
+- [Supported payment methods](plugins/salesforce-commerce-cloud/supported-payment-methods.md): Learn what payment methods are supported by our cartridge.
+- [Salesforce Order Management System](plugins/salesforce-order-management-system.md): Use the Adyen Salesforce Order Management System package to manage your orders.
+- [Authorization Reversal](plugins/salesforce-order-management-system/authorization-reversal.md): Learn how to enable the Authorization Reversal feature in your Adyen Salesforce Order Management System package.
+- [Install and set up the Salesforce OMS package](plugins/salesforce-order-management-system/install-and-set-up-the-package.md): Learn how to install and set up your Adyen Salesforce OMS package.
+- [Manually set up the package](plugins/salesforce-order-management-system/install-and-set-up-the-package/manual-setup.md): Manually set up and configure your Adyen Salesforce OMS package
+- [Order status lifecycle](plugins/salesforce-order-management-system/order-status-lifecycle.md): Learn about order statuses in Salesforce Commerce Cloud and Order Management System.
+- [Enable Order on Behalf Of (OOBO)](plugins/salesforce-order-management-system/set-up-oobo.md): Learn how to enable the Order on Behalf Of feature in your Adyen Salesforce Order Management System package.
+- [Upgrade to Adyen Payments for Salesforce OMS v3](plugins/salesforce-order-management-system/upgrade.md): Learn how to upgrade your Adyen Salesforce OMS package from v2 to v3.
+- [Shopify](plugins/shopify.md): Install the Adyen payments app for Shopify and test your integration.
+- [Supported payment methods](plugins/shopify/supported-payment-methods.md): Learn what payment methods are supported by our Shopify plugin.
+
+## In-person payments
+Accept payments at the point of sale with our Terminal API and payment terminals.
+
+- [In-person payments](point-of-sale.md): Accept payments at the point of sale with our Terminal API and payment terminals.
+- [Add information to a payment](point-of-sale/add-data.md): Send us extra data elements such as application info, tender options, and additional data.
+- [SaleToAcquirerData](point-of-sale/add-data/sale-to-acquirer-data.md)
+- [Use tender options](point-of-sale/add-data/tender-options.md): Use parameters to change how a transaction is processed.
+- [Card application selection](point-of-sale/aid-selection-rules.md): Payment method priority and least cost routing for co-badged and combo cards.
+- [Alternative payment methods](point-of-sale/alternative-payment-methods.md): Accept advanced wallet and gift cards payments.
+- [Meal voucher payments in Brazil](point-of-sale/alternative-payment-methods/brazil-vouchers.md): Accept meal and food voucher payments in accordance with the Brazilian Worker Food Program (PAT).
+- [Gift cards and other stored value cards](point-of-sale/alternative-payment-methods/gift-cards-terminal-api.md): Use Terminal API for transactions with stored value cards like gift cards and mall cards.
+- [Activate a gift card](point-of-sale/alternative-payment-methods/gift-cards-terminal-api/activate.md): Activate a gift card at the point of sale, so a shopper can use it.
+- [Deactivate or cash out a gift card](point-of-sale/alternative-payment-methods/gift-cards-terminal-api/deactivate.md): Disable or cash out a gift card at the point of sale.
+- [Load funds to a gift card](point-of-sale/alternative-payment-methods/gift-cards-terminal-api/load-a-balance.md): Add funds to a gift card at the point of sale.
+- [Make a gift card payment](point-of-sale/alternative-payment-methods/gift-cards-terminal-api/payment.md): Make a gift card payment at the point of sale.
+- [Check the balance of a gift card](point-of-sale/alternative-payment-methods/gift-cards-terminal-api/query-the-balance.md): Query the balance of a gift card at the point of sale.
+- [Make a refund to a gift card](point-of-sale/alternative-payment-methods/gift-cards-terminal-api/refund-gift-cards.md): Make a referenced refund if you have the original payment data, or an unreferenced refund if you do not.
+- [Undo a load transaction to a gift card](point-of-sale/alternative-payment-methods/gift-cards-terminal-api/void.md): Reverse a transaction that loaded funds to a gift card.
+- [One-time numeric code payments](point-of-sale/alternative-payment-methods/otc-digit-based-payments.md): Accept one-time numeric code payments with BLIK.
+- [QR code wallet payments](point-of-sale/alternative-payment-methods/qr-code-wallets.md): Accept wallet payments with a QR code initiated from the terminal or the POS, or scanned from the shopper's phone.
+- [Android terminals](point-of-sale/android-terminals.md): Learn about Android payment terminals and the Android apps you can install on them.
+- [Accessibility mode on Android terminals](point-of-sale/android-terminals/accessibility-mode.md): Learn how to make the terminal read out instructions to make accessible payments for visually impaired shoppers.
+- [Turn on accessibility mode from the POS app](point-of-sale/android-terminals/accessibility-mode/accessibility-from-pos.md): Make accessible payments for visually impaired shoppers from your POS app.
+- [Turn on accessibility mode from the terminal](point-of-sale/android-terminals/accessibility-mode/accessibility-from-terminal.md): Make accessible payments for visually impaired shoppers from your terminal.
+- [Android app requirements](point-of-sale/android-terminals/app-requirements.md): Learn about the requirements and testing of apps for Android payment terminals.
+- [Deploy apps to your terminals](point-of-sale/android-terminals/deploy-apps.md): Upload apps to Adyen and make them available on your Android payment terminals.
+- [Deploy using profiles](point-of-sale/android-terminals/deploy-apps/profiles.md): Create Android profiles in your Customer Area to manage the deployment of apps to your Android terminals.
+- [Schedule deployment using the Customer Area](point-of-sale/android-terminals/deploy-apps/schedule.md): Use your Customer Area to schedule installing or uninstalling apps and certificates on Android payment terminals.
+- [Schedule terminal actions to deploy apps](point-of-sale/android-terminals/deploy-apps/terminal-actions-api.md): Use the Management API to schedule actions on terminals, specifically installing and uninstalling Android apps and certificates.
+- [Upload apps and certificates](point-of-sale/android-terminals/deploy-apps/upload.md): Upload apps and certificates to Adyen for your Android payment terminals.
+- [Kiosk mode](point-of-sale/android-terminals/kiosk-mode.md): Enable kiosk mode from your Customer Area.
+- [Barcode scanning](point-of-sale/android-terminals/scan-barcode.md): Scan barcodes with a payment terminal.
+- [Activate scanning multiple barcodes using Terminal API](point-of-sale/android-terminals/scan-barcode/batch-session.md): Create a batch scanning session to scan multiple barcodes.
+- [Activate barcode scanning using the scan button on the terminal](point-of-sale/android-terminals/scan-barcode/button-scan.md): Use the barcode scanning button on the terminal to activate the scanner.
+- [Activate scanning a single barcode using Terminal API](point-of-sale/android-terminals/scan-barcode/single-session.md): Create a scanning session to scan a single barcode.
+- [Remote troubleshooting](point-of-sale/android-terminals/start-remote-session.md): Start a remote session and access your terminals remotely.
+- [Customize your Android payment terminals with themes](point-of-sale/android-terminals/themes.md): Create and manage themes that show during the payment flow on Android payment terminals.
+- [Automate the management of your terminals](point-of-sale/automating-terminal-management.md): Use APIs to order, assign, and configure payment terminals.
+- [Assign terminals](point-of-sale/automating-terminal-management/assign-terminals-api.md): Assign your terminals using our Management API.
+- [Use API calls to configure features](point-of-sale/automating-terminal-management/configure-terminals-api.md): Configure features using our Management API.
+- [Order terminals](point-of-sale/automating-terminal-management/order-terminals-api.md): Use our Management API to order payment terminals and accessories.
+- [Autonomous stores](point-of-sale/autonomous-stores.md): Use Adyen payment terminals to process payments and grant access to unattended stores.
+- [Implement the payment flow](point-of-sale/basic-tapi-integration.md): Requests and features that are minimally required in a Terminal API integration.
+- [Cancel an in-progress transaction](point-of-sale/basic-tapi-integration/cancel-a-transaction.md): Learn how to cancel a transaction while it is in-progress.
+- [Generate receipts](point-of-sale/basic-tapi-integration/generate-receipts.md): Learn about compliant transaction receipts and printing receipts on terminals with a build-in printer.
+- [Make a payment](point-of-sale/basic-tapi-integration/make-a-payment.md): Make an in-person card payment.
+- [Greece tax regulations](point-of-sale/basic-tapi-integration/make-a-payment/greece-tax.md): Stay compliant when accepting in-person payments in Greece on Adyen payment terminals.
+- [Pass application information](point-of-sale/basic-tapi-integration/pass-application-information.md): Provide platform, merchant application, and merchant device details to the Adyen Payments Platform.
+- [Refund a payment](point-of-sale/basic-tapi-integration/refund-payment.md): Learn how to issue a point of sale refund.
+- [Cancel an unreferenced refund](point-of-sale/basic-tapi-integration/refund-payment/cancel-unreferenced.md): Learn how to cancel an unreferenced refund request before it is completed.
+- [Referenced refund](point-of-sale/basic-tapi-integration/refund-payment/referenced.md): Issue a point-of-sale refund connected to the original payment.
+- [Outcome of a refund](point-of-sale/basic-tapi-integration/refund-payment/refund-webhooks.md): Receive webhooks with the outcome of referenced or unreferenced refunds.
+- [Unreferenced refund](point-of-sale/basic-tapi-integration/refund-payment/unreferenced.md): Issue a point-of-sale refund to any card presented to the payment terminal.
+- [Verify transaction status](point-of-sale/basic-tapi-integration/verify-transaction-status.md): Learn how to verify the status of a transaction when you don't receive a response.
+- [Capture](point-of-sale/capturing-payments.md): Capture in-person payments automatically, with a delay, or manually.
+- [Card acquisition](point-of-sale/card-acquisition.md): Check the card and cardholder details before or outside of a payment.
+- [Receive card and shopper identifiers](point-of-sale/card-acquisition/identifiers.md): Understand the data you may want to collect in shopper recognition use cases.
+- [Shopper insights](point-of-sale/card-acquisition/insights.md): Analyze payment data to anticipate needs and identify trends.
+- [Cardholder Verification Methods](point-of-sale/cardholder-verification-methods.md)
+- [Cashback](point-of-sale/cashback-and-cash-out.md): Obtain a small amount of cash from a card with a purchase or without a purchase (cashout).
+- [Deprecation of classic libraries](point-of-sale/classic-library-deprecation.md): Why and when you will not be able to use POS libraries anymore.
+- [Dynamic Currency Conversion](point-of-sale/currency-conversion.md): Use Dynamic Currency Conversion to let shoppers pay in their own currency.
+- [View the DCC dashboard](point-of-sale/currency-conversion/download-and-use-the-dcc-overview-file.md): View the Dynamic Currency Conversion dashboard and download it as a CSV file.
+- [Custom cards](point-of-sale/custom-cards.md): Use our payment terminals to read cards that are not compliant with PCI DSS.
+- [Design your integration](point-of-sale/design-your-integration.md): Learn about the basic choices to make for your in-person payments integration.
+- [Choose an integration architecture](point-of-sale/design-your-integration/choose-your-architecture.md): Learn about local and cloud integrations with Adyen payment terminals.
+- [Building a cloud integration](point-of-sale/design-your-integration/choose-your-architecture/cloud.md): Learn how to build an integration with cloud communications.
+- [Building a local integration](point-of-sale/design-your-integration/choose-your-architecture/local.md): Learn how to build a Terminal API integration with local communications.
+- [Protect with your own code](point-of-sale/design-your-integration/choose-your-architecture/local/protect.md): Write your own code to protect local communications between your POS app and terminal.
+- [Protect with a library](point-of-sale/design-your-integration/choose-your-architecture/local/protect-with-library.md): Use an Adyen GitHub library to protect local communications between your POS app and terminal.
+- [Set up your account for in-person payments](point-of-sale/design-your-integration/determine-account-structure.md): Determine your Adyen account structure and create stores.
+- [Automate store management](point-of-sale/design-your-integration/determine-account-structure/automate-store-management.md): Use API requests to create, retrieve, and update your stores
+- [Configure features](point-of-sale/design-your-integration/determine-account-structure/configure-features.md): Configure your account and terminals for the features you want to use.
+- [Network and connectivity](point-of-sale/design-your-integration/network-and-connectivity.md)
+- [Bluetooth PAN and tethering](point-of-sale/design-your-integration/network-and-connectivity/bluetooth-pan.md)
+- [Bluetooth base station](point-of-sale/design-your-integration/network-and-connectivity/bt-base-station.md): Troubleshoot the connection between a V400m payment terminal and a Bluetooth base station.
+- [Cellular failover](point-of-sale/design-your-integration/network-and-connectivity/cellular-failover.md): Switch to cellular when the terminal can't access the internet through the network connection.
+- [End of 2G/3G network coverage](point-of-sale/design-your-integration/network-and-connectivity/end-of-3g.md): Take steps to manage the impact of 2G and 3G network deprecation.
+- [Network configuration](point-of-sale/design-your-integration/network-and-connectivity/network-configuration.md): Recommendations for configuring your network.
+- [Networking issues](point-of-sale/design-your-integration/network-and-connectivity/networking-issues.md)
+- [Bluetooth beacons](point-of-sale/design-your-integration/network-and-connectivity/set-up-beacons.md): Use beacons to have your mobile POS app automatically connect to the nearest terminal.
+- [Wi-Fi profiles](point-of-sale/design-your-integration/network-and-connectivity/wi-fi-profiles.md): Manage the Wi-Fi configuration of your terminals from the Customer Area or with API calls.
+- [Notifications and webhooks](point-of-sale/design-your-integration/notifications.md): Get terminal-generated and platform-generated transaction updates.
+- [Display notifications](point-of-sale/design-your-integration/notifications/display-notifications.md): Receive terminal-generated display notifications in your POS app.
+- [Tender states](point-of-sale/design-your-integration/notifications/display-notifications/tender-state-reference-sheet.md): Outlines what tender states mean, and recommended actions for specific states.
+- [Event notifications](point-of-sale/design-your-integration/notifications/event-notifications.md): Receive terminal-generated event notifications in your POS app.
+- [Platform-generated webhooks](point-of-sale/design-your-integration/notifications/standard-notifications.md): Receive platform-generated webhooks on your back-end system.
+- [Terminal API](point-of-sale/design-your-integration/terminal-api.md): Learn about our Terminal API, including the endpoints and structure.
+- [Get the terminal ID](point-of-sale/design-your-integration/terminal-api/get-the-terminal-id.md): Get the unique identifier of the payment terminal to include in your Terminal API requests.
+- [Run diagnostics](point-of-sale/diagnostics.md): How to verify the state of a payment terminal.
+- [Check the cloud connection](point-of-sale/diagnostics/check-cloud-connection.md): Remotely check the live WebSocket connection of terminals.
+- [Make a diagnosis request](point-of-sale/diagnostics/request-diagnosis.md): Check the state of a payment terminal or mobile device, and any offline transactions.
+- [Donations using Giving](point-of-sale/donate.md): Let your shoppers donate to a nonprofit when they make an in-store purchase.
+- [Manual Key Entry (MKE)](point-of-sale/enter-payment-manually.md): Manually enter card details to make a payment.
+- [Handle responses](point-of-sale/error-scenarios.md): Learn how to resolve Terminal API errors and handle declined payments.
+- [Penalty box](point-of-sale/error-scenarios/penalty-box.md): Increased reliability when accepting local payment methods.
+- [Time-outs](point-of-sale/error-scenarios/pos-timeouts.md): Learn when a point of sale transaction will time out.
+- [Raw responses](point-of-sale/error-scenarios/raw-acquirer-responses.md): Learn about the raw responses for point-of-sale payment requests.
+- [Terminal API refusal reasons](point-of-sale/error-scenarios/refusal-reasons-pos.md): Learn about the refusal reasons for point-of-sale payment requests.
+- [Release notes](point-of-sale/firmware-release-notes.md): Software updates for payment terminals and for Tap to Pay and card reader solutions.
+- [Integration overview](point-of-sale/get-started.md): Use checklists to get started with in-person payments at your point of sale.
+- [Terminal API go-live checklist](point-of-sale/get-started/go-live-tapi.md): Checklist to take your Terminal API integration with payment terminals live.
+- [Terminal API integration checklist](point-of-sale/get-started/tapi-checklist.md): Checklist for building a point-of-sale integration with the Adyen Terminal API and Adyen payment terminals.
+- [Installments](point-of-sale/installments.md): Make credit card installment payments on payment terminals.
+- [Installments in Brazil](point-of-sale/installments/brazil-installments.md): Flag a payment as credit, debit, or voucher, and make credit card installment payments in Brazil.
+- [Installments in Japan](point-of-sale/installments/japan-installments.md): Make credit card installment payments in Japan.
+- [Installments in Mexico](point-of-sale/installments/mexico-installments.md): Flag the payment as debit or credit, and make credit card installment payments in Mexico.
+- [What we support in our Mobile solutions](point-of-sale/ipp-mobile.md): Overview of what is supported when you accept in-person payments on a mobile device like a phone, or using a mobile device and a card reader.
+- [Shopper loyalty](point-of-sale/loyalty.md): Use shopper recognition for loyalty purposes.
+- [Card and shopper identifiers for loyalty use cases](point-of-sale/loyalty/payment-data.md): To personalize the shopping experience, recognize shoppers based on card data and other identifiers.
+- [Wallet passes](point-of-sale/loyalty/wallet-passes.md): Learn how to check for digital loyalty passes that shoppers keep in their NFC wallet.
+- [Mail Order/Telephone Order (MOTO)](point-of-sale/mail-and-telephone-order-moto.md): Pass a tender option to trigger a MOTO transaction and optionally add an AVS check.
+- [AVS responses for point of sale](point-of-sale/mail-and-telephone-order-moto/avs-responses-pos.md): Address verification system (AVS) responses for Mail Order/Telephone Order payments.
+- [Manage your terminal fleet](point-of-sale/managing-terminals.md): Order, inspect, assign, and board payment terminals.
+- [Assign terminals](point-of-sale/managing-terminals/assign-terminals.md): Prepare your payment terminals for boarding.
+- [Manage battery power](point-of-sale/managing-terminals/battery-management.md): Battery charge information and best practices for battery-powered payment terminals.
+- [Board the terminal](point-of-sale/managing-terminals/board-terminal.md): Register your payment terminal with Adyen.
+- [Customize terminal settings](point-of-sale/managing-terminals/customize-terminals.md): Adapt the display and receipts to your location and company branding.
+- [Maintain performance](point-of-sale/managing-terminals/maintain-performance.md): Understand maintenance calls, automatic reboots, configuration changes, and software releases.
+- [Order, return, or replace terminals](point-of-sale/managing-terminals/order-terminals.md): How to order, return, or replace Adyen payment terminals.
+- [Payment terminal security inspection](point-of-sale/managing-terminals/security-inspection.md): Perform inspections to ensure the integrity of your terminals.
+- [Menus and passcodes](point-of-sale/menu-access.md): Manage passcodes and use the Settings and Transactions menus on the terminal.
+- [Android Mobile solutions](point-of-sale/mobile-android.md): Accept in-person payments on an Android mobile device like a phone, or using a mobile device and a card reader.
+- [Build your Android Mobile solution](point-of-sale/mobile-android/build.md): Follow steps to integrate our Mobile SDK for Android, or to use our Android Payments app.
+- [Card reader solution for Android](point-of-sale/mobile-android/build/card-reader.md): Integrate your POS app with the Adyen Mobile SDK for Android to make mobile payments using a card reader.
+- [Android Payments app](point-of-sale/mobile-android/build/payments-app.md): Use our Payments app to enable Tap to Pay on your Android mobile devices without integrating our POS Mobile SDK.
+- [Tap to Pay on Android](point-of-sale/mobile-android/build/tap-to-pay.md): Integrate your Android POS app with the Mobile SDK to make Tap to Pay payments.
+- [Get-started and go-live checklists for Android](point-of-sale/mobile-android/checklists.md): Get ready for building and testing your Android Mobile solution and going live.
+- [Manage your Android Mobile solution](point-of-sale/mobile-android/manage.md): Learn how to enable and maintain your solution and keep the software up-to-date.
+- [Android system requirements](point-of-sale/mobile-android/requirements.md): Requirements for the hardware and software used in Android Mobile solutions.
+- [Security of the Android Mobile solutions](point-of-sale/mobile-android/security.md): Learn about the security of the solutions, security best practices, and compliance with security standards.
+- [Error handling](point-of-sale/mobile-android/troubleshooting.md): Resolve errors on the mobile Android device.
+- [Understand the Android Mobile solutions](point-of-sale/mobile-android/understand.md): Learn about concepts and transaction flows relevant for choosing a Mobile solution.
+- [iOS Mobile solutions](point-of-sale/mobile-ios.md): Accept in-person payments on an iPhone, or using an iPhone or iPad and a card reader.
+- [Build your iOS Mobile solution](point-of-sale/mobile-ios/build.md): Follow steps to integrate your iOS POS app with our iOS Mobile SDK.
+- [Card reader solution for iOS](point-of-sale/mobile-ios/build/card-reader.md): Integrate your POS app with the Adyen POS Mobile SDK for iOS to make mobile payments using a card reader.
+- [Tap to Pay on iPhone](point-of-sale/mobile-ios/build/tap-to-pay.md): Integrate your POS app with the iOS Mobile SDK to make Tap to Pay on iPhone payments.
+- [Get-started and go-live checklists](point-of-sale/mobile-ios/checklists.md): Get ready for testing your iOS Mobile solution and going live.
+- [Manage your iOS Mobile solution](point-of-sale/mobile-ios/manage.md): Learn how to enable and maintain your solution and keep the software up-to-date.
+- [iOS system requirements](point-of-sale/mobile-ios/requirements.md): Requirements for the hardware and software used in iOS Mobile solutions.
+- [Security of the iOS Mobile solutions](point-of-sale/mobile-ios/security.md): Learn about the security of the solutions, security best practices, and compliance with security standards.
+- [Error handling](point-of-sale/mobile-ios/troubleshooting.md): Resolve errors shown on the mobile iOS device.
+- [Understand the iOS Mobile solutions](point-of-sale/mobile-ios/understand.md): Learn about the concepts that the mobile transaction flow is based on.
+- [NFC tags reading and writing](point-of-sale/nfc-tags.md): Read and write data on NFC tags using Adyen payment terminals.
+- [Offline payments](point-of-sale/offline-payment.md): Continue accepting payments when your integration is offline.
+- [Partial authorizations](point-of-sale/partial-authorizations.md): Allow shoppers to pay the remainder with a different payment method.
+- [Make Pay-at-table payments](point-of-sale/pay-at-x.md): How to use terminal initiated payment flows like Pay at table or Pay at curbside.
+- [Payment facilitators](point-of-sale/payment-facilitators.md): Learn what additional information you must provide with your transactions if you are a payment facilitator.
+- [Troubleshooting terminals](point-of-sale/pos-troubleshooting.md): Self-service fixes for problems with payment terminals.
+- [Run connection tests from the terminal](point-of-sale/pos-troubleshooting/connection-tests.md): Start connection tests on the terminal and learn how to interpret the results.
+- [Run hardware tests](point-of-sale/pos-troubleshooting/hardware-tests.md): On the terminal, check the state of its hardware components.
+- [Pre-authorization and authorization adjustment](point-of-sale/pre-authorisation.md): Pre-authorize a payment, adjust the authorized amount, and capture the payment.
+- [Quick chip](point-of-sale/quick-chip.md): Use quick chip to reduce the waiting time for shoppers at checkout.
+- [Reconciling totals](point-of-sale/reconciling-totals.md): Learn how to reconcile totals for point of sale.
+- [Log in and log out](point-of-sale/reconciling-totals/log-in-and-log-out.md): Log in your terminal and begin processing payments. Log out of your terminal when changing operator, or at the end of a shift.
+- [Reconcile a balance mismatch](point-of-sale/reconciling-totals/reconcile-a-balance-mismatch.md): Get the totals of a reconciliation period and use them to reconcile balance mismatches between the terminal and POS app.
+- [Retrieve totals from the terminal](point-of-sale/reconciling-totals/retrieve-totals-from-the-terminal.md): Return payment totals from a terminal and filter for totals by group or operator.
+- [Tokenization](point-of-sale/recurring-payments.md): Tokenize a point-of-sale payment for future card-on-file or recurring payments.
+- [Update to a new release](point-of-sale/release-updating.md): Learn about automatic updating, the beta program, and manual updating.
+- [Manually schedule terminal software updates](point-of-sale/release-updating/manual-deployment.md): Schedule terminal software updates from your Customer Area.
+- [Risk management](point-of-sale/risk-management-pos.md): Use our risk management solution to reduce the risk of fraud for MOTO and MKE transactions.
+- [Shopper engagement](point-of-sale/shopper-engagement.md)
+- [Create a flow](point-of-sale/shopper-engagement/create-session.md): Create a session that spans multiple requests.
+- [Display data on the terminal](point-of-sale/shopper-engagement/display-data.md): Make a display request to show data on the terminal display outside of the payment flow.
+- [Show an image on the terminal](point-of-sale/shopper-engagement/display-data/display-image.md): Engage your shoppers by showing an ad or other image on the display of the payment terminal.
+- [Show a QR code on the terminal](point-of-sale/shopper-engagement/display-data/display-qr-code.md): Let your shoppers scan a QR code from the display of the payment terminal.
+- [Show a virtual receipt on the terminal](point-of-sale/shopper-engagement/display-data/display-receipt.md): Show a virtual receipt on the display of the payment terminal.
+- [Show the standby screen](point-of-sale/shopper-engagement/display-data/idle-display.md): Idle the display of the payment terminal.
+- [Print data on the terminal](point-of-sale/shopper-engagement/print-data.md): Print text, QR codes, or images on the payment terminal outside of the payment flow.
+- [Collect input](point-of-sale/shopper-engagement/shopper-input.md): Learn how to use the payment terminal to collect input from your customers or staff.
+- [Ask for amount input](point-of-sale/shopper-engagement/shopper-input/amount.md): Use an input request to ask a shopper to enter an amount.
+- [Cancel collecting input](point-of-sale/shopper-engagement/shopper-input/cancel-input.md): Learn how to cancel an in-progress input request.
+- [Ask for confirmation](point-of-sale/shopper-engagement/shopper-input/confirmation.md): Use an input request to ask a shopper for confirmation.
+- [Ask for numeric input](point-of-sale/shopper-engagement/shopper-input/digit.md): Use an input request to ask a shopper for numeric input.
+- [Ask to select a single answer from a list](point-of-sale/shopper-engagement/shopper-input/menu.md): Use an input request to ask a multiple-choice question and allow a single answer.
+- [Ask to select one or more answers from a list](point-of-sale/shopper-engagement/shopper-input/multi-menu.md): Use an input request to ask a multiple-choice question and allow more than one answer.
+- [Ask for phone number input](point-of-sale/shopper-engagement/shopper-input/phone-number.md): Use an input request to ask a shopper for their phone number.
+- [Ask for a rating](point-of-sale/shopper-engagement/shopper-input/rating.md): Use an input request to ask a shopper for a rating from 0 to 10.
+- [Ask for a rating&mdash;single key press](point-of-sale/shopper-engagement/shopper-input/rating/rating-single-press.md): Use an input request with minimal user interaction to gather ratings.
+- [Ask for a signature](point-of-sale/shopper-engagement/shopper-input/signature.md): Use an input request to ask a shopper to provide their signature.
+- [Ask for text input](point-of-sale/shopper-engagement/shopper-input/text.md): Use an input request to ask a shopper for text input.
+- [Third-party interactions](point-of-sale/shopper-engagement/third-party-interactions.md): Allow a third party to interact with your customers on your payment terminals.
+- [Card recognition](point-of-sale/shopper-recognition.md): Use transaction details for specific customer journeys.
+- [Card identification before refunding](point-of-sale/shopper-recognition/before-refund.md): Before issuing an unreferenced refund, verify that the same card is used as for the payment.
+- [Card-based identification](point-of-sale/shopper-recognition/identification.md): Identify a card at start and finish to calculate the amount due.
+- [Tax-free shopping with secure card capture](point-of-sale/shopper-recognition/tax-free-shopping.md): Learn about tax-free shopping and how to support it.
+- [Sneak peek](point-of-sale/sneak-preview.md): A glimpse of expected features and improvements.
+- [Standalone solution](point-of-sale/standalone.md): Process payments through Adyen using a terminal that is not linked to a POS system.
+- [Build a standalone solution](point-of-sale/standalone/standalone-build.md): Get ready to use a standalone terminal.
+- [Standalone go-live checklist](point-of-sale/standalone/standalone-build/go-live-standalone.md): Follow this checklist to take your standalone solution live.
+- [Standalone setup](point-of-sale/standalone/standalone-build/set-up-standalone.md): Make your terminals ready for use as standalone devices.
+- [Standalone integration checklist](point-of-sale/standalone/standalone-build/standalone-checklist.md): Checklist for setting up an in-person payments solution with standalone Adyen payment terminals.
+- [Use a standalone terminal](point-of-sale/standalone/standalone-use.md): Make payments and other transactions from a standalone terminal.
+- [Surcharge](point-of-sale/surcharge.md): Pass on payment acceptance fees to customers as a surcharge to their payments.
+- [Configuration-based surcharge](point-of-sale/surcharge/configuration.md): Define rules for surcharge amounts or percentages, and when to apply them.
+- [Dynamic surcharge](point-of-sale/surcharge/dynamic.md): Provide the surcharge amount in your Terminal API request.
+- [Test your integration](point-of-sale/testing-pos-payments.md): Test your point-of-sale integration before going live.
+- [B2 test cards](point-of-sale/testing-pos-payments/b2-test-cards.md): How to test point-of-sale card transactions with B2 test cards.
+- [White Adyen point-of-sale test card](point-of-sale/testing-pos-payments/test-card-v1.md): How to test point-of-sale card transactions with the white (v1) Adyen test card.
+- [Blue-green Adyen point-of-sale test card](point-of-sale/testing-pos-payments/test-card-v2.md): How to test point-of-sale card transactions with the green-blue (v2) Adyen test card.
+- [White-green Adyen point-of-sale test card](point-of-sale/testing-pos-payments/test-card-v3.md): How to test point-of-sale card transactions with the green-white (v3) Adyen test card.
+- [Tipping](point-of-sale/tipping.md): Implement tipping (gratuity) in your payment flow.
+- [Tipping from the POS app](point-of-sale/tipping/tipping-from-cash-register.md): Implement tipping from the POS app in your payment flow.
+- [Tipping from the terminal](point-of-sale/tipping/tipping-from-terminal.md): Implement tipping where the customer adds a tip on the payment terminal.
+- [Override the amount to tip on](point-of-sale/tipping/tipping-from-terminal/change-amount-to-tip-on.md): Specify the part of the total transaction amount that shoppers can add a tip on.
+- [Override configured tipping options](point-of-sale/tipping/tipping-from-terminal/override-tipping-configuration.md): Offer shoppers tipping options on the terminal to match different tipping scenarios.
+- [Tipping on the receipt](point-of-sale/tipping/tipping-on-receipt.md): Implement tipping on the receipt with authorization adjustment or overcapture.
+- [Get started manuals](point-of-sale/user-manuals.md): Learn how to set up the terminal, connect it to your network, and use the menus.
+- [AMS1 user manual](point-of-sale/user-manuals/ams1-user-manual.md): Get started with the AMS1 payment terminal.
+- [e280 user manual](point-of-sale/user-manuals/e280-user-manual.md): Get started with the e280 payment terminal.
+- [e285p and e285 user manual](point-of-sale/user-manuals/e285-user-manual.md): Get started with the e285p or e285 payment terminal.
+- [M400 user manual](point-of-sale/user-manuals/m400-user-manual.md): Get started with the M400 payment terminal.
+- [M450 user manual](point-of-sale/user-manuals/m450-user-manual.md): Get started with the M450 payment terminal.
+- [NYC1 card reader user guide](point-of-sale/user-manuals/nyc1.md): Set up and use the NYC1 card reader for contactless, chip, and swipe payments.
+- [NYC1 card reader with NYC1 dock user guide](point-of-sale/user-manuals/nyc1-with-dock.md): Set up and use the NYC1 card reader and the NYC1 dock for contactless, chip, and swipe payments.
+- [P400 Plus user manual](point-of-sale/user-manuals/p400-plus-user-manual.md): Get started with the P400 Plus payment terminal.
+- [P630 user manual](point-of-sale/user-manuals/p630-user-manual.md): Get started with the P630 payment terminal.
+- [S1E user manual](point-of-sale/user-manuals/s1e-user-manual.md): Get started with the S1E or S1E Barcode payment terminals.
+- [S1E2L user manual](point-of-sale/user-manuals/s1e2l-user-manual.md): Get started with the S1E2L payment terminal.
+- [S1E4Pro user manual](point-of-sale/user-manuals/s1e4pro-user-manual.md): Get started with the S1E4Pro payment terminal.
+- [S1F2 user manual](point-of-sale/user-manuals/s1f2-user-manual.md): Get started with the S1F2 payment terminal.
+- [S1F4Pro user manual](point-of-sale/user-manuals/s1f4pro-user-manual.md): Get started with the S1F4Pro payment terminal.
+- [S1U2 user manual](point-of-sale/user-manuals/s1u2-user-manual.md): Get started with the S1U2 unattended payment terminal.
+- [SFO1 user manual](point-of-sale/user-manuals/sfo1-user-manual.md): Get started with the SFO1 payment terminal.
+- [Deprecation of eVo terminals](point-of-sale/user-manuals/terminal-deprecation.md): Why you may need new terminals.
+- [e315 user manual](point-of-sale/user-manuals/terminal-deprecation/e315-user-manual.md): Get started with the e315 payment terminal.
+- [Board the terminal - e315](point-of-sale/user-manuals/terminal-deprecation/e315-user-manual/board-the-terminal-e315.md)
+- [Charge the e315](point-of-sale/user-manuals/terminal-deprecation/e315-user-manual/charge-the-e315.md)
+- [Inspect device security - e315](point-of-sale/user-manuals/terminal-deprecation/e315-user-manual/inspect-device-security-e315.md)
+- [Install an iPod or iPhone into the e315](point-of-sale/user-manuals/terminal-deprecation/e315-user-manual/install-an-ipod-or-iphone-into-the-e315.md)
+- [Troubleshooting and Support - e315](point-of-sale/user-manuals/terminal-deprecation/e315-user-manual/troubleshooting-and-support-e315.md)
+- [Turn on and turn off the e315](point-of-sale/user-manuals/terminal-deprecation/e315-user-manual/turn-on-and-turn-off-the-e315.md)
+- [Understand the LED colors - e315](point-of-sale/user-manuals/terminal-deprecation/e315-user-manual/understand-the-led-colors-e315.md)
+- [Use the Admin menu - e315](point-of-sale/user-manuals/terminal-deprecation/e315-user-manual/use-the-admin-menu-e315.md)
+- [e355 user manual](point-of-sale/user-manuals/terminal-deprecation/e355-user-manual.md): Get started with the e355 payment terminal.
+- [Attach and use the e355 frame](point-of-sale/user-manuals/terminal-deprecation/e355-user-manual/attach-and-use-the-e355-frame.md)
+- [Attach a tablet to the frame](point-of-sale/user-manuals/terminal-deprecation/e355-user-manual/attach-and-use-the-e355-frame/attach-a-tablet-to-the-frame.md): Attach a tablet to the frame to allow for easy connection to the terminal.
+- [Attach the e355 to the frame](point-of-sale/user-manuals/terminal-deprecation/e355-user-manual/attach-and-use-the-e355-frame/attach-the-e355-to-the-frame.md): Attach the terminal to the frame to allow for easy connection to a tablet.
+- [Connect the e355 frame to a power source](point-of-sale/user-manuals/terminal-deprecation/e355-user-manual/attach-and-use-the-e355-frame/connect-the-e355-frame-to-a-power-source.md): Connect the e355 frame to a power source to charge it.
+- [Remove a tablet from the frame](point-of-sale/user-manuals/terminal-deprecation/e355-user-manual/attach-and-use-the-e355-frame/remove-a-tablet-from-the-frame.md): Remove a tablet from the frame when it is no longer in use.
+- [Remove the e355 from the frame](point-of-sale/user-manuals/terminal-deprecation/e355-user-manual/attach-and-use-the-e355-frame/remove-the-e355-from-the-frame.md): Remove the terminal from the frame when it is no longer in use.
+- [Board the terminal - e355](point-of-sale/user-manuals/terminal-deprecation/e355-user-manual/board-the-terminal-e355.md): Board a terminal to register and use it with the Adyen payments platform.
+- [Charge the e355](point-of-sale/user-manuals/terminal-deprecation/e355-user-manual/charge-the-e355.md): Charge your terminal before use with the provided Micro-USB cable.
+- [Connect the e355 to your wireless network](point-of-sale/user-manuals/terminal-deprecation/e355-user-manual/connect-the-e355-to-your-wireless-network.md): Connect your terminal to the internet so that it can communicate with the Adyen payments platform and your own back end systems.
+- [Inspect device security - e355](point-of-sale/user-manuals/terminal-deprecation/e355-user-manual/inspect-device-security-e355.md)
+- [Make a payment on the e355 over Bluetooth](point-of-sale/user-manuals/terminal-deprecation/e355-user-manual/make-a-payment-on-the-e355-over-bluetooth.md): Make a payment on the e355 Pin Entry Device (PED) through the Bluetooth connection.
+- [Remove configuration and reboard](point-of-sale/user-manuals/terminal-deprecation/e355-user-manual/make-a-payment-on-the-e355-over-bluetooth/remove-configuration-and-reboard.md)
+- [Step 1- Clean the Bluetooth configuration](point-of-sale/user-manuals/terminal-deprecation/e355-user-manual/make-a-payment-on-the-e355-over-bluetooth/step-1-clean-the-bluetooth-configuration.md)
+- [Step 2 - Pair the e355 with a mobile device](point-of-sale/user-manuals/terminal-deprecation/e355-user-manual/make-a-payment-on-the-e355-over-bluetooth/step-2-pair-the-e355-with-a-mobile-device.md)
+- [Step 3 - Start a transaction](point-of-sale/user-manuals/terminal-deprecation/e355-user-manual/make-a-payment-on-the-e355-over-bluetooth/step-3-start-a-transaction.md)
+- [Troubleshoot the Bluetooth connection](point-of-sale/user-manuals/terminal-deprecation/e355-user-manual/make-a-payment-on-the-e355-over-bluetooth/troubleshoot-the-bluetooth-connection.md)
+- [Troubleshooting and support - e355](point-of-sale/user-manuals/terminal-deprecation/e355-user-manual/troubleshooting-and-support-e355.md)
+- [Turn on and off the e355](point-of-sale/user-manuals/terminal-deprecation/e355-user-manual/turn-on-and-off-the-e355.md): Turn your terminal on to begin setting it up for payments.
+- [Understand the LED colors - e355](point-of-sale/user-manuals/terminal-deprecation/e355-user-manual/understand-the-led-colors-e355.md)
+- [Use the Admin menu - e355](point-of-sale/user-manuals/terminal-deprecation/e355-user-manual/use-the-admin-menu-e355.md)
+- [View device info - e355](point-of-sale/user-manuals/terminal-deprecation/e355-user-manual/view-terminal-information-e355.md): Quickly look up information about the terminal such as network information and terminal ID.
+- [MX925 user manual](point-of-sale/user-manuals/terminal-deprecation/mx925-user-manual.md): Get started with the MX925 payment terminal.
+- [Board the terminal - MX925](point-of-sale/user-manuals/terminal-deprecation/mx925-user-manual/board-the-terminal-mx925.md): Board a terminal to register and use it with the Adyen payments platform.
+- [Inspect device security - MX925](point-of-sale/user-manuals/terminal-deprecation/mx925-user-manual/inspect-device-security-mx925.md)
+- [Troubleshooting and support MX925](point-of-sale/user-manuals/terminal-deprecation/mx925-user-manual/troubleshooting-and-support-mx925.md)
+- [Use the Admin menu - MX925](point-of-sale/user-manuals/terminal-deprecation/mx925-user-manual/use-the-admin-menu-mx925.md)
+- [View device info - MX925](point-of-sale/user-manuals/terminal-deprecation/mx925-user-manual/view-terminal-information-mx925.md): Quickly look up information about the terminal such as network information and terminal ID.
+- [VX675 user manual](point-of-sale/user-manuals/terminal-deprecation/vx675-user-manual.md): Get started with the VX675 payment terminal.
+- [Board the terminal - VX675](point-of-sale/user-manuals/terminal-deprecation/vx675-user-manual/board-the-terminal-vx675.md)
+- [Connect the VX675 to your wireless network](point-of-sale/user-manuals/terminal-deprecation/vx675-user-manual/connect-the-vx675-to-your-wireless-network.md)
+- [Inspect device security - VX675](point-of-sale/user-manuals/terminal-deprecation/vx675-user-manual/inspect-device-security-vx675.md)
+- [Install or replace paper rolls - VX675](point-of-sale/user-manuals/terminal-deprecation/vx675-user-manual/install-or-replace-paper-rolls-vx675.md)
+- [Make special payments - VX675](point-of-sale/user-manuals/terminal-deprecation/vx675-user-manual/make-special-payments-vx675.md)
+- [Perform a Refund in standalone mode - VX675](point-of-sale/user-manuals/terminal-deprecation/vx675-user-manual/perform-a-refund-vx675.md): Perform a refund when your terminal is in standalone mode.
+- [Print a summary of transaction totals - VX675](point-of-sale/user-manuals/terminal-deprecation/vx675-user-manual/print-shift-and-end-of-day-reports-vx675.md): Print a summary with an overview of the total amounts processed since the last reset.
+- [Troubleshooting and support - VX675](point-of-sale/user-manuals/terminal-deprecation/vx675-user-manual/troubleshooting-and-support-vx675.md)
+- [Turn on and turn off the VX675](point-of-sale/user-manuals/terminal-deprecation/vx675-user-manual/turn-on-and-turn-off-the-vx675.md)
+- [Use the Admin menu - VX675](point-of-sale/user-manuals/terminal-deprecation/vx675-user-manual/use-the-admin-menu-vx675.md)
+- [View device info - VX675](point-of-sale/user-manuals/terminal-deprecation/vx675-user-manual/view-terminal-information-vx675.md): Quickly look up information about the terminal such as network information and terminal ID.
+- [VX680 user manual](point-of-sale/user-manuals/terminal-deprecation/vx680-user-manual.md): Get started with the VX680 payment terminal.
+- [Board the terminal - VX680](point-of-sale/user-manuals/terminal-deprecation/vx680-user-manual/board-the-terminal-vx680.md)
+- [Charge the VX680](point-of-sale/user-manuals/terminal-deprecation/vx680-user-manual/charge-the-vx680.md)
+- [Connect the VX680 to your Wi-Fi network](point-of-sale/user-manuals/terminal-deprecation/vx680-user-manual/connect-the-vx680-to-your-wi-fi-network.md)
+- [Inspect device security - VX680](point-of-sale/user-manuals/terminal-deprecation/vx680-user-manual/inspect-device-security-vx680.md)
+- [Install or replace paper rolls - VX680](point-of-sale/user-manuals/terminal-deprecation/vx680-user-manual/install-or-replace-paper-rolls-vx680.md)
+- [Make special payments - VX680](point-of-sale/user-manuals/terminal-deprecation/vx680-user-manual/make-special-payments-vx680.md)
+- [Perform a Refund in standalone mode - VX680](point-of-sale/user-manuals/terminal-deprecation/vx680-user-manual/perform-a-refund-vx680.md): Perform a refund when your terminal is in standalone mode.
+- [Print a summary of transaction totals - VX680](point-of-sale/user-manuals/terminal-deprecation/vx680-user-manual/print-shift-and-end-of-day-reports-vx680.md): Print a summary with an overview of the total amounts processed since the last reset.
+- [Troubleshooting and support VX680](point-of-sale/user-manuals/terminal-deprecation/vx680-user-manual/troubleshooting-and-support-vx680.md)
+- [Turn on and turn off the VX680](point-of-sale/user-manuals/terminal-deprecation/vx680-user-manual/turn-on-and-turn-off-the-vx680.md)
+- [Use the Admin menu - VX680](point-of-sale/user-manuals/terminal-deprecation/vx680-user-manual/use-the-admin-menu-vx680.md)
+- [View device info - VX680](point-of-sale/user-manuals/terminal-deprecation/vx680-user-manual/view-terminal-information-vx680.md): Quickly look up information about the terminal such as network information and terminal ID.
+- [VX690 user manual](point-of-sale/user-manuals/terminal-deprecation/vx690-user-manual.md): Get started with the VX690 payment terminal.
+- [Board the terminal - VX690](point-of-sale/user-manuals/terminal-deprecation/vx690-user-manual/board-the-terminal-vx690.md)
+- [Connect a VX690 to a base station with Bluetooth](point-of-sale/user-manuals/terminal-deprecation/vx690-user-manual/connect-a-vx690-to-a-base-station-with-bluetooth.md)
+- [Understand the Bluetooth base station LED colors](point-of-sale/user-manuals/terminal-deprecation/vx690-user-manual/connect-a-vx690-to-a-base-station-with-bluetooth/understand-the-bluetooth-base-station-led-colors.md)
+- [Connect the VX690 to your wireless network](point-of-sale/user-manuals/terminal-deprecation/vx690-user-manual/connect-the-vx690-to-your-wireless-network.md)
+- [Inspect device security - VX690](point-of-sale/user-manuals/terminal-deprecation/vx690-user-manual/inspect-device-security-vx690.md)
+- [Install or replace paper rolls - VX690](point-of-sale/user-manuals/terminal-deprecation/vx690-user-manual/install-or-replace-paper-rolls-vx690.md)
+- [Make special payments - VX690](point-of-sale/user-manuals/terminal-deprecation/vx690-user-manual/make-special-payments-vx690.md)
+- [Perform a Refund in standalone mode - VX690](point-of-sale/user-manuals/terminal-deprecation/vx690-user-manual/perform-a-refund-vx690.md): Perform a refund when your terminal is in standalone mode.
+- [Print a summary of transaction totals - VX690](point-of-sale/user-manuals/terminal-deprecation/vx690-user-manual/print-shift-and-end-of-day-reports-vx690.md): Print a summary with an overview of the total amounts processed since the last reset.
+- [Troubleshooting and support - VX690](point-of-sale/user-manuals/terminal-deprecation/vx690-user-manual/troubleshooting-and-support-vx690.md)
+- [Use the Admin menu - VX690](point-of-sale/user-manuals/terminal-deprecation/vx690-user-manual/use-the-admin-menu-vx690.md)
+- [View device info - VX690](point-of-sale/user-manuals/terminal-deprecation/vx690-user-manual/view-terminal-information-vx690.md): Quickly look up information about the terminal such as network information and terminal ID.
+- [VX820 Duet user manual](point-of-sale/user-manuals/terminal-deprecation/vx820-duet-user-manual.md): Get started with the VX820 Duet payment terminal.
+- [Board the terminal - VX820 Duet](point-of-sale/user-manuals/terminal-deprecation/vx820-duet-user-manual/board-the-terminal-vx820-duet.md)
+- [Inspect device security - VX820 Duet](point-of-sale/user-manuals/terminal-deprecation/vx820-duet-user-manual/inspect-device-security-vx820-duet.md)
+- [Install or replace paper rolls - VX820 Duet](point-of-sale/user-manuals/terminal-deprecation/vx820-duet-user-manual/install-or-replace-paper-rolls-vx820-duet.md)
+- [Make special payments - VX820 Duet](point-of-sale/user-manuals/terminal-deprecation/vx820-duet-user-manual/make-special-payments-vx820-duet.md)
+- [Perform a Refund in standalone mode - VX820 Duet](point-of-sale/user-manuals/terminal-deprecation/vx820-duet-user-manual/perform-a-refund-vx820-duet.md): Perform a refund when your terminal is in standalone mode.
+- [Print a summary of transaction totals - VX820 duet](point-of-sale/user-manuals/terminal-deprecation/vx820-duet-user-manual/print-shift-and-end-of-day-reports-vx820-duet.md): Print a summary with an overview of the total amounts processed since the last reset.
+- [Troubleshooting and support VX820 Duet](point-of-sale/user-manuals/terminal-deprecation/vx820-duet-user-manual/troubleshooting-and-support-vx820-duet.md)
+- [Use the Admin menu - VX820 Duet](point-of-sale/user-manuals/terminal-deprecation/vx820-duet-user-manual/use-the-admin-menu-vx820-duet.md)
+- [View device info - VX820 Duet](point-of-sale/user-manuals/terminal-deprecation/vx820-duet-user-manual/view-terminal-information-vx820-duet.md): Quickly look up information about the terminal such as network information and terminal ID.
+- [VX820 user manual](point-of-sale/user-manuals/terminal-deprecation/vx820-user-manual.md): Get started with the VX820 payment terminal.
+- [Board the terminal - VX820](point-of-sale/user-manuals/terminal-deprecation/vx820-user-manual/board-the-terminal-vx820.md)
+- [Inspect device security - VX820](point-of-sale/user-manuals/terminal-deprecation/vx820-user-manual/inspect-device-security-vx820.md)
+- [Troubleshooting and support VX820](point-of-sale/user-manuals/terminal-deprecation/vx820-user-manual/troubleshooting-and-support-vx820.md)
+- [Use the Admin menu - VX820](point-of-sale/user-manuals/terminal-deprecation/vx820-user-manual/use-the-admin-menu-vx820.md)
+- [View device info - VX820](point-of-sale/user-manuals/terminal-deprecation/vx820-user-manual/view-terminal-information-vx820.md): Quickly look up information about the terminal such as network information and terminal ID.
+- [UX300 user manual](point-of-sale/user-manuals/ux300-user-manual.md): Learn how to connect and configure the UX300 unattended payment terminal.
+- [UX410 user manual](point-of-sale/user-manuals/ux410-user-manual.md): Learn how to connect and configure the UX410 unattended payment terminal.
+- [V210 user manual](point-of-sale/user-manuals/v210-user-manual.md): Get started with the V210 payment terminal.
+- [V240m Plus user manual](point-of-sale/user-manuals/v240m-user-manual.md): Get started with the V240m Plus payment terminal.
+- [V400c Plus user manual](point-of-sale/user-manuals/v400c-user-manual.md): Get started with the V400c Plus payment terminal.
+- [V400m user manual](point-of-sale/user-manuals/v400m-user-manual.md): Get started with the V400m payment terminal.
+- [V400m with Bluetooth base station](point-of-sale/user-manuals/v400m-with-bt-base.md): Set up the V400m payment terminal with a Bluetooth base station.
+- [What we support](point-of-sale/what-we-support.md): Get an overview of what our in-person payments solution supports.
+- [Payment methods](point-of-sale/what-we-support/payment-methods.md): Accept global and popular local payment methods with your Terminal API integration.
+- [Add payment methods](point-of-sale/what-we-support/payment-methods/add-payment-methods.md): Learn how you can request new payment methods for your in-person payments integration.
+- [Manage payment methods](point-of-sale/what-we-support/payment-methods/manage-payment-methods.md): Learn how you can manage payment methods in your Customer Area.
+- [Terminals](point-of-sale/what-we-support/select-your-terminals.md): Choose payment terminals for your point-of-sale integration.
+- [Solutions](point-of-sale/what-we-support/solutions.md): In-person payments solutions that Adyen offers.
+- [Locations and languages](point-of-sale/what-we-support/supported-languages.md): Locations where we support point-of-sale payments, and user interface languages on payment terminals.
+
+## Release notes
+Learn about the latest updates from Adyen.
+
+- [Release notes](release-notes.md): Learn about the latest updates from Adyen.
+
+## Reporting
+Adyen reports show you information about your transactions.
+
+- [Reporting](reporting.md): Adyen reports show you information about your transactions.
+- [3D Secure](reporting/3d-secure.md): Find details of your 3D Secure transactions.
+- [3DS Authentication report](reporting/3d-secure/3ds-authentication-report.md): Analyze 3D Secure authentication performance.
+- [3D Secure Authentication report](reporting/3d-secure/authentication-report.md): Find 3D Secure authentication data.
+- [Conversion report](reporting/3d-secure/conversion-report.md): Find 3D Secure conversion data.
+- [Account Updater results](reporting/account-updater-results.md): Use this report to find the details of Account Updater requests.
+- [Get reports automatically](reporting/automatically-get-reports.md): Learn how to generate and download Adyen reports automatically.
+- [Balance transfers](reporting/balance-transfers.md): Get the details of the balance transfers in your settlement batches.
+- [Company Payout report](reporting/balance-transfers/company-payout-report.md): Use this report for an overview of payouts.
+- [Closing your fiscal period](reporting/closing-your-fiscal-period.md): Use the balances in Adyen reports to close your fiscal period
+- [Accounts receivable balance positions](reporting/closing-your-fiscal-period/account-receivable-position-dashboard.md): Learn how to view the open balances and positions for an account, and download all transactions that comprise those balances.
+- [Monthly and Daily finance reports](reporting/closing-your-fiscal-period/monthly-and-daily-finance-report.md): Use these reports to review payment activity for a given period.
+- [Dynamic Currency Conversion (DCC) transactions and fees](reporting/dcc-transactions-and-fees.md): See if transactions used DCC and the associated markup fees.
+- [Disputed transactions](reporting/disputed-transactions.md): Find details of disputed transactions.
+- [Donation campaigns](reporting/donation-campaigns.md): Get insights on your donation campaigns using our dashboard and report.
+- [Dynamic sales day closing time](reporting/dynamic-sales-day.md): Change the sales day closing time for a specific night.
+- [Invoice reconciliation guide](reporting/invoice-reconciliation.md): Learn how to reconcile your invoices with Adyen
+- [Payment accounting report](reporting/invoice-reconciliation/payment-accounting-report.md): Use this report to match up fees to payment statuses and perform invoice reconciliation.
+- [Payment processing invoice](reporting/invoice-reconciliation/payment-processing-invoice.md): The invoice shows an itemized list of costs for Adyen's payment services.
+- [Generate and download reports manually](reporting/manually-get-reports.md): Learn how to generate and download Adyen reports manually.
+- [Canada Code of Conduct - Merchant statements](reporting/merchant-statements-ccc.md): Create a merchant report that shows the aggregate fees and effective merchant discount rate of each payment method.
+- [Modifications not processed](reporting/modifications-not-processed.md): Find the modifications that were not processed.
+- [Platform reports](reporting/platform-reports.md): Learn where to find reports for your platform or marketplace.
+- [Received payment details report](reporting/received-payment-details-report.md): Use this report to get details about authorised and refused payments, including the shopper interaction, risk score, and acquirer response.
+- [Reports and the payments lifecycle](reporting/reports-and-the-payments-lifecycle.md): Learn how Adyen reports show transactions at different stages of the payments lifecycle.
+- [Sales to payouts dashboard](reporting/sales-and-payouts-dashboard.md): Learn how to use your Sales to payouts dashboard.
+- [Settlement reconciliation](reporting/settlement-reconciliation.md)
+- [Batch-level reconciliation](reporting/settlement-reconciliation/batch-level.md): Learn to reconcile your payout batches for a specific date range.
+- [Aggregate settlement details report](reporting/settlement-reconciliation/batch-level/aggregate-settlement-details-report.md): Use this report to reconcile your settlements on a batch level.
+- [Transaction-level reconciliation](reporting/settlement-reconciliation/transaction-level.md): Learn to reconcile the transactions in a batch.
+- [Advancements detail report](reporting/settlement-reconciliation/transaction-level/advancements-detail-report.md): Use this report to get transaction level information of the funding for an advancement.
+- [External settlement detail report](reporting/settlement-reconciliation/transaction-level/external-settlement-detail-report.md): Use this report to review payments settled by an external acquirer.
+- [Installments and advancements in Brazil](reporting/settlement-reconciliation/transaction-level/reconcile-installment-payments.md): Understand credit card installments and advancements in Brazil.
+- [Settlement details report](reporting/settlement-reconciliation/transaction-level/settlement-details-report.md): Use report to reconcile your settlements on a transaction level.
+- [Time zone setting](reporting/time-zone-setting.md): Learn how the time zone setting affects how Adyen reports are generated.
+- [Your payment terminals](reporting/your-payment-terminals.md): Learn how to use the POS terminal fleet Scheduled report.
+
+## Risk management
+Use the Protect risk engine to minimize fraud and maximize authorization rates.
+
+- [Risk management](risk-management.md): Use the Protect risk engine to minimize fraud and maximize authorization rates.
+- [Automate submitting referrals](risk-management/automate-submitting-referrals.md)
+- [Referrals API reference](risk-management/automate-submitting-referrals/referrals-api-reference.md)
+- [Address Verification System (AVS)](risk-management/avs-checks.md): Set up and use Address Verification System (AVS) checks to reduce fraud risk.
+- [Case management](risk-management/case-management.md): Manually review a transaction before it is captured, as a second layer of enforcement on top of risk rules.
+- [Chargeback guidelines](risk-management/chargeback-guidelines.md): Learn what you need to do to manage chargebacks for each issuer.
+- [Accel & STAR chargebacks](risk-management/chargeback-guidelines/accel-star-chargebacks.md): Learn about the Accel & STAR chargeback process and the guidelines to defend a chargeback.
+- [ACH Direct Debit chargebacks](risk-management/chargeback-guidelines/ach-chargebacks.md): Learn about ACH returns and when you can retry an ACH Direct Debit payment.
+- [Afterpay and Clearpay chargebacks](risk-management/chargeback-guidelines/afterpay-chargebacks.md): Learn about the chargeback process with Afterpay, Cash App Afterpay, and Clearpay, and the guidelines to defend a chargeback.
+- [American Express chargebacks](risk-management/chargeback-guidelines/american-express-chargebacks.md): Learn about the American Express chargeback process and the guidelines to dispute a chargeback.
+- [India domestic chargebacks with BillDesk](risk-management/chargeback-guidelines/billdesk-chargebacks.md)
+- [Cartes Bancaires chargebacks](risk-management/chargeback-guidelines/cartes-bancaires-chargebacks.md)
+- [Cash App Pay chargebacks](risk-management/chargeback-guidelines/cash-app-pay-chargebacks.md): Learn about the Cash App Pay chargeback process and the guidelines to dispute a chargeback.
+- [Diners/Discover chargebacks](risk-management/chargeback-guidelines/diners-discover-chargebacks.md): Learn about the Diners/Discover chargeback process and the guidelines to dispute a chargeback.
+- [eftpos chargebacks](risk-management/chargeback-guidelines/eftpos-chargebacks.md)
+- [Elo chargebacks](risk-management/chargeback-guidelines/elo-chargebacks.md): Learn about the chargeback process for Elo cards and the guidelines to dispute a chargeback.
+- [JCB chargebacks](risk-management/chargeback-guidelines/jcb-chargebacks.md): Learn about the JCB chargeback process and the guidelines to dispute a chargeback.
+- [Klarna chargebacks](risk-management/chargeback-guidelines/klarna-chargebacks.md): Learn about the Klarna dispute process and guidelines.
+- [Mastercard chargebacks](risk-management/chargeback-guidelines/mastercard-chargebacks.md): Learn about the Mastercard chargeback process and the guidelines to dispute a chargeback.
+- [Mexico domestic chargebacks](risk-management/chargeback-guidelines/mexicodomestic-chargebacks.md): Learn about the Mexico domestic chargeback process and the guidelines to defend a chargeback.
+- [NYCE chargebacks](risk-management/chargeback-guidelines/nyce-chargebacks.md): Learn about the NYCE chargeback process and the guidelines to defend a chargeback.
+- [PayPal chargeback process for marketplaces](risk-management/chargeback-guidelines/paypal-chargebacks.md): Learn about the PayPal chargeback process for marketplaces, and the guidelines to defend a chargeback.
+- [PULSE chargebacks](risk-management/chargeback-guidelines/pulse-chargebacks.md): Learn about the PULSE chargeback process and the guidelines to defend a chargeback.
+- [Riverty chargebacks](risk-management/chargeback-guidelines/riverty-chargebacks.md): Learn about the Riverty chargeback process and guidelines.
+- [SEPA chargebacks](risk-management/chargeback-guidelines/sepa-chargebacks.md)
+- [TWINT chargebacks](risk-management/chargeback-guidelines/twint-chargebacks.md): Learn about the TWINT chargeback process and the guidelines to dispute a chargeback.
+- [UnionPay chargebacks](risk-management/chargeback-guidelines/unionpay-chargebacks.md): Learn about the UnionPay chargeback process and the guidelines to dispute a chargeback.
+- [Visa chargebacks](risk-management/chargeback-guidelines/visa-chargebacks.md): Learn about the Visa chargeback process and the guidelines to dispute a chargeback.
+- [Chargeback Uploader](risk-management/chargeback-uploader.md): Use chargeback information from a third party acquirer for risk management.
+- [Configure risk settings](risk-management/configure-risk-settings.md): Use your Customer Area to turn on and configure risk management features.
+- [Configure your risk profile](risk-management/configure-your-risk-profile.md): Learn how to set up your risk profile, get insights into risk performance, and how machine learning helps detect and prevent fraud.
+- [Custom rules](risk-management/configure-your-risk-profile/custom-rules.md): Build your own custom risk rules around the unique fraud risks faced by your business.
+- [Machine learning rules](risk-management/configure-your-risk-profile/machine-learning-rules.md): Benefit from machine learning rules to evaluate the risk of transactions.
+- [Post-authorization rules](risk-management/configure-your-risk-profile/post-auth-rules.md): Use post-authorization signals in risk rules to block or allow a transaction.
+- [Data quality and risk field reference](risk-management/configure-your-risk-profile/risk-field-reference.md): Learn which fields to include in your payment request to improve the risk evaluation, and trigger risk rules.
+- [Risk lists](risk-management/configure-your-risk-profile/risk-lists.md): Use lists of known shopper details to block or allow a transaction.
+- [Control traffic](risk-management/control-traffic.md): Learn about how and why we add transactions to control traffic.
+- [Create and assign risk profiles](risk-management/create-a-risk-profile.md): Create risk profiles to manage risk.
+- [Monitor risk performance](risk-management/dispute-and-fraud-monitoring.md): Learn how you can get insights into risk performance.
+- [Manage disputes with the Disputes API](risk-management/disputes-api.md): Automate your process of handling disputes using our Defend Disputes API.
+- [Dispute webhooks](risk-management/disputes-api/dispute-notifications.md): Learn about dispute events that trigger a webhook message.
+- [Disputes API reference](risk-management/disputes-api/disputes-api-reference.md): Learn about possible errors, and the different defense reasons and document type codes that can be returned using the Disputes API.
+- [Test a chargeback scenario](risk-management/disputes-api/test-applicable-dispute-reasons.md): Simulate chargebacks by submitting dispute reason codes in your payment request.
+- [Dynamic 3D Secure](risk-management/dynamic-3d-secure.md): Set up rules to determine which card payments are routed through 3D Secure authentication, and if they should be challenged.
+- [Data collection to detect fraud](risk-management/fraud-data-collection.md): Learn more about the types of data you can collect using Web integrations, and how Protect uses that data to detect and mitigate fraud.
+- [Fraud results in API responses and webhooks](risk-management/handle-risk-rule-notifications.md): Learn how to include risk information and results in the API response and webhooks to inform you when payment requests trigger risk rules.
+- [Manage disputes](risk-management/manage-disputes.md): After you receive a chargeback you can either accept it, or defend it.
+- [Run A/B test experiments](risk-management/run-ab-test-experiments.md): Compare the performance of two risk profiles.
+- [Shopper DNA](risk-management/shopper-dna.md): Use shopper DNA to analyse connections between transactions and shopper details.
+- [Skip risk rules](risk-management/skip-risk-rules.md)
+- [Understanding and defending disputes](risk-management/understanding-disputes.md): Learn how disputes work and how to defend them.
+- [Dispute flow](risk-management/understanding-disputes/dispute-process-and-flow.md): Learn about the dispute flow, the various stages of a dispute, and how to to follow a dispute through the flow.
+- [Dispute reason codes and defense requirements](risk-management/understanding-disputes/dispute-reason-codes.md): Learn about dispute reason codes and which documents to provide to defend different types of disputes.
+- [Dispute timeframes](risk-management/understanding-disputes/dispute-timeframes.md): Review the different timeframes for handling the dispute process.
+
+## Standard payments integration
+Learn to set up your account and a standard payments integration with Adyen.
+
+- [Standard payments integration](standard.md): Learn to set up your account and a standard payments integration with Adyen.
+- [Build your integration](standard/integration.md): Choose one of our pre-built solutions to accept online payments
+- [Drop-in](standard/integration/drop-in.md): Build your standard integration with Drop-in.
+- [Best practices for your online payments integration](standard/integration/drop-in/best-practices.md): Follow these best practices to get the most out of your integration.
+- [Customize the checkout experience](standard/integration/drop-in/customize-checkout.md): Learn how to customize the checkout experience for your shoppers.
+- [Donations](standard/integration/drop-in/donations.md): Accept donations with the Adyen Giving feature in your Drop-in integration.
+- [Drop-in optional configuration](standard/integration/drop-in/optional-drop-in-configuration.md): Add optional configuration to your Drop-in integration.
+- [Optional server configuration](standard/integration/drop-in/optional-server-configuration.md): Add optional configuration to your payment server.
+- [Tokenization](standard/integration/drop-in/tokenization.md): Store and use stored payment details with our tokenization feature with Drop-in.
+- [Hosted Checkout](standard/integration/hosted-checkout.md): Build your standard payments integration with Hosted Checkout.
+- [Tokenization](standard/integration/hosted-checkout/tokenization.md): Store and use stored payment details with our tokenization feature with Hosted Checkout.
+- [Payment method setup](standard/integration/payment-method-setup.md): Set up payment methods for your integration.
+
+## Omnichannel
+Get insights and build customer journeys across sales channels.
+
+- [Omnichannel](unified-commerce.md): Get insights and build customer journeys across sales channels.
+- [Collect data](unified-commerce/collect-data.md): Collect customer identifiers to run your own analyses.
+- [Digital receipts](unified-commerce/digital-receipts.md): Send digital receipts for in-person transactions.
+- [Endless aisle](unified-commerce/endless-aisle.md): Let shoppers place ecommerce orders in your store.
+- [Shopper loyalty](unified-commerce/loyalty-program.md): Recognize customers and turn their payment card into a loyalty card.
+- [Creating customer profiles](unified-commerce/loyalty-program/create-profiles.md): Create a profile for your customers, both online and at the point of sale.
+- [Payment-linked loyalty program](unified-commerce/loyalty-program/payment-linked-loyalty.md): Offer a loyalty program without a separate loyalty card or app.
+- [Recognizing customers](unified-commerce/loyalty-program/recognize-customers.md): Identify your returning customers when they purchase in your online and physical stores.
+- [Mail Order/Telephone Order (MOTO) payments](unified-commerce/mail-order-telephone-order.md): Accept payments by mail or telephone.
+- [MOTO payments through API](unified-commerce/mail-order-telephone-order/api-request.md): Make API requests to make Mail Order/Telephone Order (MOTO) payments.
+- [MOTO payments through Customer Area](unified-commerce/mail-order-telephone-order/customer-area.md): Use Virtual Terminal to accept Mail Order/Telephone Order (MOTO) payments.
+- [Pay by Link](unified-commerce/pay-by-link.md): Accept payments using an Adyen payment page.
+- [Create payment links](unified-commerce/pay-by-link/create-payment-links.md): How to create Pay by Link payment links
+- [Pay by Link through the API](unified-commerce/pay-by-link/create-payment-links/api.md): Learn how to create payment links through the API.
+- [Payment links through the Customer Area](unified-commerce/pay-by-link/create-payment-links/customer-area.md): Learn how to create payment links through the Customer Area.
+- [Payment links through the iOS app](unified-commerce/pay-by-link/ios-app.md): Use the iOS app to create and manage payment links.
+- [Settings](unified-commerce/pay-by-link/settings.md): Configure the available options for creating payment links through your Customer Area.
+- [Supported payment methods](unified-commerce/pay-by-link/supported-payment-methods.md): Learn about the supported payment methods for Pay by Link.
+- [Referenced refunds](unified-commerce/referenced-refunds.md): Enable omnichannel returns with simple reconciliation and better fraud protection.
+- [Shopper engagement](unified-commerce/shopper-engagement.md): Interact with customers and personalize your offering.
+- [Shopper experiences](unified-commerce/shopper-experiences.md): Provide customers with flexible purchase journeys.
+- [Shopper insights](unified-commerce/shopper-insights.md): Use identifiers in payment details to understand your customers.
+- [Bespoke interaction on the terminal](unified-commerce/terminal-interaction.md): Collect information using the terminal, and show information on the display.
+
+## Adyen Uplift
+Find out more about how you can use Adyen Uplift to increase payment conversion, simplify fraud management, and reduce the cost of payments.
+
+- [Adyen Uplift](uplift.md): Find out more about how you can use Adyen Uplift to increase payment conversion, simplify fraud management, and reduce the cost of payments.
+- [Adyen Uplift experiments](uplift/uplift-experiments.md): Learn more about how you can start, evaluate, and stop experiments.
+- [Adyen Uplift requirements and recommendations](uplift/uplift-requirements.md): Learn more about required and recommended integration options, and which fields to include in your payment requests to make the best use of Adyen Uplift.

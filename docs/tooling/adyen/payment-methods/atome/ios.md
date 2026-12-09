@@ -1,0 +1,34 @@
+---
+title: "Atome for iOS"
+description: "Add Atome to your iOS app."
+url: "https://docs.adyen.com/payment-methods/atome/ios"
+source_url: "https://docs.adyen.com/payment-methods/atome/ios.md"
+canonical: "https://docs.adyen.com/payment-methods/atome/ios"
+last_modified: "2026-08-07T16:55:26+02:00"
+language: "en"
+---
+
+# Atome for iOS
+
+Add Atome to your iOS app.
+
+[View source](/payment-methods/atome/ios.md)
+
+### How do you want to integrate?
+
+###### [Drop-in](/payment-methods/atome/ios-drop-in)
+
+[Use our all-in-one UI solution to add Atome to your iOS app.](/payment-methods/atome/ios-drop-in)
+
+###### [Components](/payment-methods/atome/ios-component)
+
+[Use the AtomeComponent to make Atome payments in your iOS app.](/payment-methods/atome/ios-component)
+
+## See also
+
+Follow the main integration guides to create your main integration before adding Atome.
+
+* [iOS Drop-in with Sessions flow](/online-payments/build-your-integration/sessions-flow/?platform=iOS\&integration=Drop-in)
+* [iOS Components with Sessions flow](/online-payments/build-your-integration/sessions-flow/?platform=iOS\&integration=Components)
+* [iOS Drop-in with Advanced flow](/online-payments/build-your-integration/advanced-flow/?platform=iOS\&integration=Drop-in)
+* [iOS Components with Advanced flow](/online-payments/build-your-integration/advanced-flow/?platform=iOS\&integration=Components)

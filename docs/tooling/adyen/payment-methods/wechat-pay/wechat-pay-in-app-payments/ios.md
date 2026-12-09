@@ -1,0 +1,27 @@
+---
+title: "WeChat Pay for iOS"
+description: "Accept WeChat Pay payments on your iOS app."
+url: "https://docs.adyen.com/payment-methods/wechat-pay/wechat-pay-in-app-payments/ios"
+source_url: "https://docs.adyen.com/payment-methods/wechat-pay/wechat-pay-in-app-payments/ios.md"
+canonical: "https://docs.adyen.com/payment-methods/wechat-pay/wechat-pay-in-app-payments/ios"
+last_modified: "2020-03-06T14:21:00+01:00"
+language: "en"
+---
+
+# WeChat Pay for iOS
+
+Accept WeChat Pay payments on your iOS app.
+
+[View source](/payment-methods/wechat-pay/wechat-pay-in-app-payments/ios.md)
+
+## How do you want to integrate?
+
+###### [Drop-in](/payment-methods/wechat-pay/wechat-pay-in-app-payments/ios-drop-in)
+
+[Our all-in-one UI solution to accept WeChat Pay on your iOS app.](/payment-methods/wechat-pay/wechat-pay-in-app-payments/ios-drop-in)
+
+###### [Components](/payment-methods/wechat-pay/wechat-pay-in-app-payments/ios-component)
+
+[Our pre-built Component to present WeChat Pay on your iOS app.](/payment-methods/wechat-pay/wechat-pay-in-app-payments/ios-component)
+
+For more information, refer to [iOS Drop-in](/online-payments/build-your-integration/sessions-flow?platform=iOS\&integration=Drop-in) or [Components](/online-payments/build-your-integration/sessions-flow?platform=iOS\&integration=Components).

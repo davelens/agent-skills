@@ -1,0 +1,27 @@
+---
+title: "Bancontact mobile for iOS"
+description: "Accept Bancontact mobile payments in your iOS app."
+url: "https://docs.adyen.com/payment-methods/bancontact/bancontact-mobile/ios"
+source_url: "https://docs.adyen.com/payment-methods/bancontact/bancontact-mobile/ios.md"
+canonical: "https://docs.adyen.com/payment-methods/bancontact/bancontact-mobile/ios"
+last_modified: "2019-09-30T14:09:00+02:00"
+language: "en"
+---
+
+# Bancontact mobile for iOS
+
+Accept Bancontact mobile payments in your iOS app.
+
+[View source](/payment-methods/bancontact/bancontact-mobile/ios.md)
+
+## How do you want to integrate?
+
+###### [Drop-in](/payment-methods/bancontact/bancontact-mobile/ios-drop-in)
+
+[Our all-in-one UI solution to accept Bancontact mobile in your iOS app.](/payment-methods/bancontact/bancontact-mobile/ios-drop-in)
+
+###### [Components](/payment-methods/bancontact/bancontact-mobile/ios-component)
+
+[Our pre-built Component to accept Bancontact mobile in your iOS app.](/payment-methods/bancontact/bancontact-mobile/ios-component)
+
+For more information, refer to [Android Drop-in](/online-payments/build-your-integration/sessions-flow?platform=iOS\&integration=Drop-in) or [Components](/online-payments/build-your-integration/sessions-flow?platform=iOS\&integration=Components).

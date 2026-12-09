@@ -1,0 +1,23 @@
+---
+title: "Titres-restaurant for iOS"
+description: "Add Titres-restaurant to your iOS app."
+url: "https://docs.adyen.com/payment-methods/titres-restaurant/ios"
+source_url: "https://docs.adyen.com/payment-methods/titres-restaurant/ios.md"
+canonical: "https://docs.adyen.com/payment-methods/titres-restaurant/ios"
+last_modified: "2026-08-07T16:55:26+02:00"
+language: "en"
+---
+
+# Titres-restaurant for iOS
+
+Add Titres-restaurant to your iOS app.
+
+[View source](/payment-methods/titres-restaurant/ios.md)
+
+## How do you want to integrate?
+
+###### [Drop-in](/payment-methods/titres-restaurant/ios-drop-in)
+
+[Use our all-in-one UI solution to add Titres-restaurant to your iOS app.](/payment-methods/titres-restaurant/ios-drop-in)
+
+For more information, refer to [iOS Drop-in](/online-payments/build-your-integration/sessions-flow?platform=iOS\&integration=Drop-in).

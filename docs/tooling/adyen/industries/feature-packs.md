@@ -1,0 +1,28 @@
+---
+title: "Features per industry"
+description: "See what features your Adyen integration needs for your industry."
+url: "https://docs.adyen.com/industries/feature-packs"
+source_url: "https://docs.adyen.com/industries/feature-packs.md"
+canonical: "https://docs.adyen.com/industries/feature-packs"
+last_modified: "2026-08-07T16:55:27+02:00"
+language: "en"
+---
+
+# Features per industry
+
+See what features your Adyen integration needs for your industry.
+
+## Feature recommendations per industry
+
+Get an overview of the features that Adyen recommends for specific industries.
+
+### Available filters
+
+* **Industry**: Hospitality, Food & Beverage, Retail, Subscriptions, Digital business
+* **Sales channel**: Ecommerce, Point of Sale, Omnichannel
+
+### Current selection
+
+* **Sales channel**: Ecommerce
+
+Select all required filters on the interactive page or add the missing query parameters to this `.md` URL to export a concrete result: Industry.

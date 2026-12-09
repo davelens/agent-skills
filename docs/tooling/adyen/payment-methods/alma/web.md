@@ -1,0 +1,34 @@
+---
+title: "Alma for Web"
+description: "Add Alma to your Web integration."
+url: "https://docs.adyen.com/payment-methods/alma/web"
+source_url: "https://docs.adyen.com/payment-methods/alma/web.md"
+canonical: "https://docs.adyen.com/payment-methods/alma/web"
+last_modified: "2026-08-07T16:55:26+02:00"
+language: "en"
+---
+
+# Alma for Web
+
+Add Alma to your Web integration.
+
+[View source](/payment-methods/alma/web.md)
+
+### How do you want to integrate?
+
+###### [Drop-in](/payment-methods/alma/web-drop-in)
+
+[Use our all-in-one UI solution to add Alma to your website.](/payment-methods/alma/web-drop-in)
+
+###### [Components](/payment-methods/alma/web-component)
+
+[Use the Redirect to make Alma payments on your website.](/payment-methods/alma/web-component)
+
+## See also
+
+Follow the main integration guides to create your main integration before adding Alma.
+
+* [Web Drop-in with Sessions flow](/online-payments/build-your-integration/sessions-flow/?platform=Web\&integration=Drop-in)
+* [Web Components with Sessions flow](/online-payments/build-your-integration/sessions-flow/?platform=Web\&integration=Components)
+* [Web Drop-in with Advanced flow](/online-payments/build-your-integration/advanced-flow/?platform=Web\&integration=Drop-in)
+* [Web Components with Advanced flow](/online-payments/build-your-integration/advanced-flow/?platform=Web\&integration=Components)

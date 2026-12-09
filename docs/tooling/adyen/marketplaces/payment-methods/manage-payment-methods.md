@@ -1,0 +1,34 @@
+---
+title: "Manage payment methods"
+description: "Learn how to manage the payment methods your users can accept."
+url: "https://docs.adyen.com/marketplaces/payment-methods/manage-payment-methods"
+source_url: "https://docs.adyen.com/marketplaces/payment-methods/manage-payment-methods.md"
+canonical: "https://docs.adyen.com/marketplaces/payment-methods/manage-payment-methods"
+last_modified: "2026-08-07T16:55:25+02:00"
+language: "en"
+---
+
+# Manage payment methods
+
+Learn how to manage the payment methods your users can accept.
+
+[View source](/marketplaces/payment-methods/manage-payment-methods.md)
+
+You can manage payment methods on your marketplace either in your Customer Area or by using the [Management API](https://docs.adyen.com/api-explorer/Management/latest/overview).
+
+Both options allow you to:
+
+* View all payment methods configured for your merchant account.
+* View the details of a specific payment method.
+* Update the country/region and currency of a payment method.
+* Active or deactivate a payment method for your user.
+
+For instructions on how to manage your payment methods using each method, see the following pages:
+
+[Customer Area](/marketplaces/payment-methods/manage-payment-methods/customer-area)
+
+[Use the Customer Area to manage payment methods.](/marketplaces/payment-methods/manage-payment-methods/customer-area)
+
+[Management API](/marketplaces/payment-methods/manage-payment-methods/api)
+
+[Use the Management API to manage payment methods.](/marketplaces/payment-methods/manage-payment-methods/api)

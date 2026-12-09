@@ -1,0 +1,34 @@
+---
+title: "Alma for iOS"
+description: "Add Alma to your iOS app."
+url: "https://docs.adyen.com/payment-methods/alma/ios"
+source_url: "https://docs.adyen.com/payment-methods/alma/ios.md"
+canonical: "https://docs.adyen.com/payment-methods/alma/ios"
+last_modified: "2026-08-07T16:55:26+02:00"
+language: "en"
+---
+
+# Alma for iOS
+
+Add Alma to your iOS app.
+
+[View source](/payment-methods/alma/ios.md)
+
+### How do you want to integrate?
+
+###### [Drop-in](/payment-methods/alma/ios-drop-in)
+
+[Use our all-in-one UI solution to add Alma to your iOS app.](/payment-methods/alma/ios-drop-in)
+
+###### [Components](/payment-methods/alma/ios-component)
+
+[Use the InstantPaymentComponent to make Alma payments in your iOS app.](/payment-methods/alma/ios-component)
+
+## See also
+
+Follow the main integration guides to create your main integration before adding Alma.
+
+* [iOS Drop-in with Sessions flow](/online-payments/build-your-integration/sessions-flow/?platform=iOS\&integration=Drop-in)
+* [iOS Components with Sessions flow](/online-payments/build-your-integration/sessions-flow/?platform=iOS\&integration=Components)
+* [iOS Drop-in with Advanced flow](/online-payments/build-your-integration/advanced-flow/?platform=iOS\&integration=Drop-in)
+* [iOS Components with Advanced flow](/online-payments/build-your-integration/advanced-flow/?platform=iOS\&integration=Components)

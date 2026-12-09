@@ -1,0 +1,32 @@
+---
+title: "Legal entity management"
+description: "Understand legal entities, their importance in the verification process and place in your account structure."
+url: "https://docs.adyen.com/issuing/account-structure-resources/legal-entity-management"
+source_url: "https://docs.adyen.com/issuing/account-structure-resources/legal-entity-management.md"
+canonical: "https://docs.adyen.com/issuing/account-structure-resources/legal-entity-management"
+last_modified: "2026-08-07T16:55:26+02:00"
+language: "en"
+---
+
+# Legal entity management
+
+Understand legal entities, their importance in the verification process and place in your account structure.
+
+[View source](/issuing/account-structure-resources/legal-entity-management.md)
+
+As required by payment industry regulations, Adyen must verify the users of your platform before you can process payments, pay out their funds, and offer financial products to them.
+
+To verify your users, you must create legal entities and associated resources. When you create these resources, you provide Adyen with the [information we require to verify your users](/issuing/verification-requirements).
+
+### Resources
+
+You must create the following resources for your users:
+
+* **Legal entity**: contains information about your user, for example, the legal name, address, and tax information of the organization. Adyen uses this information to perform verification checks as required by payment industry regulations.
+* **Transfer instrument**: your user's verified bank account where they can receive payouts.
+* **Supporting document**: a document that allows us to verify the information provided about your user's legal entity or transfer instrument.
+* **Business line**: contains information about your user's line of business, including their industry and source of funds.
+
+You can use the [Legal Entity Management API](https://docs.adyen.com/api-explorer/legalentity/latest/overview) to manage these resources. The following diagram shows how the resources are connected.
+
+![](/user/pages/docs/07.issuing/03.account-structure-resources/03.legal-entity-management/lem_structure_platform.svg?decoding=auto\&fetchpriority=auto)

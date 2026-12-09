@@ -1,0 +1,44 @@
+---
+title: "Board the terminal - e315"
+url: "https://docs.adyen.com/point-of-sale/user-manuals/terminal-deprecation/e315-user-manual/board-the-terminal-e315"
+source_url: "https://docs.adyen.com/point-of-sale/user-manuals/terminal-deprecation/e315-user-manual/board-the-terminal-e315.md"
+canonical: "https://docs.adyen.com/point-of-sale/user-manuals/terminal-deprecation/e315-user-manual/board-the-terminal-e315"
+last_modified: "2019-04-18T16:33:00+02:00"
+language: "en"
+---
+
+# Board the terminal - e315
+
+[View source](/point-of-sale/user-manuals/terminal-deprecation/e315-user-manual/board-the-terminal-e315.md)
+
+Board a terminal to register and use it with the Adyen payments platform.
+
+## Requirements
+
+* Board the terminal only after successfully connecting the device to the internet, and performing a device security inspection. For more information, see the [quick start guide](/point-of-sale/user-manuals/terminal-deprecation/e315-user-manual).
+
+## Steps
+
+1. After you install the iOS device into the e315 terminal, power on both the devices.
+2. In the iOS App, log in using your API credentials.
+3. Tap the options menu button in the top right.
+4. Tap **Payment Device**.
+5. Under the **Payment Device** list, the e315 appears as **PAYWare Mobile Reader** and is shown as **Not boarded**.
+6. In the device list, select **PAYWare Mobile Reader** to board the terminal.
+7. The e315 reboots automatically during this process.
+8. After the reboot is complete, select the "ready for use" **Payware Mobile Reader**.
+9. The terminal is boarded and ready to use.
+
+### If no PAYWare Mobile Reader is shown
+
+If no PAYWare Mobile Reader is available in the Adyen App or if you detect in your integration that the device count is 0, that means the Made for iPhone (MFI) connection is not working properly.
+
+To fix this issue or find the cause:
+
+1. Press and hold the **Cancel** key **![](/images/7/a/9/c/a/7a9ca731b3e84cd0d57ed4edb99d948023b22e73-cancel2x.png)** to restart the e315. If restarting didn't solve the issue, go to the next step.
+
+2. Physically separate the iOS device and the e315 and put them back together. If this didn't solve the issue, go to the next step.
+
+3. Check which device causes the issue:\
+   Connect the iOS device to a different e315 terminal, and connect the original e315 to a different iOS device.\
+   Replace the device that causes the MFI connection issue. It is also possible that the issue is caused by both devices or the combination of these two specific devices.

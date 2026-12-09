@@ -1,0 +1,27 @@
+---
+title: "Google Pay for Web"
+description: "Accept Google Pay payments on your website."
+url: "https://docs.adyen.com/payment-methods/google-pay/web"
+source_url: "https://docs.adyen.com/payment-methods/google-pay/web.md"
+canonical: "https://docs.adyen.com/payment-methods/google-pay/web"
+last_modified: "2019-09-26T08:47:00+02:00"
+language: "en"
+---
+
+# Google Pay for Web
+
+Accept Google Pay payments on your website.
+
+[View source](/payment-methods/google-pay/web.md)
+
+## How do you want to integrate?
+
+###### [Drop-in](/payment-methods/google-pay/web-drop-in)
+
+[Our all-in-one UI solution to add Google Pay to your website.](/payment-methods/google-pay/web-drop-in)
+
+###### [Components](/payment-methods/google-pay/web-component)
+
+[Our pre-built Component to render Google Pay on your website.](/payment-methods/google-pay/web-component)
+
+For more information, refer to [Web Drop-in](/online-payments/drop-in-web) or [Components](/online-payments/components-web).

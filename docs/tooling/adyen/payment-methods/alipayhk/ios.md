@@ -1,0 +1,34 @@
+---
+title: "Alipay HK for iOS"
+description: "Add Alipay HK to your iOS app."
+url: "https://docs.adyen.com/payment-methods/alipayhk/ios"
+source_url: "https://docs.adyen.com/payment-methods/alipayhk/ios.md"
+canonical: "https://docs.adyen.com/payment-methods/alipayhk/ios"
+last_modified: "2026-08-07T16:55:26+02:00"
+language: "en"
+---
+
+# Alipay HK for iOS
+
+Add Alipay HK to your iOS app.
+
+[View source](/payment-methods/alipayhk/ios.md)
+
+### How do you want to integrate?
+
+###### [Drop-in](/payment-methods/alipayhk/ios-drop-in)
+
+[Use our all-in-one UI solution to add Alipay HK to your iOS app.](/payment-methods/alipayhk/ios-drop-in)
+
+###### [Components](/payment-methods/alipayhk/ios-component)
+
+[Use the None to make Alipay HK payments in your iOS app.](/payment-methods/alipayhk/ios-component)
+
+## See also
+
+Follow the main integration guides to create your main integration before adding Alipay HK.
+
+* [iOS Drop-in with Sessions flow](/online-payments/build-your-integration/sessions-flow/?platform=iOS\&integration=Drop-in)
+* [iOS Components with Sessions flow](/online-payments/build-your-integration/sessions-flow/?platform=iOS\&integration=Components)
+* [iOS Drop-in with Advanced flow](/online-payments/build-your-integration/advanced-flow/?platform=iOS\&integration=Drop-in)
+* [iOS Components with Advanced flow](/online-payments/build-your-integration/advanced-flow/?platform=iOS\&integration=Components)

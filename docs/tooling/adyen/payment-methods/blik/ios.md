@@ -1,0 +1,31 @@
+---
+title: "BLIK for iOS"
+description: "Add BLIK to your iOS app."
+url: "https://docs.adyen.com/payment-methods/blik/ios"
+source_url: "https://docs.adyen.com/payment-methods/blik/ios.md"
+canonical: "https://docs.adyen.com/payment-methods/blik/ios"
+last_modified: "2026-08-07T16:55:26+02:00"
+language: "en"
+---
+
+# BLIK for iOS
+
+Add BLIK to your iOS app.
+
+[View source](/payment-methods/blik/ios.md)
+
+## How do you want to integrate?
+
+[![This is the web drop-in icon.](/user/pages/reuse/image-library/01.icons/drop-in/drop-in.svg?decoding=auto\&fetchpriority=auto)](/payment-methods/blik/ios-drop-in)
+
+###### [Drop-in](/payment-methods/blik/ios-drop-in)
+
+[Use our all-in-one UI solution to add BLIK to your iOS app.](/payment-methods/blik/ios-drop-in)
+
+[![This is the web components icon.](/user/pages/reuse/image-library/01.icons/components/components.svg?decoding=auto\&fetchpriority=auto)](/payment-methods/blik/ios-component)
+
+###### [Components](/payment-methods/blik/ios-component)
+
+[Use our Redirect Component on your iOS app.](/payment-methods/blik/ios-component)
+
+For more information, refer to [iOS Drop-in](/online-payments/build-your-integration/sessions-flow?platform=iOS\&integration=Drop-in) or [Components](/online-payments/build-your-integration/sessions-flow?platform=iOS\&integration=Components).

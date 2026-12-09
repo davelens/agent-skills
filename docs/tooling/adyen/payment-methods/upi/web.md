@@ -1,0 +1,34 @@
+---
+title: "UPI for Web"
+description: "Add UPI to your Web integration."
+url: "https://docs.adyen.com/payment-methods/upi/web"
+source_url: "https://docs.adyen.com/payment-methods/upi/web.md"
+canonical: "https://docs.adyen.com/payment-methods/upi/web"
+last_modified: "2026-08-07T16:55:26+02:00"
+language: "en"
+---
+
+# UPI for Web
+
+Add UPI to your Web integration.
+
+[View source](/payment-methods/upi/web.md)
+
+### How do you want to integrate?
+
+###### [Drop-in](/payment-methods/upi/web-drop-in)
+
+[Use our all-in-one UI solution to add UPI to your website.](/payment-methods/upi/web-drop-in)
+
+###### [Components](/payment-methods/upi/web-component)
+
+[Use the UPI to make UPI payments on your website.](/payment-methods/upi/web-component)
+
+## See also
+
+Follow the applicable guide to build your main integration for UPI.
+
+* [Web Drop-in with Sessions flow](/online-payments/build-your-integration/sessions-flow/?platform=Web\&integration=Drop-in)
+* [Web Components with Sessions flow](/online-payments/build-your-integration/sessions-flow/?platform=Web\&integration=Components)
+* [Web Drop-in with Advanced flow](/online-payments/build-your-integration/advanced-flow/?platform=Web\&integration=Drop-in)
+* [Web Components with Advanced flow](/online-payments/build-your-integration/advanced-flow/?platform=Web\&integration=Components)

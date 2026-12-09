@@ -1,0 +1,27 @@
+---
+title: "Bancontact card for iOS"
+description: "Add Bancontact card to your iOS app."
+url: "https://docs.adyen.com/payment-methods/bancontact/bancontact-card/ios"
+source_url: "https://docs.adyen.com/payment-methods/bancontact/bancontact-card/ios.md"
+canonical: "https://docs.adyen.com/payment-methods/bancontact/bancontact-card/ios"
+last_modified: "2026-08-07T16:55:26+02:00"
+language: "en"
+---
+
+# Bancontact card for iOS
+
+Add Bancontact card to your iOS app.
+
+[View source](/payment-methods/bancontact/bancontact-card/ios.md)
+
+## How do you want to integrate?
+
+###### [Drop-in](/payment-methods/bancontact/bancontact-card/ios-drop-in)
+
+[Our all-in-one UI solution for Bancontact card in your iOS app.](/payment-methods/bancontact/bancontact-card/ios-drop-in)
+
+###### [Components](/payment-methods/bancontact/bancontact-card/ios-component)
+
+[Our pre-built Component for Bancontact card in your iOS app.](/payment-methods/bancontact/bancontact-card/ios-component)
+
+For more information, refer to [iOS Drop-in](/online-payments/build-your-integration/sessions-flow?platform=iOS\&integration=Drop-in) or [Components](/online-payments/build-your-integration/sessions-flow?platform=iOS\&integration=Components).

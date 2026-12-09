@@ -1,0 +1,27 @@
+---
+title: "Pay by Bank (US) for iOS"
+description: "Accept Pay by Bank (US) payments in your iOS app."
+url: "https://docs.adyen.com/payment-methods/pay-by-bank-us/ios"
+source_url: "https://docs.adyen.com/payment-methods/pay-by-bank-us/ios.md"
+canonical: "https://docs.adyen.com/payment-methods/pay-by-bank-us/ios"
+last_modified: "2026-08-07T16:55:26+02:00"
+language: "en"
+---
+
+# Pay by Bank (US) for iOS
+
+Accept Pay by Bank (US) payments in your iOS app.
+
+[View source](/payment-methods/pay-by-bank-us/ios.md)
+
+## How do you want to integrate?
+
+###### [Drop-in](/payment-methods/pay-by-bank-us/ios-drop-in)
+
+[Use our all-in-one UI solution to add Pay by Bank (US) to your iOS app.](/payment-methods/pay-by-bank-us/ios-drop-in)
+
+###### [Components](/payment-methods/pay-by-bank-us/ios-component)
+
+[Use our Redirect Component to add Pay by Bank (US) to your iOS app.](/payment-methods/pay-by-bank-us/ios-component)
+
+For more information, refer to [iOS Drop-in](/online-payments/build-your-integration/sessions-flow?platform=iOS\&integration=Drop-in) or [Components](/online-payments/build-your-integration/sessions-flow?platform=iOS\&integration=Components).
