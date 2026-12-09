@@ -1,0 +1,224 @@
+#!/usr/bin/env bash
+#
+# sync-phoenix-docs — mirror the Phoenix Framework docs (phoenix.hexdocs.pm)
+# and the linked hexdocs subsites (LiveView, Plug, Ecto, ...) into
+# docs/tooling/phoenix/<site>/ as markdown, one INDEX.md per site, plus a
+# top-level INDEX.md that lists the sites.
+#
+# Each site is a hexdocs package at https://<site>.hexdocs.pm. Sites built with
+# a recent ExDoc publish /llms.txt and a native `.md` file per page; those are
+# downloaded as-is. Packages built with an old ExDoc have neither, so they fall
+# back to the HTML pages (page list from sidebar_items-*.js, scraped with ketch).
+#
+# The site list below is the set of subsites linked from the Phoenix guides.
+# Add or remove entries to change what is mirrored.
+#
+# Idempotent: pages already mirrored are skipped unless --force is passed.
+#
+# Usage:
+#   sync-phoenix-docs            sync all sites, regenerate INDEX files
+#   sync-phoenix-docs --force    re-download every page
+#   sync-phoenix-docs --path     print the mirror dir (no network); exit 1 if
+#                                nothing is mirrored yet
+#
+# Requires: curl, python3, and ketch (HTML fallback sites only).
+
+set -euo pipefail
+
+SELF="$(readlink -f "${BASH_SOURCE[0]}")"
+SCRIPT_DIR="$(cd "$(dirname "$SELF")" && pwd)"
+# personal/docs-reference/bin -> repo root is three levels up.
+REPO_ROOT="$(cd "$SCRIPT_DIR/../../.." && pwd)"
+MIRROR_ROOT="$REPO_ROOT/docs/tooling/phoenix"
+
+# shellcheck source=../../../lib/docs-mirror.sh
+source "$REPO_ROOT/lib/docs-mirror.sh"
+
+# <host>.hexdocs.pm, main site first.
+SITES="phoenix phoenix-live-view phoenix-html phoenix-pubsub phoenix-live-dashboard phoenix-pubsub-redis
+plug plug-cowboy bandit tesla
+elixir mix ex-unit eex
+ecto ecto-sql etso
+telemetry telemetry-metrics telemetry-poller
+gettext swoosh comeonin
+oban broadway slipstream absinthe ash usage-rules"
+
+dm_parse_args "${1:-}"
+[[ "$DM_MODE" == "path" ]] && dm_print_path_single "$MIRROR_ROOT" "Phoenix"
+
+dm_require curl python3
+
+if [[ -z "${DM_FORCE:-}" ]]; then DM_FORCE=0; fi
+export MIRROR_ROOT SITES DM_FORCE DM_MAX_CHARS
+
+python3 -I - <<'PY'
+import json, os, re, subprocess, sys, time, urllib.error, urllib.request
+from concurrent.futures import ThreadPoolExecutor
+
+ROOT = os.environ["MIRROR_ROOT"]
+SITES = os.environ["SITES"].split()
+FORCE = os.environ["DM_FORCE"] == "1"
+MAX_CHARS = os.environ["DM_MAX_CHARS"]
+HEADERS = {"User-Agent": "docs-mirror-sync"}
+WORKERS = 8
+
+
+def get(url):
+    """Return the body as text, or None on 404 / repeated failure."""
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(url, headers=HEADERS)
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.read().decode("utf-8")
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                return None
+        except Exception:
+            pass
+        time.sleep(1 + attempt)
+    print(f"  FAILED: {url}", file=sys.stderr)
+    return None
+
+
+def safe(name):
+    # Page names come from the network: keep them inside the site dir.
+    return not (name.startswith("/") or ".." in name.split("/"))
+
+
+def write_page(site, name, fetch):
+    """Download one page unless already mirrored. Returns True when present."""
+    out = os.path.join(ROOT, site, name)
+    if not FORCE and os.path.exists(out) and os.path.getsize(out) > 0:
+        return True
+    body = fetch()
+    if not body or not body.strip():
+        return False
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    with open(out, "w", encoding="utf-8") as f:
+        f.write(body)
+    return True
+
+
+def fetch_all(site, names, fetcher):
+    names = [n for n in names if safe(n)]
+    with ThreadPoolExecutor(WORKERS) as pool:
+        ok = list(pool.map(lambda n: write_page(site, n, lambda: fetcher(n)), names))
+    return {n for n, good in zip(names, ok) if good}
+
+
+# ── Native markdown sites (llms.txt) ────────────────────────────
+def sync_md(site, llms):
+    base = f"https://{site}.hexdocs.pm"
+    lines = llms.splitlines()
+    title = lines[0][2:].replace(" - Table of Contents", "").strip()
+    names = sorted(n for n in set(re.findall(r"\]\(([^)#\s]+\.md)(?:#[^)\s]*)?\)", llms))
+                   if not n.startswith("http"))
+    have = fetch_all(site, names, lambda n: get(f"{base}/{n}"))
+
+    body = []
+    for l in lines[1:]:
+        m = re.search(r"\]\(([^)#\s]+\.md)", l)
+        if m and not m.group(1).startswith("http") and m.group(1) not in have:
+            continue  # linked page does not exist on the site
+        body.append(l)
+    return title, len(have), len(names) - len(have), "\n".join(body).strip(), None
+
+
+# ── HTML fallback sites (old ExDoc) ─────────────────────────────
+def sync_html(site):
+    base = f"https://{site}.hexdocs.pm"
+    home = get(base + "/")
+    t = home and re.search(r"<title>([^<]*?)\s+—", home)
+    redirect = home and re.search(r'http-equiv="refresh"[^>]*url=([^"]+)"', home)
+    if redirect:  # the site root only redirects to the first page
+        home = get(f"{base}/{redirect.group(1)}")
+    m = home and re.search(r'src="([^"]*sidebar_items-[0-9A-Za-z]+\.js)"', home)
+    if not m or not t:
+        return None
+    sidebar = get(f"{base}/{m.group(1)}")
+    if not sidebar:
+        return None
+    data = json.loads(sidebar[sidebar.index("=") + 1:])
+    title = t.group(1)
+
+    pages = {}  # file name -> (section, title)
+    for e in data.get("extras", []):
+        pages[f"{e['id']}.md"] = ("Guides", e["title"])
+    for key in ("modules", "exceptions", "protocols", "tasks"):
+        for e in data.get(key, []):
+            pages[f"{e['id']}.md"] = (key.capitalize(), e["title"])
+
+    def scrape(n):
+        url = f"{base}/{n[:-3]}.html"
+        r = subprocess.run(["ketch", "scrape", url, "--select", "#content", "--trim",
+                            "--max-chars", MAX_CHARS], capture_output=True, text=True)
+        return r.stdout if r.returncode == 0 else None
+
+    have = fetch_all(site, sorted(pages), scrape)
+    out = []
+    for section in ("Guides", "Modules", "Exceptions", "Protocols", "Tasks"):
+        entries = [(n, t) for n, (s, t) in pages.items() if s == section and n in have]
+        if entries:
+            out += [f"## {section}", ""] + [f"- [{t}]({n})" for n, t in entries] + [""]
+    return title, len(have), len(pages) - len(have), "\n".join(out).strip(), "ketch"
+
+
+# ── Main ────────────────────────────────────────────────────────
+results = {}
+for site in SITES:
+    print(f"== {site}.hexdocs.pm")
+    llms = get(f"https://{site}.hexdocs.pm/llms.txt")
+    if llms and llms.startswith("# "):
+        r = sync_md(site, llms)
+        r = (*r[:4], "markdown")
+    else:
+        r = sync_html(site)
+    if not r:
+        print(f"  SKIPPED: no docs found for {site}", file=sys.stderr)
+        continue
+    title, ok, fail, body, mode = r
+    print(f"  {title}: {ok} ok / {fail} failed ({mode})")
+    desc = re.search(r"^> (.+)$", body, re.M)
+    index = [f"# {title} — Agent Navigation Index", "",
+             f"Offline mirror of `https://{site}.hexdocs.pm`. One markdown file per page; "
+             "links between pages in this site are relative. Read a single file per "
+             "lookup; do not guess function names or options — verify against the file.",
+             "", f"**Mirror root:** `docs/tooling/phoenix/{site}/` · **Source:** "
+             f"`https://{site}.hexdocs.pm` · {ok} pages", "", body, ""]
+    with open(os.path.join(ROOT, site, "INDEX.md"), "w", encoding="utf-8") as f:
+        f.write("\n".join(index))
+    results[site] = (title, ok, desc.group(1) if desc else "")
+
+# Point absolute links between mirrored sites at the local copy.
+LINK = re.compile(r"(?<=\]\()https://([a-z0-9-]+)\.hexdocs\.pm/([^)\s#]+)\.html((?:#[^)\s]*)?)")
+for site in results:
+    for dirpath, _, files in os.walk(os.path.join(ROOT, site)):
+        for fn in files:
+            if not fn.endswith(".md") or fn == "INDEX.md":
+                continue
+            path = os.path.join(dirpath, fn)
+            text = open(path, encoding="utf-8").read()
+
+            def local(m):
+                target = os.path.join(ROOT, m.group(1), m.group(2) + ".md")
+                if m.group(1) in results and os.path.exists(target):
+                    return os.path.relpath(target, dirpath) + m.group(3)
+                return m.group(0)
+
+            new = LINK.sub(local, text)
+            if new != text:
+                open(path, "w", encoding="utf-8").write(new)
+
+top = ["# Phoenix Framework — Agent Navigation Index", "",
+       "Offline mirror of the Phoenix docs (`phoenix.hexdocs.pm`) and the hexdocs "
+       "subsites its guides link to. Each site has its own `INDEX.md` listing every "
+       "guide, module, and Mix task with a one-line purpose. Read the site's "
+       "INDEX first, then one page. LiveView lives in `phoenix-live-view/`, "
+       "not in `phoenix/`. Links between mirrored sites are relative.", "",
+       "| Site | Package | Pages | Purpose |", "|------|---------|-------|---------|"]
+for site, (title, ok, desc) in results.items():
+    top.append(f"| [`{site}/`]({site}/INDEX.md) | {title} | {ok} | {desc} |")
+with open(os.path.join(ROOT, "INDEX.md"), "w", encoding="utf-8") as f:
+    f.write("\n".join(top) + "\n")
+print(f"\nDone: {ROOT} ({len(results)} sites)")
+PY
