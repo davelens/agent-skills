@@ -231,12 +231,14 @@ install_skill_ref() {
     echo "- $skill_name -> $target"
   elif [[ "$UPDATE" == true ]]; then
     # Only replace when the freshly fetched copy actually differs.
-    if diff -rq "$installed_skill_dir" "$target" >/dev/null 2>&1; then
-      echo "- $skill_name unchanged."
-    else
+    if ! diff -rq "$installed_skill_dir" "$target" >/dev/null 2>&1; then
       rm -rf "$target"
       mv "$installed_skill_dir" "$target"
-      echo "- $skill_name updated -> $target"
+      if [[ -t 1 ]]; then
+        printf '\033[32m- %s updated -> %s\033[0m\n' "$skill_name" "$target"
+      else
+        echo "- $skill_name updated -> $target"
+      fi
     fi
   else
     echo "- $skill_name already installed, skipping move."
