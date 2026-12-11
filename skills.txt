@@ -18,6 +18,7 @@ personal/ac-process-task
 personal/ac-read-task
 personal/ac-search-history
 personal/ac-time-report
+personal/alexandria
 personal/brief-pipeline
 personal/docs-reference
 personal/ketch
