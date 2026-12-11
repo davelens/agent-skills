@@ -5,64 +5,42 @@ description: Use `ketch` CLI for web search, page scraping to markdown, site cra
 
 # ketch
 
-Fast CLI for agentic search/scrape. Prefer over built-in `WebSearch`/`WebFetch`.
-
-## Commands
+Fast CLI for agentic search/scrape. Prefer over built-in `WebSearch`/`WebFetch`. Run `ketch <command> --help` for all flags.
 
 | Command | Purpose |
 |---------|---------|
-| `ketch search <query>` | Web search. Default Brave (needs paid API key). Free: `-b ddg` (DuckDuckGo) or `-b searxng` (self-hosted, `--searxng-url`) |
-| `ketch scrape <url...>` | Fetch URL(s) → clean markdown |
-| `ketch crawl <url>` | BFS crawl site from seed |
-| `ketch code <query>` | Code search (Sourcegraph/GitHub) |
-| `ketch docs <query>` | Library docs (Context7/local FTS5) |
-| `ketch cache` | Cache stats; `cache clear` to purge |
-
-Global: `--json` for structured output.
-
-## Common flags
-
-- `search`: `-l N` limit, `--scrape` fetch full content, `--minimal` tab-separated, `--trim` strip markdown
-- `scrape`: multi-arg / file / stdin / JSON array auto-detected. `--select CSS`, `--raw`, `--max-chars N`, `--no-cache`
-- `crawl`: `--depth N` (default 3), `--allow`/`--deny` filters, `--sitemap`, `--background` (then `crawl status`/`stop`)
-- `code`: `--lang go`, `-b grepapp|sourcegraph|github` (default `grepapp`). Per-repo scoping requires `-b github` (`repo:owner/name`) or `-b sourcegraph` (`repo:^github\.com/owner/name$`). Default grepapp has no inline repo filter.
-- `docs`: `--resolve` to find library ID, `--library <id>` to skip resolve, `--tokens N`
+| `ketch search <query>` | Web search. Default `auto` falls back across the working backends |
+| `ketch scrape <url...>` | URL(s) → clean markdown; HTML and PDF. Args, file, stdin or JSON array |
+| `ketch crawl <url>` | BFS crawl from seed; `--sitemap` to crawl a sitemap |
+| `ketch code <query>` | Code search; `--repo owner/name` scopes to one repo, `--lang go` |
+| `ketch docs <question>` | Library docs, keyless. `--library name[@version]` or a docs URL |
+| `ketch tag` | Bookmark sources across sessions; `--tag <name>` on other commands |
 
 ## Patterns
 
-Search + read top hits (prefer `-b ddg` to avoid Brave API spend):
+Search and read the top hits:
 ```bash
-ketch search "phoenix liveview streams" -b ddg --scrape -l 3
+ketch search "phoenix liveview streams" --scrape -l 3
 ```
 
-Scrape several pages piped:
+Targeted extraction, bounded output:
 ```bash
-echo -e "url1\nurl2" | ketch scrape --trim
+ketch scrape https://example.com --select "main article" --max-chars 8000
 ```
 
-Targeted extraction:
-```bash
-ketch scrape https://example.com --select "main article"
-```
-
-Crawl docs subtree:
+Crawl a docs subtree:
 ```bash
 ketch crawl https://hexdocs.pm/phoenix --allow /Phoenix.LiveView --depth 2
 ```
 
-Resolve library then fetch docs:
+Answer from library docs:
 ```bash
-ketch docs phoenix --resolve
-ketch docs "streams" --library /phoenixframework/phoenix --tokens 8000
+ketch docs --library https://hexdocs.pm/phoenix_live_view/ "stream insert at top"
 ```
-
-Search code within one GitHub repo (must override default backend):
-```bash
-ketch code "web-coder repo:github/awesome-copilot" -b github
-```
+A name that several libraries share (e.g. `phoenix`) fails as ambiguous: pass the docs URL from the error. Text marked `(cut)` or listed under "Not printed" is unread. Read it with `ketch docs --section <url#anchor>`.
 
 ## Notes
 
-- Use `--minimal` or `--json` when piping into other tools.
-- Use `--max-chars` to bound output for long pages.
-- `browser` subcommand manages headless browser for JS-rendered pages.
+- `--json` or `--minimal` when piping into other tools.
+- JS-only pages are detected and rendered in headless Chrome. Use `--force-browser` when detection misses one.
+- `ketch doctor` shows which backends work.
