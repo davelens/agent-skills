@@ -155,6 +155,21 @@ skill_in_lockfile() {
     '.skills[$n].source == $s' "$SKILLS_LOCK" >/dev/null 2>&1
 }
 
+declare -A remote_heads=()
+
+# True when the lockfile's commit for REF equals its repo's remote HEAD, so a
+# re-fetch cannot change anything. One `git ls-remote` per repo, cached.
+skill_up_to_date() {
+  local name="${1##*@}" source="${1%@*}" url commit
+  [[ -f "$SKILLS_LOCK" ]] || return 1
+  read -r url commit < <(jq -r --arg n "$name" --arg s "$source" \
+    '.skills[$n] | select(.source == $s and .commit != null) | "\(.sourceUrl) \(.commit)"' \
+    "$SKILLS_LOCK") || return 1
+  [[ -n "${remote_heads[$url]:-}" ]] ||
+    remote_heads[$url]="$(git ls-remote "$url" HEAD 2>/dev/null | cut -f1)"
+  [[ "${remote_heads[$url]}" == "$commit" ]]
+}
+
 manifest_path() {
   local agent="$1"
   echo "$SCRIPT_DIR/skills.$agent.txt"
@@ -219,6 +234,7 @@ install_skill_ref() {
   fi
 
   if [[ "$UPDATE" == true && -e "$target" ]]; then
+    skill_up_to_date "$line" && return 0
     echo "- checking $line"
   else
     echo "- $line"
