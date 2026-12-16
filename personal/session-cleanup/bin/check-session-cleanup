@@ -19,10 +19,10 @@ def write_records(path, records):
     path.write_text(''.join(json.dumps(item) + '\n' for item in records), encoding='utf-8')
 
 
-def run(command, session, input_text=None):
+def run(command, session, input_text=None, *flags):
     environment = os.environ | {'PI_SESSION_FILE': str(session)}
     result = subprocess.run(
-        [str(BIN), command],
+        [str(BIN), command, *flags],
         input=input_text,
         capture_output=True,
         text=True,
@@ -89,6 +89,23 @@ def main():
         assert records[-1]['type'] == 'session_info'
         assert records[-1]['parentId'] == 'assistant1'
         assert records[-1]['name'] == 'Backend > Orders > Fix invoice export'
+
+        other = directory / 'other.jsonl'
+        fresh = directory / 'fresh.jsonl'
+        write_records(other, [record('session', 'other-root', cwd='/tmp/project')])
+        write_records(fresh, [record('session', 'fresh-root', cwd='/tmp/project')])
+
+        inspection = run('inspect', fresh, None, '--current')
+        assert [item['file'] for item in inspection['unnamed']] == ['fresh.jsonl']
+        session = inspection['unnamed'][0]
+        plan = {'rename': [{
+            **{key: session[key] for key in ('file', 'size', 'mtime_ns', 'sha256')},
+            'name': 'Backend > Orders > Close one session',
+        }]}
+        result = run('apply', fresh, json.dumps(plan), '--current')
+        assert [item['file'] for item in result['renamed']] == ['fresh.jsonl']
+        assert result['uncertain_kept'] == []
+        assert 'session_info' not in other.read_text(encoding='utf-8')
 
     print('session-cleanup helper check passed')
 

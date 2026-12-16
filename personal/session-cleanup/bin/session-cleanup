@@ -140,13 +140,17 @@ def parse_session(path, include_content=True):
     }
 
 
-def inspect_sessions(pretty=False):
+def session_paths(directory, current, only_current):
+    return [current] if only_current else sorted(directory.glob('*.jsonl'))
+
+
+def inspect_sessions(pretty=False, only_current=False):
     directory, current = session_context()
     unnamed = []
     uncertain = []
     named_count = 0
 
-    for path in sorted(directory.glob('*.jsonl')):
+    for path in session_paths(directory, current, only_current):
         try:
             metadata = parse_session(path, include_content=False)
             if metadata['name']:
@@ -239,7 +243,7 @@ def append_name(path, name):
         os.fsync(output.fileno())
 
 
-def apply_plan():
+def apply_plan(only_current=False):
     directory, current = session_context()
     try:
         plan = json.load(sys.stdin)
@@ -270,7 +274,7 @@ def apply_plan():
 
     unnamed_now = set()
     uncertain = []
-    for path in sorted(directory.glob('*.jsonl')):
+    for path in session_paths(directory, current, only_current):
         try:
             if not parse_session(path, include_content=False)['name']:
                 unnamed_now.add(path.name)
@@ -337,13 +341,15 @@ def main():
     subparsers = parser.add_subparsers(dest='command', required=True)
     inspect_parser = subparsers.add_parser('inspect', help='Inspect unnamed sessions as JSON')
     inspect_parser.add_argument('--pretty', action='store_true')
-    subparsers.add_parser('apply', help='Apply a JSON cleanup plan from stdin')
+    apply_parser = subparsers.add_parser('apply', help='Apply a JSON cleanup plan from stdin')
+    for subparser in (inspect_parser, apply_parser):
+        subparser.add_argument('--current', action='store_true', help='Limit to the current session')
     arguments = parser.parse_args()
 
     if arguments.command == 'inspect':
-        inspect_sessions(arguments.pretty)
+        inspect_sessions(arguments.pretty, arguments.current)
     else:
-        apply_plan()
+        apply_plan(arguments.current)
 
 
 if __name__ == '__main__':
